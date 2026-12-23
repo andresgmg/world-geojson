@@ -21,6 +21,17 @@ data in [Versioning & stability](versioning.md).
   the next section.
 - La Rioja is no longer named "La Roja".
 
+### Fixed — the first level of South Korea, Iraq and Bhutan
+
+- **Their 55 first-level outlines are now drawn from the municipal tier**, as
+  Argentina's are. The source had them displaced or too small, most of all the
+  cities: Baghdad was 915 km² and is now 5,114, Gwangju was 133 and is now 509.
+  Names and ids do not change.
+- **The licence of these ADM1 files changes with their source.** South Korea's
+  (CC BY 3.0) and Iraq's (CC BY 3.0 IGO) were public domain and **now require
+  attribution**; Bhutan's goes from CC BY 3.0 to CC BY 3.0 IGO. Their features
+  no longer carry `src_shape_id`.
+
 ### Fixed — units under the wrong parent in 11 more countries
 
 - **52 units change parent**, for the same reason as Brazil's municipalities

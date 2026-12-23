@@ -157,7 +157,7 @@ features hoy — lleva un campo extra:
 
 | Clave | Tipo | Significado |
 |---|---|---|
-| `src_shape_id` | cadena | Identificador opaco propio de geoBoundaries para la unidad, p. ej. `66186276B69138566591314`. Estable dentro de una release de geoBoundaries; no es un código territorial. Es también la clave con la que las tablas de correcciones señalan una feature. Una pieza de una feature que la fuente había fusionado añade la clave de su padre (`80513517B48061932483413.BO-T`, el Cercado de Tarija). El ADM1 de Argentina, dibujado a partir de sus departamentos, no lleva ninguno |
+| `src_shape_id` | cadena | Identificador opaco propio de geoBoundaries para la unidad, p. ej. `66186276B69138566591314`. Estable dentro de una release de geoBoundaries; no es un código territorial. Es también la clave con la que las tablas de correcciones señalan una feature. Una pieza de una feature que la fuente había fusionado añade la clave de su padre (`80513517B48061932483413.BO-T`, el Cercado de Tarija). El ADM1 de Argentina, Bután, Corea del Sur e Irak, dibujado a partir de su nivel municipal, no lleva ninguno |
 
 Los otros cuatro campos de geoBoundaries (`shapeName`, `shapeISO`,
 `shapeGroup`, `shapeType`) ya coinciden con el vocabulario estándar, que es

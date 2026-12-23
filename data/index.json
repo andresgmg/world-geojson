@@ -7,7 +7,7 @@
     "countries": 243,
     "datasets": 499,
     "features": 99384,
-    "bytes": 401612918
+    "bytes": 402022674
   },
   "countries": [
     {
@@ -10245,7 +10245,6 @@
       "manifest": "data/earth/BTN/manifest.json",
       "license": "mixed",
       "licenses": [
-        "CC-BY-3.0",
         "CC-BY-3.0-IGO",
         "public-domain"
       ],
@@ -10276,11 +10275,11 @@
         "retrieved": "2026-12-02",
         "license": "mixed",
         "licenses": [
-          "CC-BY-3.0",
           "CC-BY-3.0-IGO",
           "public-domain"
         ]
       },
+      "notes": "The 20 first-level outlines are drawn from the gewogs: upstream's own layer has them displaced.",
       "datasets": [
         {
           "level": "ADM0",
@@ -10315,14 +10314,14 @@
         {
           "level": "ADM1",
           "path": "data/earth/BTN/BTN_ADM1.geojson",
-          "bytes": 64776,
-          "sha256": "19e5360a2198a4d42cbabbf99ad95bdf348ba844ef2bfaf244ad962b4988aeaf",
+          "bytes": 219234,
+          "sha256": "cc22f2e383fb47131409b2e3b166543fc28869ae96d086abaa22bd9b61abf520",
           "features": 20,
           "bbox": [
-            88.752759,
-            26.674909,
-            92.120914,
-            28.341931
+            88.746041,
+            26.700656,
+            92.124754,
+            28.247679
           ],
           "geometry_types": {
             "Polygon": 20
@@ -10333,18 +10332,17 @@
             "shapeGroup",
             "shapeISO",
             "shapeName",
-            "shapeType",
-            "src_shape_id"
+            "shapeType"
           ],
           "preview": "data/earth/BTN/preview/BTN_ADM1.preview.geojson",
-          "preview_bytes": 7788,
+          "preview_bytes": 13702,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
           },
-          "license": "CC-BY-3.0",
-          "src_provider": "geoBoundaries, Wikimedia Commons; credit to author 'Babbage'",
-          "src_year": "2010"
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "OCHA ROAP",
+          "src_year": "2020"
         },
         {
           "level": "ADM2",
@@ -25470,6 +25468,7 @@
           "public-domain"
         ]
       },
+      "notes": "The 18 first-level outlines are drawn from the districts: upstream's own layer shrinks Baghdad to its center.",
       "datasets": [
         {
           "level": "ADM0",
@@ -25504,14 +25503,14 @@
         {
           "level": "ADM1",
           "path": "data/earth/IRQ/IRQ_ADM1.geojson",
-          "bytes": 91807,
-          "sha256": "3556c0e758f2702cbf93ba4b8e90c7851425a796b504a73b290cc048e6981902",
+          "bytes": 177733,
+          "sha256": "68b65e70c4d6585d6d5e5bff9ee1353031f03998e0fefaef58e0cd41764bf6ef",
           "features": 18,
           "bbox": [
-            38.794905,
-            28.99913,
-            48.607229,
-            37.333557
+            38.794836,
+            29.069527,
+            48.623795,
+            37.377264
           ],
           "geometry_types": {
             "Polygon": 18
@@ -25522,18 +25521,17 @@
             "shapeGroup",
             "shapeISO",
             "shapeName",
-            "shapeType",
-            "src_shape_id"
+            "shapeType"
           ],
           "preview": "data/earth/IRQ/preview/IRQ_ADM1.preview.geojson",
-          "preview_bytes": 8379,
+          "preview_bytes": 12005,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
           },
-          "license": "public-domain",
-          "src_provider": "geoBoundaries, Wikimedia Commons",
-          "src_year": "2022"
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "Iraq Central Statistics Office, OCHA Iraq",
+          "src_year": "2021"
         },
         {
           "level": "ADM2",
@@ -28102,7 +28100,7 @@
           "public-domain"
         ]
       },
-      "notes": "Municipal-level divisions are the si, gun and gu. Natural Earth does not draw Dokdo (Liancourt Rocks) at all.",
+      "notes": "Municipal-level divisions are the si, gun and gu. The 17 first-level outlines are drawn from them: upstream's own layer shrinks the metropolitan cities. Natural Earth does not draw Dokdo (Liancourt Rocks) at all.",
       "datasets": [
         {
           "level": "ADM0",
@@ -28137,18 +28135,18 @@
         {
           "level": "ADM1",
           "path": "data/earth/KOR/KOR_ADM1.geojson",
-          "bytes": 107740,
-          "sha256": "0c62638a835571520604091858e253a4df5f6f16c9ed48cce9398899a623f7bd",
+          "bytes": 277112,
+          "sha256": "a3f689babb2b7157ead726a9e9efd2c3c6e5fcaf4b383bbb40d8f60a642a320c",
           "features": 17,
           "bbox": [
-            124.613617,
-            33.197577,
-            130.920665,
-            38.624335
+            124.611168,
+            33.193832,
+            130.914365,
+            38.599048
           ],
           "geometry_types": {
-            "MultiPolygon": 7,
-            "Polygon": 10
+            "MultiPolygon": 9,
+            "Polygon": 8
           },
           "properties": [
             "parentID",
@@ -28156,18 +28154,17 @@
             "shapeGroup",
             "shapeISO",
             "shapeName",
-            "shapeType",
-            "src_shape_id"
+            "shapeType"
           ],
           "preview": "data/earth/KOR/preview/KOR_ADM1.preview.geojson",
-          "preview_bytes": 9813,
+          "preview_bytes": 18557,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
           },
-          "license": "public-domain",
-          "src_provider": "Natural Earth",
-          "src_year": "2021"
+          "license": "CC-BY-3.0",
+          "src_provider": "geoBoundaries, citypopulation.de",
+          "src_year": "2020"
         },
         {
           "level": "ADM2",

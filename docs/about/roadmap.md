@@ -386,7 +386,6 @@ Tracked, not hidden.
 | Municipal tier assignment unverified for 21 territories | ARM, BGD, CHN, GEO, IDN, KHM, KOR, LKA, MDV, MMR, MYS, NPL, PAK, PHL, PRK, PSE, SGP, SYR, TLS, UZB, VNM | Marked `verify` and shipped as `review` |
 | 7 territories have no permissively licensed ADM1 | Oceania | Awaiting a permissive source |
 | Ten New Zealand names with macrons arrive double-encoded (`Å\u008ctorohanga`) | NZL ADM2 | Fixed in `name_fixes.json` |
-| First-level outlines too small or displaced: Gwangju is 133 km² where its five districts add up to 509, and Baghdad 915 where its units add up to 5,114 | KOR (7 of 17), IRQ (4 of 18), BTN (10 of 20) ADM1 | Upstream; the units below carry the right parent. Can be redrawn from them, as Argentina's were |
 | Christmas Island, the Cocos (Keeling) Islands and Tokelau ship nothing | CXR, CCK, TKL | No outline in Natural Earth under their codes, no subdivisions upstream |
 | Municipal tier assignment unverified for 9 territories | ASM, AUS, FJI, FSM, NZL, PNG, SLB, VUT, WSM | Marked `verify` and shipped as `review` |
 | Legacy files still at the repository root | `comunas.geojson` and friends | Deprecated; stay through 1.x, removed in v2.0.0 |

@@ -173,7 +173,7 @@ files a contributor may need to edit by hand:
 | `pipeline/src/wgj/tables/id_overrides.json` | Manual `id` keys, addressed the same way, the value being the part after `{ISO3}:{LEVEL}:`. For when the automatic rule would collide or mislead, or to keep a published `id` from changing hands |
 | `pipeline/src/wgj/tables/split_units.json` | Features that upstream made by merging namesakes of several parents, cut back into one per parent: a point inside each (Bolivia's four Cercado provinces) |
 | `pipeline/src/wgj/tables/merge_units.json` | Units that upstream split in several features: the one to keep and its other pieces (Bolivia's Gualberto Villarroel). Applied by `wgj build` |
-| `pipeline/src/wgj/tables/adm1_from_units.json` | Countries whose ADM1 is drawn by dissolving their municipal units, because upstream's layer is wrong and the units are right (Argentina). Applied by `wgj build` |
+| `pipeline/src/wgj/tables/adm1_from_units.json` | Countries whose ADM1 is drawn by dissolving their municipal units, because upstream's layer is wrong and the units are right (Argentina, Bhutan, Iraq, South Korea). Applied by `wgj build` |
 
 Do not use any of them to invent a code: a unit without an ISO 3166-2 code keeps
 `shapeISO: ""` and gets a name-based `id`.
