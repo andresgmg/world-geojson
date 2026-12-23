@@ -88,6 +88,18 @@ def id_overrides() -> dict[str, dict[str, dict[str, str]]]:
     return _load("id_overrides.json")
 
 
+@cache
+def term_plurals() -> dict[str, dict[str, str]]:
+    """Language -> local level term -> its plural."""
+    return _load("term_plurals.json")
+
+
+@cache
+def notes_es() -> dict[str, dict[str, str]]:
+    """ISO3 -> {"en": the manifest's note, "es": its Spanish text}."""
+    return _load("notes_es.json")
+
+
 def resolve_targets(iso3s: list[str] | None, continent: str | None) -> list[str]:
     """The ISO3 codes a command should act on.
 

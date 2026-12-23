@@ -37,15 +37,12 @@ import logging
 import shutil
 from pathlib import Path
 
-from wgj.levels import LABELS as LEVELS
+from wgj import l10n
 from wgj.paths import SCHEMAS, data_base, data_dir
 from wgj.paths import rel as rel_path
 from wgj.text import group_slug as slug
-from wgj.text import human_bytes
 
 log = logging.getLogger("mkdocs.hooks.gen_catalog")
-
-BODIES = {"earth": "Earth", "moon": "Moon", "mars": "Mars"}
 
 # Maps a generated page path -> the manifest it came from, so on_page_markdown
 # can repoint the "edit this page" button at something that actually exists.
@@ -71,9 +68,22 @@ def write_if_changed(path: Path, content: str) -> bool:
 # ---------------------------------------------------------------------------
 
 
-def render_dataset(out: list[str], manifest: dict, ds: dict, up: str, cdn: str, raw: str) -> None:
+def front_matter(title: str, description: str) -> str:
+    """Page title and meta description. JSON strings are valid YAML scalars."""
+    return (
+        "---\n"
+        f"title: {json.dumps(title, ensure_ascii=False)}\n"
+        f"description: {json.dumps(description, ensure_ascii=False)}\n"
+        "---\n"
+    )
+
+
+def render_dataset(
+    out: list[str], manifest: dict, ds: dict, up: str, cdn: str, raw: str, lang: str = "en"
+) -> None:
+    t = l10n.TEXT[lang]
     level = ds["level"]
-    out.append(f"## {level} — {LEVELS.get(level, level)}\n")
+    out.append(f"## {l10n.level_heading(manifest.get('iso_a3'), level, lang)}\n")
 
     if ds.get("_preview_asset"):
         # Served from the site itself, not the CDN. Pointing at jsDelivr would
@@ -83,74 +93,65 @@ def render_dataset(out: list[str], manifest: dict, ds: dict, up: str, cdn: str, 
         # cheap and makes the site self-contained and offline-capable.
         out.append(
             f'<div class="geojson-map"\n'
-            f'     data-src="{ds["_preview_asset"]}"\n'
+            f'     data-src="{ds["_preview_asset"][lang]}"\n'
             f'     data-body="{manifest["body"]}"\n'
-            f'     data-label="{manifest["name"]["en"]} {level}"></div>\n'
+            f'     data-label="{l10n.name(manifest, lang)} {level}"></div>\n'
         )
-        out.append(
-            f"<small>The map above is a simplified preview "
-            f"({human_bytes(ds.get('preview_bytes'))}). Download the "
-            f"full-resolution data below.</small>\n"
-        )
+        size = l10n.size(ds.get("preview_bytes"), lang)
+        out.append(f"<small>{t['preview'].format(size=size)}</small>\n")
     else:
-        out.append(
-            '!!! warning "No preview available"\n\n'
-            "    Generate one with `wgj previews` — see\n"
-            f"    [Simplification and previews]({up}contributing/previews.md).\n"
-        )
+        out.append(f'!!! warning "{t["no_preview"]}"\n\n' + t["no_preview_how"].format(up=up))
 
     parts = ds.get("parts") or []
+    split_by = ds.get("split_by", "ADM1")
 
     out.append("| | |")
     out.append("|---|---|")
-    out.append(f"| Features | {ds.get('features', 0):,} |")
+    out.append(f"| {t['features']} | {l10n.number(ds.get('features', 0), lang)} |")
     if parts:
-        out.append(f"| Files | {len(parts)}, split by {ds.get('split_by', 'ADM1')} |")
-    out.append(f"| Total size | {human_bytes(ds.get('bytes'))} |")
+        out.append(f"| {t['files']} | {t['split_by'].format(n=len(parts), by=split_by)} |")
+    out.append(f"| {t['total_size']} | {l10n.size(ds.get('bytes'), lang)} |")
     types = ", ".join(ds.get("geometry_types", {})) or "—"
-    out.append(f"| Geometry | {types} |")
+    out.append(f"| {t['geometry']} | {types} |")
     bbox = ds.get("bbox") or []
     if len(bbox) == 4:
-        out.append(f"| Bounding box | `{bbox[0]}, {bbox[1]}, {bbox[2]}, {bbox[3]}` |")
+        out.append(f"| {t['bbox']} | `{bbox[0]}, {bbox[1]}, {bbox[2]}, {bbox[3]}` |")
     if ds.get("license"):
-        out.append(f"| Licence | `{ds['license']}` |")
+        out.append(f"| {t['licence_row']} | `{ds['license']}` |")
     if ds.get("src_provider"):
-        out.append(f"| Upstream | {ds['src_provider']} |")
+        out.append(f"| {t['upstream']} | {ds['src_provider']} |")
     if ds.get("src_year"):
-        out.append(f"| Vintage | {ds['src_year']} |")
+        out.append(f"| {t['vintage']} | {ds['src_year']} |")
     simp = ds.get("simplification") or {}
     if simp.get("tolerance_m"):
-        out.append(f"| Simplification | {simp['tolerance_m']} m tolerance |")
+        out.append(f"| {t['simplification']} | {t['tolerance'].format(m=simp['tolerance_m'])} |")
     if ds.get("unassigned"):
-        out.append(f"| Unassigned | {ds['unassigned']} feature(s) have no parent upstream |")
+        out.append(f"| {t['unassigned']} | {t['unassigned_n'].format(n=ds['unassigned'])} |")
     if ds.get("sha256"):
         out.append(f"| SHA-256 | `{ds['sha256'][:16]}…` |")
     out.append("")
 
     props = ds.get("properties") or []
     if props:
-        out.append("**Properties:** " + ", ".join(f"`{p}`" for p in props) + "\n")
+        out.append(f"**{t['properties']}:** " + ", ".join(f"`{p}`" for p in props) + "\n")
 
     if parts:
-        out.append(
-            f"This level is split by {ds.get('split_by', 'ADM1')} so no single "
-            "file is unwieldy. Download only the areas you need.\n"
-        )
-        out.append("| Area | Features | Size | Download |")
+        out.append(t["split_note"].format(by=split_by) + "\n")
+        out.append(f"| {t['area']} | {t['features']} | {t['size']} | {t['download']} |")
         out.append("|---|---|---|---|")
         for p in sorted(parts, key=lambda x: x.get("code", "")):
             code = p.get("code", "—")
             path = p.get("path")
             link = f"[`{code}.geojson`]({cdn}/{path})" if path else "—"
             out.append(
-                f"| `{code}` | {p.get('features', 0):,} | {human_bytes(p.get('bytes'))} | {link} |"
+                f"| `{code}` | {l10n.number(p.get('features', 0), lang)} "
+                f"| {l10n.size(p.get('bytes'), lang)} | {link} |"
             )
         out.append("")
 
     path = ds.get("path")
     if path:
-        heading = "Whole-country file" if parts else "Download"
-        out.append(f"**{heading}**\n")
+        out.append(f"**{t['whole'] if parts else t['download']}**\n")
         out.append('=== "CDN"\n')
         out.append(f"    ```\n    {cdn}/{path}\n    ```\n")
         out.append('=== "Raw"\n')
@@ -158,108 +159,132 @@ def render_dataset(out: list[str], manifest: dict, ds: dict, up: str, cdn: str, 
         out.append('=== "curl"\n')
         out.append(f"    ```bash\n    curl -LO {raw}/{path}\n    ```\n")
     elif parts:
-        out.append(
-            '!!! note "No whole-country file"\n\n'
-            "    The combined file for this level exceeds the 20 MB ceiling the\n"
-            "    CDN will serve, so only the split files above are published.\n"
-        )
+        out.append(f'!!! note "{t["no_whole"]}"\n\n' + t["no_whole_why"])
     else:
-        out.append(
-            '!!! failure "Dataset incomplete"\n\n'
-            "    This entry has no file path recorded. Regenerate the manifest\n"
-            "    with `wgj manifest`.\n"
-        )
+        out.append(f'!!! failure "{t["incomplete"]}"\n\n' + t["incomplete_how"])
 
 
-def render_country(manifest: dict, up: str, cdn: str, raw: str) -> str:
+def render_country(manifest: dict, up: str, cdn: str, raw: str, lang: str = "en") -> str:
+    t = l10n.TEXT[lang]
     body = manifest["body"]
-    title = manifest["name"]["en"]
-    out: list[str] = [f"# {title}\n"]
+    name = l10n.name(manifest, lang)
+    levels = l10n.levels_summary(manifest, lang)
+    out: list[str] = [
+        front_matter(l10n.title(manifest, lang), t["description"].format(name=name, levels=levels)),
+        f"# {t['h1'].format(name=name)}\n",
+        t["intro"].format(name=name, levels=levels) + "\n",
+    ]
 
     if body == "earth":
+        region = l10n.region(manifest.get("m49_region", "—"), lang)
         out.append(
-            f"**ISO 3166-1:** `{manifest.get('iso_a2', '—')}` / "
-            f"`{manifest.get('iso_a3', '—')}` · "
-            f"**Region:** {manifest.get('m49_region', '—')}\n"
+            t["identity"].format(
+                a2=manifest.get("iso_a2", "—"), a3=manifest.get("iso_a3", "—"), region=region
+            )
+            + "\n"
         )
     else:
         out.append(
-            f"**Body:** {BODIES.get(body, body)} · "
-            f"**Code:** `{manifest.get('code', '—')}` · "
-            f"**No ISO 3166 equivalent** — see "
-            f"[Planetary bodies]({up}reference/planetary.md)\n"
+            t["identity_body"].format(
+                body=l10n.BODIES[lang].get(body, body), code=manifest.get("code", "—"), up=up
+            )
+            + "\n"
         )
 
     crs = manifest.get("crs", {})
     src = manifest.get("source") or {}
-    licenses = src.get("licenses") or ([src["license"]] if src.get("license") else ["unknown"])
+    licenses = src.get("licenses") or ([src["license"]] if src.get("license") else [t["unknown"]])
     out.append(
-        "**Licence:** "
+        t["licence"]
         + ", ".join(f"`{v}`" for v in licenses)
-        + (" (varies by level)" if len(licenses) > 1 else "")
-        + f" · **CRS:** `{crs.get('authority', '?')}:{crs.get('code', '?')}` "
-        f"([policy]({up}reference/crs.md))\n"
+        + (t["varies"] if len(licenses) > 1 else "")
+        + t["crs"].format(crs=f"{crs.get('authority', '?')}:{crs.get('code', '?')}", up=up)
+        + "\n"
     )
 
-    if manifest.get("notes"):
-        out.append(f'!!! note "Known gaps"\n\n    {manifest["notes"]}\n')
+    note = l10n.note(manifest, lang)
+    if note:
+        out.append(f'!!! note "{t["gaps"]}"\n\n    {note}\n')
 
     for ds in manifest.get("datasets", []):
-        render_dataset(out, manifest, ds, up, cdn, raw)
+        render_dataset(out, manifest, ds, up, cdn, raw, lang)
 
-    out.append("## Source and licence\n")
-    src = manifest.get("source") or {}
+    out.append(f"## {t['source_h2']}\n")
     if src:
         line = (
-            f"[{src.get('name', 'Unknown')}]({src.get('url', '#')}) — "
-            f"`{src.get('license', 'unknown')}`"
+            f"[{src.get('name', t['unknown'])}]({src.get('url', '#')}) — "
+            f"`{src.get('license', t['unknown'])}`"
         )
         if src.get("retrieved"):
-            line += f", retrieved {src['retrieved']}"
+            line += t["retrieved"].format(date=src["retrieved"])
         out.append(line + ".\n")
-        out.append(
-            f"See [Licensing and attribution]({up}about/license.md) for how "
-            "dataset licences relate to this project's own licence.\n"
-        )
+        out.append(t["licensing"].format(up=up) + "\n")
     else:
-        out.append("Not recorded. This dataset is incomplete.\n")
+        out.append(t["no_source"] + "\n")
 
     return "\n".join(out)
 
 
-def render_index(coverage: list[dict]) -> str:
-    out = ["# Catalog\n"]
+def render_index(coverage: list[dict], lang: str = "en") -> str:
+    t = l10n.TEXT[lang]
+    description = t["catalog_description"].format(n=len(coverage))
+    out = [front_matter(t["catalog_title"], description), f"# {t['catalog']}\n"]
     if not coverage:
-        out.append(
-            '!!! info "The catalog is not populated yet"\n\n'
-            "    No `data/**/manifest.json` files exist in the repository yet,\n"
-            "    so there is nothing to list. The generator, the navigation\n"
-            "    wiring and the page templates are already in place — the\n"
-            "    catalog fills in automatically as datasets are given\n"
-            "    manifests.\n\n"
-            "    See [Add a country](../contributing/add-a-country.md) to\n"
-            "    contribute one, or [Roadmap](../about/roadmap.md) for the\n"
-            "    planned sequence.\n"
-        )
+        out.append(t["catalog_empty"])
         return "\n".join(out)
 
     datasets = sum(len(c["levels"]) for c in coverage)
     bodies = len({c["body"] for c in coverage})
-    out.append(f"{len(coverage)} entries · {datasets} datasets · {bodies} bodies.\n")
     out.append(
-        "Every page below is generated from that dataset's `manifest.json`. "
-        "To correct a fact, edit the manifest — not the page.\n"
+        t["catalog_counts"].format(entries=len(coverage), datasets=datasets, bodies=bodies) + "\n"
     )
-    out.append("| Entry | Code | Group | Levels | Features | Licence |")
+    out.append(t["catalog_how"] + "\n")
+    out.append(t["catalog_header"])
     out.append("|---|---|---|---|---|---|")
-    for c in sorted(coverage, key=lambda x: (x["body"], x["group"], x["name"])):
+    for c in sorted(coverage, key=lambda x: (x["body"], x["group"][lang], x["name"][lang])):
         levels = ", ".join(c["levels"]) or "—"
         out.append(
-            f"| [{c['name']}]({c['url']}) | `{c['code']}` | {c['group']} "
-            f"| {levels} | {c['features']:,} | `{c['license']}` |"
+            f"| [{c['name'][lang]}]({c['url']}) | `{c['code']}` | {c['group'][lang]} "
+            f"| {levels} | {l10n.number(c['features'], lang)} | `{c['license']}` |"
         )
     out.append("")
     return "\n".join(out)
+
+
+def render_nav(coverage: list[dict]) -> str:
+    """The literate-nav SUMMARY: body, then M49 region, then country.
+
+    English only: literate-nav resolves the nav once, for the default
+    language, and nav_translations() supplies the Spanish labels.
+    """
+    lines = ["- [Catalog](index.md)"]
+    last_body = last_group = None
+
+    # The key ends in the page path, never in the entry itself: comparing two
+    # dicts when name and path tie would raise TypeError.
+    def key(c: dict) -> tuple[str, str, str, str]:
+        return (c["body"], c["group"]["en"], c["name"]["en"], c["url"])
+
+    for c in sorted(coverage, key=key):
+        body, group = l10n.BODIES["en"].get(c["body"], c["body"]), c["group"]["en"]
+        if body != last_body:
+            lines.append(f"- {body}")
+            last_group = None
+        if group != last_group:
+            lines.append(f"    - {group}")
+        lines.append(f"        - [{c['name']['en']}]({c['url']})")
+        last_body, last_group = body, group
+    return "\n".join(lines) + "\n"
+
+
+def nav_translations() -> dict[str, str]:
+    """English nav label -> Spanish one, for bodies, regions and countries."""
+    out = {en: l10n.BODIES["es"][body] for body, en in l10n.BODIES["en"].items()}
+    out.update(l10n.REGIONS_ES)
+    for path in data_dir().glob("*/*/manifest.json"):
+        manifest = json.loads(path.read_text("utf-8"))
+        out[manifest["name"]["en"]] = l10n.name(manifest, "es")
+    return out
 
 
 # ---------------------------------------------------------------------------
@@ -267,16 +292,17 @@ def render_index(coverage: list[dict]) -> str:
 # ---------------------------------------------------------------------------
 
 
+def suffix(lang: str) -> str:
+    """mkdocs-static-i18n's file suffix: `chl.md` and `chl.es.md`."""
+    return ".md" if lang == "en" else f".{lang}.md"
+
+
 def generate(docs_dir: Path, cdn: str, raw: str) -> int:
     catalog = docs_dir / "catalog"
     wanted: dict[Path, str] = {}
     assets: dict[Path, Path] = {}
     coverage: list[dict] = []
-    nav_lines: list[str] = []
     _EDIT_TARGETS.clear()
-
-    # (body label, group) -> [((title, url), title, page path)]
-    grouped: dict[tuple[str, str], list[tuple[tuple[str, str], str, Path]]] = {}
 
     # Sort on the string, not the Path: WindowsPath compares case-insensitively
     # while PosixPath does not, and the generated pages must not depend on
@@ -285,18 +311,18 @@ def generate(docs_dir: Path, cdn: str, raw: str) -> int:
         manifest = json.loads(manifest_path.read_text("utf-8"))
         body = manifest["body"]
         code = (manifest.get("iso_a3") or manifest.get("code", "")).lower()
-        group = manifest.get("m49_region") or BODIES.get(body, body)
-        title = manifest["name"]["en"]
+        group = manifest.get("m49_region") or l10n.BODIES["en"].get(body, body)
 
-        rel = Path(body, slug(group), f"{code}.md")
+        folder = Path(body, slug(group))
 
         # Copy each preview next to the page that shows it. With MkDocs'
         # default directory URLs, catalog/<body>/<group>/<code>.md is served
         # at .../<code>/, so an asset written to catalog/<body>/<group>/
         # <code>/<LEVEL>.preview.geojson resolves from a bare relative link —
         # no base-URL juggling, and it works identically under `mkdocs serve`,
-        # in CI and on the published site.
-        asset_dir = catalog / body / slug(group) / code
+        # in CI and on the published site. The Spanish page lives at
+        # es/catalog/<body>/<group>/<code>/ and i18n publishes the file once,
+        # so it climbs those five levels to reach the same copy.
         for ds in manifest.get("datasets", []):
             preview = ds.get("preview")
             if not preview:
@@ -305,27 +331,24 @@ def generate(docs_dir: Path, cdn: str, raw: str) -> int:
             if not src.exists():
                 continue
             name = f"{ds.get('level', 'ADM')}.preview.geojson"
-            assets[asset_dir / name] = src
-            ds["_preview_asset"] = name
+            asset = Path("catalog") / folder / code / name
+            assets[docs_dir / asset] = src
+            ds["_preview_asset"] = {"en": name, "es": "../" * 5 + asset.as_posix()}
 
         # catalog/<body>/<group>/<code>.md sits three directories below the
         # docs root, so links back out need three levels of `../`.
-        wanted[catalog / rel] = render_country(manifest, "../../../", cdn, raw)
-        _EDIT_TARGETS[(Path("catalog") / rel).as_posix()] = rel_path(manifest_path)
+        for lang in l10n.LANGS:
+            page = folder / f"{code}{suffix(lang)}"
+            wanted[catalog / page] = render_country(manifest, "../../../", cdn, raw, lang)
+            _EDIT_TARGETS[(Path("catalog") / page).as_posix()] = rel_path(manifest_path)
 
-        # Sort key is (title, path) only. Including the manifest dict would
-        # make sorted() fall through to comparing dicts whenever two entries
-        # share a title and path, which raises TypeError.
-        grouped.setdefault((BODIES.get(body, body), group), []).append(
-            ((title, rel.as_posix()), title, rel)
-        )
         coverage.append(
             {
                 "body": body,
                 "code": code.upper(),
-                "name": title,
-                "group": group,
-                "url": rel.as_posix(),
+                "name": {lang: l10n.name(manifest, lang) for lang in l10n.LANGS},
+                "group": {lang: l10n.region(group, lang) for lang in l10n.LANGS},
+                "url": (folder / f"{code}.md").as_posix(),
                 # Report the licences that actually govern the files, not a
                 # single country-level claim: a territory whose only dataset is
                 # a public-domain outline must not read as CC BY.
@@ -338,19 +361,9 @@ def generate(docs_dir: Path, cdn: str, raw: str) -> int:
             }
         )
 
-    # literate-nav SUMMARY
-    nav_lines.append("- [Catalog](index.md)")
-    last_body = None
-    for (body_label, group), entries in sorted(grouped.items()):
-        if body_label != last_body:
-            nav_lines.append(f"- {body_label}")
-            last_body = body_label
-        nav_lines.append(f"    - {group}")
-        for _, title, rel in sorted(entries, key=lambda e: e[0]):
-            nav_lines.append(f"        - [{title}]({rel.as_posix()})")
-
-    wanted[catalog / "index.md"] = render_index(coverage)
-    wanted[catalog / "SUMMARY.md"] = "\n".join(nav_lines) + "\n"
+    for lang in l10n.LANGS:
+        wanted[catalog / f"index{suffix(lang)}"] = render_index(coverage, lang)
+    wanted[catalog / "SUMMARY.md"] = render_nav(coverage)
 
     # Drop stale files from a previous run (a country removed or renamed).
     if catalog.exists():
@@ -425,6 +438,11 @@ def on_config(config):
     )
     changed += publish_schemas(Path(config["docs_dir"]))
     log.info("gen_catalog: %d catalog file(s) written", changed)
+
+    i18n = config.get("plugins", {}).get("i18n")
+    for language in i18n.config.languages if i18n else []:
+        if language.locale == "es":
+            language.nav_translations = {**nav_translations(), **(language.nav_translations or {})}
     return config
 
 
@@ -434,11 +452,17 @@ def on_files(files, config):
     literate-nav reads it to build the Catalog subtree and normally removes it
     itself, but i18n has already wrapped it in an I18nFile so that removal
     misses. Left alone it gets published as a stray page containing the raw
-    nav list. Hooks run after plugins, so literate-nav has had its turn by the
-    time this fires.
+    nav list.
+
+    literate-nav reads it at priority -100, so this must run later still (see
+    pipeline/mkdocs_hook.py): dropping it first makes literate-nav fall back
+    to a nav inferred from the folder names. And it must edit `files` in
+    place, because literate-nav warns when it is handed a different object.
     """
-    keep = [f for f in files if not f.src_uri.replace("\\", "/").endswith("catalog/SUMMARY.md")]
-    return files.__class__(keep)
+    for f in list(files):
+        if f.src_uri.replace("\\", "/").endswith("catalog/SUMMARY.md"):
+            files.remove(f)
+    return files
 
 
 def on_page_markdown(markdown, page, config, files):

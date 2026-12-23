@@ -99,8 +99,11 @@ A missing `.es.md` falls back to the English page rather than 404ing, so
 partial translation is fine. Translating a page means adding the `.es.md`
 sibling; nav labels are translated in `mkdocs.yml` under `nav_translations`.
 
-Generated catalog pages are English-only for now — they are mostly tables,
-numbers and URLs.
+Generated catalog pages come in both languages. Their sentences live in
+`pipeline/src/wgj/l10n.py`, the local names of the levels in
+`pipeline/src/wgj/tables/countries.json` (plurals in `term_plurals.json`), and
+the Spanish text of each manifest's `notes` in `notes_es.json`. A note whose
+translation is missing or out of date shows in English, and a test fails.
 
 ## Style
 

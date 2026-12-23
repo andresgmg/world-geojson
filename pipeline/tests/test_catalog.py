@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 
 import pytest
@@ -39,9 +40,13 @@ def test_generate_copies_previews_and_refreshes_changed_ones(abw: Path, tmp_path
     pages = sorted(p.relative_to(docs).as_posix() for p in docs.rglob("*.md"))
     assert pages == [
         "catalog/SUMMARY.md",
+        "catalog/earth/caribbean/abw.es.md",
         "catalog/earth/caribbean/abw.md",
+        "catalog/earth/caribbean/brb.es.md",
         "catalog/earth/caribbean/brb.md",
+        "catalog/earth/caribbean/dom.es.md",
         "catalog/earth/caribbean/dom.md",
+        "catalog/index.es.md",
         "catalog/index.md",
     ]
     asset = docs / "catalog" / "earth" / "caribbean" / "abw" / "ADM0.preview.geojson"
@@ -59,6 +64,44 @@ def test_generate_copies_previews_and_refreshes_changed_ones(abw: Path, tmp_path
     dom_page = (docs / "catalog" / "earth" / "caribbean" / "dom.md").read_text("utf-8")
     assert "No preview available" in dom_page  # the reduced fixture has no ADM2 preview
     assert "wgj previews" in dom_page
+
+
+def test_country_pages_have_their_own_title_and_working_maps(tmp_path: Path) -> None:
+    docs = tmp_path / "docs"
+    docs.mkdir()
+    catalog.generate(docs, "https://cdn.example", "https://raw.example")
+    folder = docs / "catalog" / "earth" / "caribbean"
+
+    en = (folder / "dom.md").read_text("utf-8")
+    es = (folder / "dom.es.md").read_text("utf-8")
+    assert 'title: "Dominican Republic GeoJSON: provinces and municipalities"' in en
+    assert 'title: "GeoJSON de República Dominicana: provincias y municipios"' in es
+    assert "\n# GeoJSON de República Dominicana\n" in es
+    assert "Fuente y licencia" in es and "Source and licence" not in es
+
+    # The preview is published once, next to the English page. MkDocs serves
+    # the Spanish one from es/catalog/earth/caribbean/dom/.
+    assert 'data-src="ADM0.preview.geojson"' in en
+    src = es.split('data-src="', 1)[1].split('"', 1)[0]
+    page = docs / "es" / "catalog" / "earth" / "caribbean" / "dom"
+    assert Path(os.path.normpath(page / src)).is_file()
+
+
+def test_nav_lists_countries_under_their_region(tmp_path: Path) -> None:
+    docs = tmp_path / "docs"
+    docs.mkdir()
+    catalog.generate(docs, "", "")
+    assert (docs / "catalog" / "SUMMARY.md").read_text("utf-8").splitlines() == [
+        "- [Catalog](index.md)",
+        "- Earth",
+        "    - Caribbean",
+        "        - [Aruba](earth/caribbean/abw.md)",
+        "        - [Barbados](earth/caribbean/brb.md)",
+        "        - [Dominican Republic](earth/caribbean/dom.md)",
+    ]
+    labels = catalog.nav_translations()
+    assert labels["Dominican Republic"] == "República Dominicana"
+    assert labels["Caribbean"] == "Caribe" and labels["Earth"] == "Tierra"
 
 
 def test_publish_schemas_copies_and_prunes(tmp_path: Path) -> None:
