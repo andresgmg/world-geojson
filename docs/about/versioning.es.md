@@ -34,8 +34,15 @@ las costas corregidas son esperables dentro de una misma versión.
 | Eliminar un dataset | **Mayor** |
 | Añadir un país o un nivel | Menor |
 | Añadir una propiedad opcional | Menor |
+| Mover una feature archivada bajo el padre equivocado — la siguen su archivo de parte, sus campos de jerarquía y su `id` basado en el nombre | Menor |
 | Refinar geometría | Parche |
 | Corregir un nombre o una errata | Parche |
+
+La fila del padre equivocado es la única excepción a las reglas de `id` y de
+archivos que la preceden: el valor publicado era falso, y dejarlo hasta la
+siguiente versión mayor seguiría dando respuestas erróneas. Cada `id` antiguo y
+nuevo figura en el [Registro de cambios](changelog.md), ningún `id` se reutiliza
+para otro lugar, y una parte `unassigned` que se queda vacía se elimina.
 
 Las releases son etiquetas de git. **`v1.0.0` es la primera**, etiquetada en
 `main` desde el merge del contrato de datos — el cambio que dio a cada feature

@@ -83,6 +83,12 @@ def name_fixes() -> dict[str, dict[str, dict[str, str]]]:
 
 
 @cache
+def parent_fixes() -> dict[str, dict[str, dict[str, str]]]:
+    """ISO3 -> level -> src_shape_id -> the ADM1 key it belongs to."""
+    return _load("parent_fixes.json")
+
+
+@cache
 def id_overrides() -> dict[str, dict[str, dict[str, str]]]:
     """ISO3 -> level -> ident -> feature-id key."""
     return _load("id_overrides.json")

@@ -132,6 +132,13 @@ def build_datasets(d: Path, prev: dict[str, dict]) -> list[dict]:
         for key in carried:
             if key in old:
                 entry[key] = old[key]
+        # Split levels say it themselves: `wgj finalize` may have found a
+        # parent for a feature the build had left without one.
+        if "parts" in entry:
+            entry.pop("unassigned", None)
+            loose = sum(p["features"] for p in entry["parts"] if p["code"] == "unassigned")
+            if loose:
+                entry["unassigned"] = loose
 
     return [datasets[k] for k in sorted(datasets)]
 

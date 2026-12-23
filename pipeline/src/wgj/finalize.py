@@ -20,7 +20,9 @@ docs/reference/properties.md:
                   cleared to "" rather than passed off as a code.
 - `adm1ISO`       On every feature below ADM1 when the country publishes an
                   ADM1 (taken from the split parts, whose file name is the
-                  parent's key).
+                  parent's key). A feature the build's spatial join put under
+                  the wrong parent is moved to the right part first, from
+                  wgj/tables/parent_fixes.json.
 - `parentISO`     The parent's key at the previous published level, skipping
                   the registry's intermediate levels (they and the municipal
                   tier below them point at ADM1).
@@ -49,7 +51,14 @@ from wgj.antimeridian import split_geometry
 from wgj.geojson_io import load, serialise
 from wgj.levels import LEVELS
 from wgj.paths import rel
-from wgj.registry import countries, id_overrides, intermediate_levels, name_fixes, shapeiso_fixes
+from wgj.registry import (
+    countries,
+    id_overrides,
+    intermediate_levels,
+    name_fixes,
+    parent_fixes,
+    shapeiso_fixes,
+)
 from wgj.text import slug
 
 STANDARD = ("shapeName", "shapeISO", "shapeGroup", "shapeType")
@@ -71,6 +80,31 @@ def apply_fixes(props: dict, fixes: dict[str, str]) -> None:
     # An opaque upstream id is not a code. Leave the slot honestly empty.
     if props.get("shapeISO") and props["shapeISO"] == props.get("src_shape_id"):
         props["shapeISO"] = ""
+
+
+def move_to_parents(
+    parts: dict[Path, list[dict]], parents: dict[str, str]
+) -> dict[Path, list[dict]]:
+    """Move each feature named in `parents` to the part of its ADM1 key.
+
+    A moved feature goes to the end of its new part, in file order, so a rebuild
+    and the committed files agree. A part left with no features is dropped.
+    """
+    if not parts or not parents:
+        return parts
+    folder = next(iter(parts)).parent
+    kept: dict[Path, list[dict]] = {p: [] for p in parts}
+    moved: list[tuple[Path, dict]] = []
+    for p, feats in parts.items():
+        for f in feats:
+            code = parents.get(f["properties"].get("src_shape_id", ""), p.stem)
+            if code == p.stem:
+                kept[p].append(f)
+            else:
+                moved.append((folder / f"{code}.geojson", f))
+    for dest, f in moved:
+        kept.setdefault(dest, []).append(f)
+    return {p: kept[p] for p in sorted(kept, key=lambda p: p.name) if kept[p]}
 
 
 def real_code(props: dict) -> str | None:
@@ -172,10 +206,12 @@ class Country:
         self.iso3 = d.name
         self.fixes = shapeiso_fixes().get(self.iso3, {})
         self.names = name_fixes().get(self.iso3, {})
+        self.parents = parent_fixes().get(self.iso3, {})
         self.overrides = id_overrides().get(self.iso3, {})
         self.intermediate = set(intermediate_levels(countries().get(self.iso3, {})))
         self.warnings: list[str] = []
         self.outputs: dict[Path, bytes] = {}
+        self.emptied: list[Path] = []
 
     def levels(self) -> list[str]:
         present = []
@@ -226,6 +262,15 @@ class Country:
             name = level_names.get(f["properties"].get("src_shape_id", ""))
             if name:
                 f["properties"]["shapeName"] = name
+
+        level_parents = self.parents.get(level, {})
+        placed = move_to_parents(parts, level_parents)
+        self.emptied += [p for p in parts if p not in placed]
+        parts = placed
+        for f in combined or []:
+            code = level_parents.get(f["properties"].get("src_shape_id", ""))
+            if code:
+                f["properties"]["adm1ISO"] = code
 
         # Which ADM1 does each feature belong to? The split part's file name
         # is the parent's key; the combined file may lack the field.
@@ -312,12 +357,16 @@ class Country:
         return set(keys.values())
 
     def stale(self) -> list[Path]:
-        return [p for p, b in self.outputs.items() if p.read_bytes() != b]
+        changed = [p for p, b in self.outputs.items() if not p.exists() or p.read_bytes() != b]
+        return changed + [p for p in self.emptied if p.exists()]
 
     def write(self) -> int:
         changed = 0
         for p in self.stale():
-            p.write_bytes(self.outputs[p])
+            if p in self.outputs:
+                p.write_bytes(self.outputs[p])
+            else:
+                p.unlink()
             changed += 1
         return changed
 

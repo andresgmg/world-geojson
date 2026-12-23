@@ -9,6 +9,7 @@ import pytest
 
 from wgj import finalize as fz
 from wgj.geojson_io import bbox_of, serialise
+from wgj.registry import parent_fixes
 
 ID_RE = re.compile(r"^[A-Z]{3}:(ADM[0-5]|QUAD):\S+$")
 
@@ -192,3 +193,65 @@ def test_name_fixes_fill_a_missing_name(monkeypatch: pytest.MonkeyPatch, tmp_pat
     out = json.loads(next(iter(c.outputs.values())))
     assert out["features"][0]["properties"]["shapeName"] == "Somewhere"
     assert out["features"][0]["id"] == "XXX:ADM1:somewhere"
+
+
+def test_parent_fix_moves_a_feature_to_its_real_parent(data_copy: Path) -> None:
+    """The spatial join can file a border unit under a neighbour; the table wins."""
+    dom = data_copy / "earth" / "DOM"
+    dest, src = sorted((dom / "ADM2").glob("*.geojson"))  # one unit; many
+    feature = json.loads(src.read_text("utf-8"))["features"][0]
+    uid = feature["properties"]["src_shape_id"]
+    total = sum(len(json.loads(p.read_text("utf-8"))["features"]) for p in (src, dest))
+
+    def fixed() -> fz.Country:
+        c = fz.Country(dom)
+        c.parents = {"ADM2": {uid: dest.stem}}
+        c.finalize()
+        return c
+
+    c = fixed()
+    assert {src, dest} <= set(c.stale())
+    c.write()
+    assert fixed().stale() == [], "applying the table twice changes nothing"
+
+    after = {p: json.loads(p.read_text("utf-8"))["features"] for p in (src, dest)}
+    assert sum(map(len, after.values())) == total
+    assert all(f["properties"]["src_shape_id"] != uid for f in after[src])
+    moved = next(f for f in after[dest] if f["properties"]["src_shape_id"] == uid)
+    assert moved["id"].startswith(f"DOM:ADM2:{dest.stem}.")
+    assert moved["properties"]["adm1ISO"] == moved["properties"]["parentISO"] == dest.stem
+    assert moved["properties"]["parentID"] == f"DOM:ADM1:{dest.stem}"
+    assert moved["geometry"] == feature["geometry"]
+
+
+def test_parent_fixes_empty_the_unassigned_part(data_copy: Path) -> None:
+    dom = data_copy / "earth" / "DOM"
+    part, *_ = sorted((dom / "ADM2").glob("*.geojson"))
+    key, loose = part.stem, part.with_name("unassigned.geojson")
+    part.rename(loose)
+    uids = [
+        f["properties"]["src_shape_id"] for f in json.loads(loose.read_text("utf-8"))["features"]
+    ]
+    c = fz.Country(dom)
+    c.parents = {"ADM2": dict.fromkeys(uids, key)}
+    c.finalize()
+    assert loose in c.stale() and part in c.stale()
+    c.write()
+    assert part.exists() and not loose.exists()
+    assert c.stale() == []
+
+
+def test_parent_fixes_name_real_features_and_parents(real_data: Path) -> None:
+    """Every entry of the committed table matches the committed data."""
+    for iso3, levels in parent_fixes().items():
+        country = real_data / "earth" / iso3
+        if not (country / f"{iso3}_ADM1.geojson").exists():
+            pytest.skip(f"{iso3} is not in this checkout")
+        adm1 = json.loads((country / f"{iso3}_ADM1.geojson").read_text("utf-8"))["features"]
+        keys = {f["id"].split(":", 2)[2] for f in adm1}
+        for level, parents in levels.items():
+            assert set(parents.values()) <= keys
+            for key in set(parents.values()):
+                part = json.loads((country / level / f"{key}.geojson").read_text("utf-8"))
+                here = {f["properties"]["src_shape_id"] for f in part["features"]}
+                assert {uid for uid, k in parents.items() if k == key} <= here, (iso3, key)
