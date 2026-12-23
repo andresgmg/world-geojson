@@ -143,14 +143,17 @@ the point. It is one this project can actually honour.
 - **The South China Sea.** Natural Earth draws the Paracel Islands inside
   China and the Spratly Islands and Scarborough Reef as units of their own
   with no code; those two are not published. The Senkaku/Diaoyu Islands and
-  Dokdo/Takeshima are not drawn at all.
+  Dokdo/Takeshima are not drawn at all. Vietnam's district layer includes
+  Hoang Sa (the Paracels) and Truong Sa (the Spratlys); they are published as
+  the source has them, `unassigned`, with no province. The `CHN` and `VNM`
+  manifests record this.
 - **Baikonur.** Kazakh territory leased to Russia until 2050; Natural Earth
   draws it apart, and here `KAZ` includes it.
 
 Of the manifests, `FLK`, `SGS`, `XKX`, `SRB`, `RUS`, `UKR`, `GIB`, `MAR`,
 `ESH`, `SOM`, `SDN`, `SSD`, `EGY`, `KEN`, `ERI`, `IOT`, `MUS`, `ATF`, `MDG`,
-`COM`, `MYT`, `TWN`, `CHN`, `IND`, `PAK`, `PSE`, `ISR`, `SYR`, `CYP`, `GEO`
-and `KAZ` carry such a note today; Chile's does not yet.
+`COM`, `MYT`, `TWN`, `CHN`, `IND`, `PAK`, `PSE`, `ISR`, `SYR`, `CYP`, `GEO`,
+`KAZ` and `VNM` carry such a note today; Chile's does not yet.
 
 ## Naming
 

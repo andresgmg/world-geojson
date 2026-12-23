@@ -16,12 +16,30 @@
     "BRA ADM2: Quixaba (PB) and Várzea (RN) were published with a '-2' suffix while",
     "a namesake from the next state was filed beside them. parent_fixes.json moved",
     "the namesakes out; the suffix stays, so that an id already in use does not",
-    "come to mean another municipality."
+    "come to mean another municipality.",
+    "",
+    "CHN ADM2: Weixian (Hebei), Banmaxian (Qinghai) and Changhaixian (Liaoning) gained",
+    "namesakes from parent_fixes.json. The units already there keep their ids and the",
+    "newcomers take the next suffixes, for the same reason as Brazil's."
   ],
   "BRA": {
     "ADM2": {
       "56859067B6462044474109": "BR-PB.quixaba-2",
       "56859067B38668332786629": "BR-RN.varzea-2"
+    }
+  },
+  "CHN": {
+    "ADM2": {
+      "17275852B16095129082560": "CN-HE.weixian",
+      "17275852B64817974651819": "CN-HE.weixian-2",
+      "17275852B18322727061238": "CN-HE.weixian-3",
+      "17275852B26462026898013": "CN-LN.changhaixian",
+      "17275852B28680875187505": "CN-LN.changhaixian-2",
+      "17275852B12997706676088": "CN-LN.changhaixian-3",
+      "17275852B32574814957612": "CN-LN.changhaixian-4",
+      "17275852B8642781403558": "CN-LN.changhaixian-5",
+      "17275852B99290886399570": "CN-QH.banmaxian",
+      "17275852B52151949988531": "CN-QH.banmaxian-2"
     }
   },
   "EGY": {

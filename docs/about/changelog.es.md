@@ -6,6 +6,106 @@ datos según [Versionado y estabilidad](versioning.md).
 
 ## Sin publicar
 
+### Corregido — distritos de China y Vietnam en la provincia equivocada
+
+- **48 de los 2.391 condados de China y 23 de los 708 distritos de Vietnam
+  cambian de provincia**, por la misma causa que los municipios de Brasil de más
+  abajo: 63 fronterizos estaban archivados en una vecina (Vu Thu, de Thái Bình,
+  estaba en Nam Định), y ocho insulares en ninguna.
+- Las provincias son las de los códigos oficiales de cada país, leídos de
+  recopilaciones públicas: los del Ministerio de Asuntos Civiles para China
+  ([areacodes](https://github.com/yescallop/areacodes)) y los de la Oficina
+  General de Estadística, previos a la reforma de 2025, para Vietnam
+  ([hanhchinhvn](https://github.com/madnh/hanhchinhvn)).
+- Cambian los mismos campos que en Brasil: el archivo de parte, `adm1ISO`,
+  `parentISO`, `parentID` y el `id` de la feature. **Si guardas alguno de estos
+  ids, actualízalo** con las tablas de abajo. Ningún id pasa a designar otro
+  lugar.
+- `CHN/ADM2/unassigned.geojson` desaparece. El de Vietnam conserva a propósito
+  dos distritos insulares en disputa, Hoang Sa y Truong Sa, sin provincia. Ver
+  [Fronteras disputadas](disputed-boundaries.md).
+
+China; todos los ids empiezan por `CHN:ADM2:`.
+
+| Condado | Id antiguo | Id nuevo |
+|---|---|---|
+| Banmaxian | `CN-SC.banmaxian` | `CN-QH.banmaxian-2` |
+| Caoxian | `CN-HA.caoxian` | `CN-SD.caoxian` |
+| Changhaixian | `unassigned.changhaixian` | `CN-LN.changhaixian-3` |
+| Changhaixian | `unassigned.changhaixian-2` | `CN-LN.changhaixian-4` |
+| Changhaixian | `unassigned.changhaixian-3` | `CN-LN.changhaixian-5` |
+| Changwuxian | `CN-GS.changwuxian` | `CN-SN.changwuxian` |
+| Cixian | `CN-HA.cixian` | `CN-HE.cixian` |
+| Dachanghuizuzizhixian | `CN-BJ.dachanghuizuzizhixian` | `CN-HE.dachanghuizuzizhixian` |
+| Daishanxian | `unassigned.daishanxian` | `CN-ZJ.daishanxian` |
+| Dangshanxian | `CN-HA.dangshanxian` | `CN-AH.dangshanxian` |
+| Daxingxian | `CN-HE.daxingxian` | `CN-BJ.daxingxian` |
+| Dongmingxian | `CN-HA.dongmingxian` | `CN-SD.dongmingxian` |
+| Fengxian | `CN-AH.fengxian` | `CN-JS.fengxian` |
+| Gaochunxian | `CN-AH.gaochunxian` | `CN-JS.gaochunxian` |
+| Huayingshi | `CN-CQ.huayingshi` | `CN-SC.huayingshi` |
+| Huayuanxian | `CN-GZ.huayuanxian` | `CN-HN.huayuanxian` |
+| Jiangpuxian | `CN-AH.jiangpuxian` | `CN-JS.jiangpuxian` |
+| Jinghaixian | `CN-HE.jinghaixian` | `CN-TJ.jinghaixian` |
+| Jingjingxian | `CN-SX.jingjingxian` | `CN-HE.jingjingxian` |
+| Jingyuanxian | `CN-GS.jingyuanxian-2` | `CN-NX.jingyuanxian` |
+| Junlianxian | `CN-YN.junlianxian` | `CN-SC.junlianxian` |
+| Lingtaixian | `CN-SN.lingtaixian` | `CN-GS.lingtaixian` |
+| Linquanxian | `CN-HA.linquanxian` | `CN-AH.linquanxian` |
+| Maquxian | `CN-QH.maquxian` | `CN-GS.maquxian` |
+| Ninggangxian | `CN-HN.ninggangxian` | `CN-JX.ninggangxian` |
+| Pingluxian | `CN-HA.pingluxian` | `CN-SX.pingluxian` |
+| Qingpuxian | `CN-ZJ.qingpuxian` | `CN-SH.qingpuxian` |
+| Rongchangxian | `CN-SC.rongchangxian` | `CN-CQ.rongchangxian` |
+| Shengsixian | `unassigned.shengsixian` | `CN-ZJ.shengsixian` |
+| Shexian | `CN-SX.shexian` | `CN-HE.shexian` |
+| Shishoushi | `CN-HN.shishoushi` | `CN-HB.shishoushi` |
+| Shuiningxian | `CN-AH.shuiningxian` | `CN-JS.shuiningxian` |
+| Sipingshi | `CN-LN.sipingshi` | `CN-JL.sipingshi` |
+| Susongxian | `CN-HB.susongxian` | `CN-AH.susongxian` |
+| Tongchengxian | `CN-HN.tongchengxian` | `CN-HB.tongchengxian` |
+| Weishanxian | `CN-JS.weishanxian` | `CN-SD.weishanxian` |
+| Weixian | `CN-HA.weixian` | `CN-HE.weixian-3` |
+| Wuqiaoxian | `CN-SD.wuqiaoxian` | `CN-HE.wuqiaoxian` |
+| Wushengxian | `CN-CQ.wushengxian` | `CN-SC.wushengxian` |
+| Xianhaexian | `CN-TJ.xianhaexian` | `CN-HE.xianhaexian` |
+| Xichuanxian | `CN-HB.xichuanxian` | `CN-HA.xichuanxian` |
+| Xinxian | `CN-HB.xinxian` | `CN-HA.xinxian` |
+| Yanshanxian | `CN-SD.yanshanxian` | `CN-HE.yanshanxian` |
+| Yunchengxian | `CN-HA.yunchengxian` | `CN-SX.yunchengxian` |
+| Yutianxian | `CN-TJ.yutianxian` | `CN-HE.yutianxian` |
+| Zhengningxian | `CN-SN.zhengningxian` | `CN-GS.zhengningxian` |
+| Zhenpingxian | `CN-CQ.zhenpingxian` | `CN-SN.zhenpingxian` |
+| Zhuxixian | `CN-CQ.zhuxixian` | `CN-HB.zhuxixian` |
+
+Vietnam; todos los ids empiezan por `VNM:ADM2:`.
+
+| Distrito | Id antiguo | Id nuevo |
+|---|---|---|
+| An Duong | `VN-61.an-duong` | `VN-HP.an-duong` |
+| An Lao | `VN-61.an-lao` | `VN-HP.an-lao` |
+| Bach Long Vi | `unassigned.bach-long-vi` | `VN-HP.bach-long-vi` |
+| Binh Giang | `VN-66.binh-giang` | `VN-61.binh-giang` |
+| Chau Thanh | `VN-CT.chau-thanh` | `VN-73.chau-thanh` |
+| Chau Thanh A | `VN-CT.chau-thanh-a` | `VN-73.chau-thanh-a` |
+| Con Co | `unassigned.con-co` | `VN-25.con-co` |
+| Dong Trieu | `VN-61.dong-trieu` | `VN-13.dong-trieu` |
+| Hiep Hoa | `VN-HN.hiep-hoa` | `VN-54.hiep-hoa` |
+| Hung Yen | `VN-63.hung-yen` | `VN-66.hung-yen` |
+| Khoai Chau | `VN-HN.khoai-chau` | `VN-66.khoai-chau` |
+| Me Linh | `VN-70.me-linh` | `VN-HN.me-linh` |
+| My Duc | `VN-14.my-duc` | `VN-HN.my-duc` |
+| Phu Quy | `unassigned.phu-quy` | `VN-40.phu-quy` |
+| Quang Yen | `VN-HP.quang-yen` | `VN-13.quang-yen` |
+| Son Tay | `VN-28.son-tay` | `VN-29.son-tay` |
+| Song Lo | `VN-68.song-lo` | `VN-70.song-lo` |
+| Thanh Mien | `VN-66.thanh-mien` | `VN-61.thanh-mien` |
+| Tu Son | `VN-HN.tu-son` | `VN-56.tu-son` |
+| Van Giang | `VN-HN.van-giang` | `VN-66.van-giang` |
+| Vinh Tuong | `VN-HN.vinh-tuong` | `VN-70.vinh-tuong` |
+| Vu Thu | `VN-67.vu-thu` | `VN-20.vu-thu` |
+| Yen Dung | `VN-56.yen-dung` | `VN-54.yen-dung` |
+
 ### Corregido — municipios de Brasil en el estado equivocado
 
 - **61 de los 5.570 municipios de Brasil cambian de estado**: 58 fronterizos

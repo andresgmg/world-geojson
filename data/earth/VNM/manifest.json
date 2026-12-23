@@ -24,7 +24,7 @@
       "public-domain"
     ]
   },
-  "notes": "Provinces and districts predate the 2025 reform, which merged the 63 provinces into 34 and abolished the district level. Côn Đảo, a district of Bà Rịa–Vũng Tàu, comes upstream as a 64th first-level unit sharing that province's code (VN-43); its code is cleared and it is keyed by name.",
+  "notes": "Provinces and districts predate the 2025 reform, which merged the 63 provinces into 34 and abolished the district level. Côn Đảo, a district of Bà Rịa–Vũng Tàu, comes upstream as a 64th first-level unit sharing that province's code (VN-43); its code is cleared and it is keyed by name. Hoang Sa (the Paracel Islands) and Truong Sa (the Spratly Islands) are claimed by several countries and are published without a province. See Disputed boundaries.",
   "datasets": [
     {
       "level": "ADM0",
@@ -94,8 +94,8 @@
     {
       "level": "ADM2",
       "path": "data/earth/VNM/VNM_ADM2.geojson",
-      "bytes": 4017083,
-      "sha256": "caaf794a59b07f9ba4674027323eba74c772a4de4ca13ca3e05abe62288fa05e",
+      "bytes": 4017197,
+      "sha256": "16dd7d7e9383fc7559aa68b3676fe96bf0d4bedb977b52f75ef7b2cd76765db0",
       "features": 708,
       "bbox": [
         102.144078,
@@ -118,7 +118,7 @@
         "src_shape_id"
       ],
       "preview": "data/earth/VNM/preview/VNM_ADM2.preview.geojson",
-      "preview_bytes": 361890,
+      "preview_bytes": 361875,
       "split_by": "ADM1",
       "parts": [
         {
@@ -332,18 +332,18 @@
         },
         {
           "path": "data/earth/VNM/ADM2/VN-13.geojson",
-          "bytes": 136427,
-          "sha256": "670ef288ef9239dd3a555f66ece62fe9c7ebb48610bdd1c07c5041467b1ec7e9",
-          "features": 12,
+          "bytes": 146272,
+          "sha256": "cc97fbecc3479737c72c004c17296356995aabc966602b0e01aec3f258262053",
+          "features": 14,
           "bbox": [
-            106.658376,
+            106.43919,
             20.716456,
             108.086297,
             21.665155
           ],
           "geometry_types": {
             "MultiPolygon": 8,
-            "Polygon": 4
+            "Polygon": 6
           },
           "properties": [
             "adm1ISO",
@@ -359,9 +359,9 @@
         },
         {
           "path": "data/earth/VNM/ADM2/VN-14.geojson",
-          "bytes": 73289,
-          "sha256": "f461663a978d5d73052f4997a244f296b3d78b381113685bc5cbba743e1f4910",
-          "features": 12,
+          "bytes": 67837,
+          "sha256": "ff9c6f796da71e92b30d10dd18edc350bab33d9dce39b6b45228c5791be2dd0b",
+          "features": 11,
           "bbox": [
             104.836522,
             20.305359,
@@ -369,7 +369,7 @@
             21.112647
           ],
           "geometry_types": {
-            "Polygon": 12
+            "Polygon": 11
           },
           "properties": [
             "adm1ISO",
@@ -411,9 +411,9 @@
         },
         {
           "path": "data/earth/VNM/ADM2/VN-20.geojson",
-          "bytes": 26205,
-          "sha256": "c6f4bedcc877f50ce54a6844565a008f243f5a749e6f8839d2f041bbc1adacd6",
-          "features": 7,
+          "bytes": 30829,
+          "sha256": "ad11ea99beffd7e0f3bcefdde79f993e6862ba3337e746d68ec4aa0ef23241e8",
+          "features": 8,
           "bbox": [
             106.10967,
             20.244052,
@@ -421,7 +421,7 @@
             20.728849
           ],
           "geometry_types": {
-            "Polygon": 7
+            "Polygon": 8
           },
           "properties": [
             "adm1ISO",
@@ -545,18 +545,18 @@
         },
         {
           "path": "data/earth/VNM/ADM2/VN-25.geojson",
-          "bytes": 59466,
-          "sha256": "2aaf650e873425903be822b5a5b3e2fced31b743f540b36c2bcd97c3abc74bad",
-          "features": 9,
+          "bytes": 60069,
+          "sha256": "aca074960c08e04aeae2b2fbb5a696e2d7d03eabe87a3b83de5111ab852df56a",
+          "features": 10,
           "bbox": [
             106.514295,
             16.30149,
             107.389289,
-            17.162226
+            17.166343
           ],
           "geometry_types": {
             "MultiPolygon": 1,
-            "Polygon": 8
+            "Polygon": 9
           },
           "properties": [
             "adm1ISO",
@@ -626,9 +626,9 @@
         },
         {
           "path": "data/earth/VNM/ADM2/VN-28.geojson",
-          "bytes": 93096,
-          "sha256": "09d7fd0b7ef6d4dc8c53ac655e66836c9bb6963981dad9bd1d079fe8e57b8417",
-          "features": 10,
+          "bytes": 87248,
+          "sha256": "196c76963a0e82f7e157542daddf4382b7b9fcff3375a59a7b11c9f0e77756c5",
+          "features": 9,
           "bbox": [
             107.332542,
             13.919631,
@@ -636,7 +636,7 @@
             15.417469
           ],
           "geometry_types": {
-            "Polygon": 10
+            "Polygon": 9
           },
           "properties": [
             "adm1ISO",
@@ -652,18 +652,18 @@
         },
         {
           "path": "data/earth/VNM/ADM2/VN-29.geojson",
-          "bytes": 68931,
-          "sha256": "779b163563dbc5e258a24786884e90864218107b156d7744e3b466eb02678684",
-          "features": 13,
+          "bytes": 74779,
+          "sha256": "8547312d4234be0e84d0eb0c1b6201c5239fc6ad3b17a3c5eebe74beffffafc3",
+          "features": 14,
           "bbox": [
-            108.260904,
+            108.236097,
             14.532992,
             109.143251,
             15.433271
           ],
           "geometry_types": {
             "MultiPolygon": 1,
-            "Polygon": 12
+            "Polygon": 13
           },
           "properties": [
             "adm1ISO",
@@ -916,17 +916,17 @@
         },
         {
           "path": "data/earth/VNM/ADM2/VN-40.geojson",
-          "bytes": 55753,
-          "sha256": "37429edea7a6b3d91ad3cd416cc59143e86041d76117696d7c1c3cf44148a189",
-          "features": 9,
+          "bytes": 57573,
+          "sha256": "36606d6ead8a8c58b883bf60a7c9e79078ebd3b9cc62ce9ada40e9796f335b94",
+          "features": 10,
           "bbox": [
             107.394199,
-            10.569099,
-            108.875917,
+            10.485376,
+            108.969252,
             11.555579
           ],
           "geometry_types": {
-            "MultiPolygon": 1,
+            "MultiPolygon": 2,
             "Polygon": 8
           },
           "properties": [
@@ -1230,17 +1230,17 @@
         },
         {
           "path": "data/earth/VNM/ADM2/VN-54.geojson",
-          "bytes": 49056,
-          "sha256": "4b65bbf3eec4e2d2a2cdd71b33a5c64267a2697c755db13fd22063a16ee20ef0",
-          "features": 8,
+          "bytes": 57858,
+          "sha256": "ca22fef4f58b17a93eabecb3a88b90580df090b36287c8dbb928a1f11c494df2",
+          "features": 10,
           "bbox": [
-            106.003102,
-            21.149199,
+            105.880669,
+            21.121951,
             107.033338,
             21.626064
           ],
           "geometry_types": {
-            "Polygon": 8
+            "Polygon": 10
           },
           "properties": [
             "adm1ISO",
@@ -1282,14 +1282,14 @@
         },
         {
           "path": "data/earth/VNM/ADM2/VN-56.geojson",
-          "bytes": 28181,
-          "sha256": "97017e0747fcd352d426a77ecc43f2d22bf8a1fdfbfe61673b3d0cb8e918f158",
+          "bytes": 26478,
+          "sha256": "97144bcfed96e7f8b3bd192685c16955b2e69eee41db9075f49d38f6853cdaa0",
           "features": 8,
           "bbox": [
             105.902828,
             20.969475,
-            106.337129,
-            21.287526
+            106.31193,
+            21.264296
           ],
           "geometry_types": {
             "Polygon": 8
@@ -1387,17 +1387,17 @@
         },
         {
           "path": "data/earth/VNM/ADM2/VN-61.geojson",
-          "bytes": 53538,
-          "sha256": "3cc50e9e140e19d5c9668dfe7fab5445b06cada5831faee5d5a14b71303dd8c4",
-          "features": 13,
+          "bytes": 47588,
+          "sha256": "05a8b57b57b6c6ed4b44cc1ba0293eff4471f48eb2b0d0c37f63953646417d21",
+          "features": 12,
           "bbox": [
-            106.127354,
-            20.68989,
-            106.718739,
+            106.124369,
+            20.684383,
+            106.611436,
             21.236079
           ],
           "geometry_types": {
-            "Polygon": 13
+            "Polygon": 12
           },
           "properties": [
             "adm1ISO",
@@ -1413,17 +1413,16 @@
         },
         {
           "path": "data/earth/VNM/ADM2/VN-63.geojson",
-          "bytes": 23142,
-          "sha256": "6970af9bd0fc6df67e04886f3a8e01ed13e57bc71a28d694af7a9e826f4683e7",
-          "features": 7,
+          "bytes": 20818,
+          "sha256": "b47ee6f3075d1569e88c1333eca5874bc63ffb7f57379b94c417a895c9ca47a7",
+          "features": 6,
           "bbox": [
             105.768582,
             20.362918,
             106.183309,
-            20.71594
+            20.704364
           ],
           "geometry_types": {
-            "MultiPolygon": 1,
             "Polygon": 6
           },
           "properties": [
@@ -1440,16 +1439,17 @@
         },
         {
           "path": "data/earth/VNM/ADM2/VN-66.geojson",
-          "bytes": 29400,
-          "sha256": "f067eeb490c72ec3eee89798bccc777a78357a628441bae8dc911ae9e42a397f",
-          "features": 9,
+          "bytes": 29614,
+          "sha256": "27992ae9b2f5cf387f1b94b6f7ec5a740712037c92e353fe5ebc2404240b442f",
+          "features": 10,
           "bbox": [
-            105.9613,
+            105.895429,
             20.603096,
-            106.287746,
+            106.269528,
             21.007209
           ],
           "geometry_types": {
+            "MultiPolygon": 1,
             "Polygon": 9
           },
           "properties": [
@@ -1466,18 +1466,18 @@
         },
         {
           "path": "data/earth/VNM/ADM2/VN-67.geojson",
-          "bytes": 39667,
-          "sha256": "e4e1b232c3dbce1684322adf872291c20ecffc1f73676f45bda96d6707f266ab",
-          "features": 11,
+          "bytes": 35043,
+          "sha256": "e9bc7c067818584576a5069bfdc12522eaa28200c6c55e762b4ea4df6b7d3640",
+          "features": 10,
           "bbox": [
             105.92405,
             19.88846,
             106.591923,
-            20.521669
+            20.499008
           ],
           "geometry_types": {
             "MultiPolygon": 1,
-            "Polygon": 10
+            "Polygon": 9
           },
           "properties": [
             "adm1ISO",
@@ -1493,9 +1493,9 @@
         },
         {
           "path": "data/earth/VNM/ADM2/VN-68.geojson",
-          "bytes": 65544,
-          "sha256": "9b762eea2e23c5c588f6025abb991dc1a02b593abc7f842d9d60f1118a97f38f",
-          "features": 14,
+          "bytes": 61997,
+          "sha256": "d34f4fa43ec7f7171b964f73aea0ca781a53819ccb41731b3930d90862ff1b9c",
+          "features": 13,
           "bbox": [
             104.815401,
             20.917027,
@@ -1503,7 +1503,7 @@
             21.719621
           ],
           "geometry_types": {
-            "Polygon": 14
+            "Polygon": 13
           },
           "properties": [
             "adm1ISO",
@@ -1545,17 +1545,17 @@
         },
         {
           "path": "data/earth/VNM/ADM2/VN-70.geojson",
-          "bytes": 33180,
-          "sha256": "157ef53681be2bb4bd76d0db83d3ad946bc4c37f4a3e07ed392dd2abf3000682",
-          "features": 8,
+          "bytes": 36225,
+          "sha256": "cb56a95221957c65837be141b0659018ff7e0294b8d9d95a99fee16821c6ca85",
+          "features": 9,
           "bbox": [
-            105.423458,
-            21.122094,
+            105.322561,
+            21.154104,
             105.792899,
             21.573842
           ],
           "geometry_types": {
-            "Polygon": 8
+            "Polygon": 9
           },
           "properties": [
             "adm1ISO",
@@ -1623,17 +1623,17 @@
         },
         {
           "path": "data/earth/VNM/ADM2/VN-73.geojson",
-          "bytes": 18733,
-          "sha256": "fbabcd89d36218b40c37d617420af0baaa805585ccace8452e3bba862c7729bb",
-          "features": 5,
+          "bytes": 24202,
+          "sha256": "543fdcf89630a6d3cc5053f6b7196f88b0a7a28761ac4a81df00f7fa3a3a2caa",
+          "features": 7,
           "bbox": [
             105.328639,
             9.582294,
-            105.867111,
-            9.922677
+            105.896806,
+            9.994115
           ],
           "geometry_types": {
-            "Polygon": 5
+            "Polygon": 7
           },
           "properties": [
             "adm1ISO",
@@ -1649,17 +1649,17 @@
         },
         {
           "path": "data/earth/VNM/ADM2/VN-CT.geojson",
-          "bytes": 26581,
-          "sha256": "8319af8418d5240e2a1304eb2931f0a35c76f33d7ca4cece2ba8da855cf451e5",
-          "features": 11,
+          "bytes": 21112,
+          "sha256": "aac43b4c7fa3d46e749b1f4566e48d1b3ad64bd2b11302944788908ea6d37477",
+          "features": 9,
           "bbox": [
             105.225753,
-            9.860248,
-            105.896806,
+            9.919608,
+            105.845472,
             10.325289
           ],
           "geometry_types": {
-            "Polygon": 11
+            "Polygon": 9
           },
           "properties": [
             "adm1ISO",
@@ -1701,17 +1701,17 @@
         },
         {
           "path": "data/earth/VNM/ADM2/VN-HN.geojson",
-          "bytes": 99321,
-          "sha256": "50b8dd91bc81ccbdf08fc49c209f51c396cd08642110c7c14fddb9e2447e75a1",
-          "features": 33,
+          "bytes": 93055,
+          "sha256": "b3a22e2c289821afe0699f9db5d127c460d9a695e504ef550c13e5807bf64f38",
+          "features": 30,
           "bbox": [
             105.284899,
-            20.612116,
-            106.042286,
-            21.436958
+            20.564515,
+            106.020072,
+            21.385082
           ],
           "geometry_types": {
-            "Polygon": 33
+            "Polygon": 30
           },
           "properties": [
             "adm1ISO",
@@ -1727,18 +1727,18 @@
         },
         {
           "path": "data/earth/VNM/ADM2/VN-HP.geojson",
-          "bytes": 56316,
-          "sha256": "728564b630017978095c2e0d59d45d82cc04d9f51bcc3f8af7254bb1f7d2c9c3",
-          "features": 13,
+          "bytes": 60505,
+          "sha256": "a2449b5072bdf0afb3109e6a510118ef243c196afe25f2692bfe78918bbdefd8",
+          "features": 15,
           "bbox": [
             106.400548,
-            20.598022,
-            107.161975,
-            21.036343
+            20.123601,
+            107.743095,
+            21.021215
           ],
           "geometry_types": {
             "MultiPolygon": 2,
-            "Polygon": 11
+            "Polygon": 13
           },
           "properties": [
             "adm1ISO",
@@ -1806,18 +1806,17 @@
         },
         {
           "path": "data/earth/VNM/ADM2/unassigned.geojson",
-          "bytes": 70301,
-          "sha256": "953a3f7fe34025a5ad694a18eea4816497683daad8c9f96416498888df2d72e4",
-          "features": 5,
+          "bytes": 67141,
+          "sha256": "a3c70750623a49bc5fb084b4b72f8df668916ffae942bb77f6147d52120b1bf3",
+          "features": 2,
           "bbox": [
-            107.331565,
+            109.469421,
             7.180931,
             117.835457,
-            20.146045
+            17.121968
           ],
           "geometry_types": {
-            "MultiPolygon": 3,
-            "Polygon": 2
+            "MultiPolygon": 2
           },
           "properties": [
             "adm1ISO",
@@ -1837,7 +1836,7 @@
       "license": "CC-BY-3.0-IGO",
       "src_provider": "OCHA ROAP, Government of Viet Nam",
       "src_year": "2020",
-      "unassigned": 5
+      "unassigned": 2
     }
   ]
 }

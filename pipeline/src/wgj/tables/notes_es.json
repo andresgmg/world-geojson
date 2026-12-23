@@ -665,8 +665,8 @@
     "es": "geoBoundaries solo publica el ADM3. Hay un salto de niveles."
   },
   "VNM": {
-    "en": "Provinces and districts predate the 2025 reform, which merged the 63 provinces into 34 and abolished the district level. Côn Đảo, a district of Bà Rịa–Vũng Tàu, comes upstream as a 64th first-level unit sharing that province's code (VN-43); its code is cleared and it is keyed by name.",
-    "es": "Las provincias y los distritos son anteriores a la reforma de 2025, que fusionó las 63 provincias en 34 y suprimió el nivel de distrito. Côn Đảo, un distrito de Bà Rịa–Vũng Tàu, viene en la fuente como una 64.ª unidad de primer nivel con el código de esa provincia (VN-43); aquí se le quita el código y se identifica por su nombre."
+    "en": "Provinces and districts predate the 2025 reform, which merged the 63 provinces into 34 and abolished the district level. Côn Đảo, a district of Bà Rịa–Vũng Tàu, comes upstream as a 64th first-level unit sharing that province's code (VN-43); its code is cleared and it is keyed by name. Hoang Sa (the Paracel Islands) and Truong Sa (the Spratly Islands) are claimed by several countries and are published without a province. See Disputed boundaries.",
+    "es": "Las provincias y los distritos son anteriores a la reforma de 2025, que fusionó las 63 provincias en 34 y suprimió el nivel de distrito. Côn Đảo, un distrito de Bà Rịa–Vũng Tàu, viene en la fuente como una 64.ª unidad de primer nivel con el código de esa provincia (VN-43); aquí se le quita el código y se identifica por su nombre. Hoang Sa (las islas Paracel) y Truong Sa (las islas Spratly) las reclaman varios países y se publican sin provincia. Ver Fronteras disputadas."
   },
   "VUT": {
     "en": "Provinces (ADM1) are copyleft (ODbL) and not published, so the area councils have no ADM1 above them.",

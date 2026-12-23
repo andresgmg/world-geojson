@@ -41,14 +41,15 @@ def test_corrections_are_keyed_by_upstream_id() -> None:
     fixes = registry.shapeiso_fixes()
     assert fixes["USA"]["ADM1"]["66186276B38006515706420"] == "US-SD"
     assert fixes["BLZ"]["ADM2"] == {"*": ""}
-    assert registry.id_overrides() == {
-        "BRA": {
-            "ADM2": {
-                "56859067B6462044474109": "BR-PB.quixaba-2",
-                "56859067B38668332786629": "BR-RN.varzea-2",
-            }
-        },
-        "EGY": {"ADM2": {"37247803B47370411243252": "suhag-3"}},
+    overrides = registry.id_overrides()
+    assert set(overrides) == {"BRA", "CHN", "EGY"}
+    assert overrides["EGY"] == {"ADM2": {"37247803B47370411243252": "suhag-3"}}
+    assert overrides["BRA"]["ADM2"]["56859067B6462044474109"] == "BR-PB.quixaba-2"
+    parents = registry.parent_fixes()
+    assert {c: len(levels["ADM2"]) for c, levels in parents.items()} == {
+        "BRA": 61,
+        "CHN": 48,
+        "VNM": 23,
     }
-    assert registry.parent_fixes()["BRA"]["ADM2"]["56859067B80116249125616"] == "BR-SP"
+    assert parents["BRA"]["ADM2"]["56859067B80116249125616"] == "BR-SP"
     assert registry.name_fixes()["CHN"]["ADM2"]["17275852B34966799109471"] == "Macao"
