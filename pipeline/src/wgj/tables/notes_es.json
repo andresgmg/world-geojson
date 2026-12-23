@@ -72,6 +72,10 @@
     "en": "geoBoundaries ADM1 (32) and ADM2 (34) are near-identical; likely a duplicated tier.",
     "es": "El ADM1 (32) y el ADM2 (34) de geoBoundaries son casi idénticos; probablemente un nivel duplicado."
   },
+  "BTN": {
+    "en": "The 20 first-level outlines are drawn from the gewogs: upstream's own layer has them displaced.",
+    "es": "Los 20 contornos de primer nivel se dibujan a partir de los gewogs: la capa de origen los tiene desplazados."
+  },
   "BWA": {
     "en": "Districts (ADM1) are copyleft (CC-BY-SA) and not published, so the sub-districts have no ADM1 above them.",
     "es": "Los distritos (ADM1) son copyleft (CC-BY-SA) y no se publican, así que los subdistritos no tienen un ADM1 por encima."
@@ -260,6 +264,10 @@
     "en": "geoBoundaries' subdivisions for Iran are copyleft (ODbL and CC-BY-SA); only the Natural Earth outline is published.",
     "es": "Las subdivisiones de geoBoundaries para Irán son copyleft (ODbL y CC-BY-SA); solo se publica el contorno de Natural Earth."
   },
+  "IRQ": {
+    "en": "The 18 first-level outlines are drawn from the districts: upstream's own layer shrinks Baghdad to its center.",
+    "es": "Los 18 contornos de primer nivel se dibujan a partir de los distritos: la capa de origen reduce Bagdad a su centro."
+  },
   "ISL": {
     "en": "ADM1 is ODbL and not published, so the municipalities (74, a 2016 vintage; 64 today) have no ADM1 above them.",
     "es": "El ADM1 es ODbL y no se publica, así que los municipios (74, de 2016; hoy 64) no tienen un ADM1 por encima."
@@ -305,8 +313,8 @@
     "es": "Las subdivisiones de geoBoundaries para Kiribati son copyleft (ODbL); solo se publica el contorno de Natural Earth. El contorno cruza el antimeridiano y se corta en 180°."
   },
   "KOR": {
-    "en": "Municipal-level divisions are the si, gun and gu. Natural Earth does not draw Dokdo (Liancourt Rocks) at all.",
-    "es": "Las divisiones de nivel municipal son los si, gun y gu. Natural Earth no dibuja Dokdo (rocas de Liancourt)."
+    "en": "Municipal-level divisions are the si, gun and gu. The 17 first-level outlines are drawn from them: upstream's own layer shrinks the metropolitan cities. Natural Earth does not draw Dokdo (Liancourt Rocks) at all.",
+    "es": "Las divisiones de nivel municipal son los si, gun y gu. Los 17 contornos de primer nivel se dibujan a partir de ellas: la capa de origen encoge las ciudades metropolitanas. Natural Earth no dibuja Dokdo (rocas de Liancourt)."
   },
   "KWT": {
     "en": "geoBoundaries' subdivisions for Kuwait are copyleft (ODbL); only the Natural Earth outline is published.",

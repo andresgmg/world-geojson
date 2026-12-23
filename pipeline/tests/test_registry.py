@@ -75,6 +75,13 @@ def test_corrections_are_keyed_by_upstream_id() -> None:
         "BO-T",
     }
     assert set(registry.merge_units()) == {"BOL"}
-    provinces = registry.adm1_from_units()["ARG"]
-    assert len(provinces) == 24
+    drawn = registry.adm1_from_units()
+    assert {c: len(names) for c, names in drawn.items()} == {
+        "ARG": 24,
+        "BTN": 20,
+        "IRQ": 18,
+        "KOR": 17,
+    }
+    assert drawn["KOR"]["KR-29"] == "Gwangju" and drawn["IRQ"]["IQ-BG"] == "Baghdad"
+    provinces = drawn["ARG"]
     assert provinces["AR-E"] == "Entre Ríos" and provinces["AR-F"] == "La Rioja"

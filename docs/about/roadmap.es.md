@@ -397,7 +397,6 @@ Registrados, no escondidos.
 | Asignación del nivel municipal sin verificar en 21 territorios | ARM, BGD, CHN, GEO, IDN, KHM, KOR, LKA, MDV, MMR, MYS, NPL, PAK, PHL, PRK, PSE, SGP, SYR, TLS, UZB, VNM | Marcados `verify` y publicados como `review` |
 | 7 territorios sin ADM1 con licencia permisiva | Oceanía | Pendiente de fuente permisiva |
 | Diez nombres de Nueva Zelanda con macrones llegan con doble codificación (`Å\u008ctorohanga`) | NZL ADM2 | Corregido en `name_fixes.json` |
-| Contornos de primer nivel demasiado pequeños o desplazados: Gwangju tiene 133 km² y sus cinco distritos suman 509; Bagdad, 915, y sus unidades suman 5.114 | ADM1 de KOR (7 de 17), IRQ (4 de 18) y BTN (10 de 20) | En origen; las unidades de abajo llevan el padre correcto. Se pueden redibujar a partir de ellas, como los de Argentina |
 | Isla de Navidad, Islas Cocos (Keeling) y Tokelau no publican nada | CXR, CCK, TKL | Sin contorno en Natural Earth con sus códigos, sin subdivisiones en origen |
 | Asignación del nivel municipal sin verificar en 9 territorios | ASM, AUS, FJI, FSM, NZL, PNG, SLB, VUT, WSM | Marcados `verify` y publicados como `review` |
 | Archivos heredados aún en la raíz | `comunas.geojson` y compañía | Obsoletos; se mantienen durante la serie 1.x y se retiran en v2.0.0 |

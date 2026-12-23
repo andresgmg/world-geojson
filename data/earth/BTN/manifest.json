@@ -20,11 +20,11 @@
     "retrieved": "2026-12-02",
     "license": "mixed",
     "licenses": [
-      "CC-BY-3.0",
       "CC-BY-3.0-IGO",
       "public-domain"
     ]
   },
+  "notes": "The 20 first-level outlines are drawn from the gewogs: upstream's own layer has them displaced.",
   "datasets": [
     {
       "level": "ADM0",
@@ -59,14 +59,14 @@
     {
       "level": "ADM1",
       "path": "data/earth/BTN/BTN_ADM1.geojson",
-      "bytes": 64776,
-      "sha256": "19e5360a2198a4d42cbabbf99ad95bdf348ba844ef2bfaf244ad962b4988aeaf",
+      "bytes": 219234,
+      "sha256": "cc22f2e383fb47131409b2e3b166543fc28869ae96d086abaa22bd9b61abf520",
       "features": 20,
       "bbox": [
-        88.752759,
-        26.674909,
-        92.120914,
-        28.341931
+        88.746041,
+        26.700656,
+        92.124754,
+        28.247679
       ],
       "geometry_types": {
         "Polygon": 20
@@ -77,18 +77,17 @@
         "shapeGroup",
         "shapeISO",
         "shapeName",
-        "shapeType",
-        "src_shape_id"
+        "shapeType"
       ],
       "preview": "data/earth/BTN/preview/BTN_ADM1.preview.geojson",
-      "preview_bytes": 7788,
+      "preview_bytes": 13702,
       "simplification": {
         "method": "visvalingam",
         "tolerance_m": 100
       },
-      "license": "CC-BY-3.0",
-      "src_provider": "geoBoundaries, Wikimedia Commons; credit to author 'Babbage'",
-      "src_year": "2010"
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "OCHA ROAP",
+      "src_year": "2020"
     },
     {
       "level": "ADM2",

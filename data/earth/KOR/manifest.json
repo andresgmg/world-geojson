@@ -24,7 +24,7 @@
       "public-domain"
     ]
   },
-  "notes": "Municipal-level divisions are the si, gun and gu. Natural Earth does not draw Dokdo (Liancourt Rocks) at all.",
+  "notes": "Municipal-level divisions are the si, gun and gu. The 17 first-level outlines are drawn from them: upstream's own layer shrinks the metropolitan cities. Natural Earth does not draw Dokdo (Liancourt Rocks) at all.",
   "datasets": [
     {
       "level": "ADM0",
@@ -59,18 +59,18 @@
     {
       "level": "ADM1",
       "path": "data/earth/KOR/KOR_ADM1.geojson",
-      "bytes": 107740,
-      "sha256": "0c62638a835571520604091858e253a4df5f6f16c9ed48cce9398899a623f7bd",
+      "bytes": 277112,
+      "sha256": "a3f689babb2b7157ead726a9e9efd2c3c6e5fcaf4b383bbb40d8f60a642a320c",
       "features": 17,
       "bbox": [
-        124.613617,
-        33.197577,
-        130.920665,
-        38.624335
+        124.611168,
+        33.193832,
+        130.914365,
+        38.599048
       ],
       "geometry_types": {
-        "MultiPolygon": 7,
-        "Polygon": 10
+        "MultiPolygon": 9,
+        "Polygon": 8
       },
       "properties": [
         "parentID",
@@ -78,18 +78,17 @@
         "shapeGroup",
         "shapeISO",
         "shapeName",
-        "shapeType",
-        "src_shape_id"
+        "shapeType"
       ],
       "preview": "data/earth/KOR/preview/KOR_ADM1.preview.geojson",
-      "preview_bytes": 9813,
+      "preview_bytes": 18557,
       "simplification": {
         "method": "visvalingam",
         "tolerance_m": 100
       },
-      "license": "public-domain",
-      "src_provider": "Natural Earth",
-      "src_year": "2021"
+      "license": "CC-BY-3.0",
+      "src_provider": "geoBoundaries, citypopulation.de",
+      "src_year": "2020"
     },
     {
       "level": "ADM2",

@@ -22,6 +22,17 @@ datos según [Versionado y estabilidad](versioning.md).
   Están en la tabla de la sección siguiente.
 - La Rioja ya no se llama «La Roja».
 
+### Corregido — el primer nivel de Corea del Sur, Irak y Bután
+
+- **Sus 55 contornos de primer nivel se dibujan ahora a partir del nivel
+  municipal**, como los de Argentina. La fuente los tenía desplazados o
+  demasiado pequeños, sobre todo los de las ciudades: Bagdad medía 915 km² y
+  ahora 5.114; Gwangju, 133 y ahora 509. Los nombres y los ids no cambian.
+- **La licencia de estos archivos ADM1 cambia con su fuente.** Los de Corea del
+  Sur (CC BY 3.0) e Irak (CC BY 3.0 IGO) eran de dominio público y **ahora
+  exigen atribución**; el de Bután pasa de CC BY 3.0 a CC BY 3.0 IGO. Sus
+  features ya no llevan `src_shape_id`.
+
 ### Corregido — unidades bajo el padre equivocado en otros 11 países
 
 - **52 unidades cambian de padre**, por la misma razón que los municipios de

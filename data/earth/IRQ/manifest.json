@@ -24,6 +24,7 @@
       "public-domain"
     ]
   },
+  "notes": "The 18 first-level outlines are drawn from the districts: upstream's own layer shrinks Baghdad to its center.",
   "datasets": [
     {
       "level": "ADM0",
@@ -58,14 +59,14 @@
     {
       "level": "ADM1",
       "path": "data/earth/IRQ/IRQ_ADM1.geojson",
-      "bytes": 91807,
-      "sha256": "3556c0e758f2702cbf93ba4b8e90c7851425a796b504a73b290cc048e6981902",
+      "bytes": 177733,
+      "sha256": "68b65e70c4d6585d6d5e5bff9ee1353031f03998e0fefaef58e0cd41764bf6ef",
       "features": 18,
       "bbox": [
-        38.794905,
-        28.99913,
-        48.607229,
-        37.333557
+        38.794836,
+        29.069527,
+        48.623795,
+        37.377264
       ],
       "geometry_types": {
         "Polygon": 18
@@ -76,18 +77,17 @@
         "shapeGroup",
         "shapeISO",
         "shapeName",
-        "shapeType",
-        "src_shape_id"
+        "shapeType"
       ],
       "preview": "data/earth/IRQ/preview/IRQ_ADM1.preview.geojson",
-      "preview_bytes": 8379,
+      "preview_bytes": 12005,
       "simplification": {
         "method": "visvalingam",
         "tolerance_m": 100
       },
-      "license": "public-domain",
-      "src_provider": "geoBoundaries, Wikimedia Commons",
-      "src_year": "2022"
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Iraq Central Statistics Office, OCHA Iraq",
+      "src_year": "2021"
     },
     {
       "level": "ADM2",
