@@ -1,0 +1,18 @@
+{
+  "$comment": [
+    "Units that upstream split in several features, joined by `wgj build` and `wgj",
+    "build --repair`. Keyed by ISO3, then level (one that is not split in parts),",
+    "then the `src_shape_id` of the feature to keep; the value lists those of its",
+    "other pieces, which are dropped once their geometry is merged.",
+    "",
+    "BOL ADM2: Gualberto Villarroel (La Paz) comes in two adjoining pieces, the",
+    "larger named 'Gualberto Villarroe'. Joined, the provinces are the official 112."
+  ],
+  "BOL": {
+    "ADM2": {
+      "80513517B50126659359990": [
+        "80513517B19707809734230"
+      ]
+    }
+  }
+}

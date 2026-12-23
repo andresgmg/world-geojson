@@ -1,0 +1,40 @@
+{
+  "$comment": [
+    "Countries whose ADM1 is drawn from their own municipal tier instead of",
+    "upstream's ADM1 layer, by `wgj build` and `wgj build --repair`: the municipal",
+    "units of each parent are dissolved into one outline. Keyed by ISO3, then the",
+    "ADM1 key (an ISO 3166-2 code); the value is the `shapeName`. Every ADM1 unit of",
+    "the country is listed: a mix of two layers would not share borders.",
+    "",
+    "ARG: upstream's layer has no Entre Ríos, which is part of its Buenos Aires,",
+    "draws the Autonomous City over the suburbs west of it, leaving the city out, and",
+    "names La Rioja 'La Roja'. The departments are the Instituto Geográfico",
+    "Nacional's."
+  ],
+  "ARG": {
+    "AR-A": "Salta",
+    "AR-B": "Buenos Aires",
+    "AR-C": "Ciudad Autónoma de Buenos Aires",
+    "AR-D": "San Luis",
+    "AR-E": "Entre Ríos",
+    "AR-F": "La Rioja",
+    "AR-G": "Santiago del Estero",
+    "AR-H": "Chaco",
+    "AR-J": "San Juan",
+    "AR-K": "Catamarca",
+    "AR-L": "La Pampa",
+    "AR-M": "Mendoza",
+    "AR-N": "Misiones",
+    "AR-P": "Formosa",
+    "AR-Q": "Neuquén",
+    "AR-R": "Río Negro",
+    "AR-S": "Santa Fe",
+    "AR-T": "Tucumán",
+    "AR-U": "Chubut",
+    "AR-V": "Tierra del Fuego",
+    "AR-W": "Corrientes",
+    "AR-X": "Córdoba",
+    "AR-Y": "Jujuy",
+    "AR-Z": "Santa Cruz"
+  }
+}

@@ -42,14 +42,39 @@ def test_corrections_are_keyed_by_upstream_id() -> None:
     assert fixes["USA"]["ADM1"]["66186276B38006515706420"] == "US-SD"
     assert fixes["BLZ"]["ADM2"] == {"*": ""}
     overrides = registry.id_overrides()
-    assert set(overrides) == {"BRA", "CHN", "EGY"}
+    assert set(overrides) == {"BRA", "CHN", "CMR", "EGY", "NPL"}
     assert overrides["EGY"] == {"ADM2": {"37247803B47370411243252": "suhag-3"}}
     assert overrides["BRA"]["ADM2"]["56859067B6462044474109"] == "BR-PB.quixaba-2"
     parents = registry.parent_fixes()
-    assert {c: len(levels["ADM2"]) for c, levels in parents.items()} == {
-        "BRA": 61,
-        "CHN": 48,
-        "VNM": 23,
+    count = {(c, level): len(units) for c, ls in parents.items() for level, units in ls.items()}
+    assert count == {
+        ("AFG", "ADM2"): 6,
+        ("ARG", "ADM2"): 39,
+        ("BEL", "ADM4"): 3,
+        ("BGD", "ADM3"): 1,
+        ("BRA", "ADM2"): 61,
+        ("BTN", "ADM2"): 16,
+        ("CHN", "ADM2"): 48,
+        ("CMR", "ADM2"): 1,
+        ("DOM", "ADM2"): 1,
+        ("FJI", "ADM2"): 1,
+        ("FSM", "ADM2"): 1,
+        ("IRQ", "ADM2"): 4,
+        ("KOR", "ADM2"): 14,
+        ("SLB", "ADM2"): 4,
+        ("VNM", "ADM2"): 23,
     }
     assert parents["BRA"]["ADM2"]["56859067B80116249125616"] == "BR-SP"
-    assert registry.name_fixes()["CHN"]["ADM2"]["17275852B34966799109471"] == "Macao"
+    names = registry.name_fixes()
+    assert names["CHN"]["ADM2"]["17275852B34966799109471"] == "Macao"
+    assert names["NPL"]["ADM2"]["79688334B4946100078623"] == "Siraha"
+    assert set(registry.split_units()["BOL"]["ADM2"]["80513517B48061932483413"]) == {
+        "BO-B",
+        "BO-C",
+        "BO-O",
+        "BO-T",
+    }
+    assert set(registry.merge_units()) == {"BOL"}
+    provinces = registry.adm1_from_units()["ARG"]
+    assert len(provinces) == 24
+    assert provinces["AR-E"] == "Entre Ríos" and provinces["AR-F"] == "La Rioja"

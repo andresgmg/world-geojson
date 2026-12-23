@@ -27,7 +27,7 @@ import json
 import shutil
 from collections.abc import Callable
 
-from wgj.licensing import spdx
+from wgj.licensing import spdx, summarise_licences
 from wgj.paths import earth
 from wgj.registry import CONTINENTS, countries, resolve_targets
 from wgj.sources import SOURCE_INFO
@@ -35,6 +35,8 @@ from wgj.sources.geoboundaries import (
     build_geoboundaries,
     build_intermediate_only,
     gb_metadata,
+    inherit_provenance,
+    repair,
     resplit_municipal,
 )
 from wgj.sources.ide_chile import build_chile
@@ -67,6 +69,11 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="build only the registry's intermediate levels, against the committed ADM1",
     )
+    ap.add_argument(
+        "--repair",
+        action="store_true",
+        help="apply merge_units.json and adm1_from_units.json to the committed files",
+    )
     args = ap.parse_args(argv)
     targets = resolve_targets(args.iso3, args.continent)
 
@@ -79,6 +86,12 @@ def main(argv: list[str] | None = None) -> int:
             if not entry:
                 raise SystemExit(f"{iso3}: not in the country registry")
             resplit_municipal(iso3, entry)
+        return 0
+
+    if args.repair:
+        for iso3 in targets:
+            print(f"\n{iso3} — repairing the committed geometry")
+            repair(iso3, countries()[iso3])
         return 0
 
     for iso3 in targets:
@@ -223,20 +236,12 @@ def record_provenance(iso3: str, results: list[dict], retrieved: str) -> None:
                 ds["src_year"] = meta["boundaryYearRepresented"]
         else:
             ds["license"] = provider.get("license", "CC-BY-4.0")
+    if any(r["level"] == "ADM1" for r in results):
+        inherit_provenance(iso3, by_level)
 
     manifest["datasets"] = [by_level[k] for k in sorted(by_level)]
 
-    # Derive the country-level licence from the datasets rather than assuming
-    # one. A country whose only dataset is a public-domain Natural Earth
-    # outline must not be labelled CC BY, and several here mix licences across
-    # levels — Argentina's ADM1 is CC BY 2.5 and its ADM2 CC BY 3.0 IGO.
-    licenses = sorted({d["license"] for d in manifest["datasets"] if d.get("license")})
-    if len(licenses) == 1:
-        source["license"] = licenses[0]
-        source.pop("licenses", None)
-    elif licenses:
-        source["license"] = "mixed"
-        source["licenses"] = licenses
+    summarise_licences(manifest)
 
     mpath.parent.mkdir(parents=True, exist_ok=True)
     mpath.write_text(

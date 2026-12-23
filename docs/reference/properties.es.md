@@ -57,9 +57,9 @@ países, no solo en Chile:
 
 | Clave | Tipo | Significado | Presente en |
 |---|---|---|---|
-| `adm1ISO` | cadena | Clave de la unidad ADM1 a la que pertenece la feature — el código que da nombre a su parte partida | Cada feature por debajo de ADM1 en un país que publica ADM1 (13.181 features), tanto en los archivos combinados de nivel como en las partes. `"unassigned"` en las 12 features cuyo padre no se pudo determinar (ARG 8, BRA 3, USA 1). No en el propio ADM1 |
+| `adm1ISO` | cadena | Clave de la unidad ADM1 a la que pertenece la feature — el código que da nombre a su parte partida | Cada feature por debajo de ADM1 en un país que publica ADM1 (84.783 features), tanto en los archivos combinados de nivel como en las partes. `"unassigned"` en las 132 features cuyo padre no se pudo determinar (FRA 129, VNM 2, USA 1). No en el propio ADM1 |
 | `parentISO` | cadena | Clave del padre en el **nivel publicado anterior**, saltando los niveles intermedios: estos y el tier municipal de abajo apuntan a ADM1 (ver [Niveles administrativos](admin-levels.md#niveles-intermedios)) | Cada feature que tiene un nivel padre en el catálogo: el ISO3 en ADM1 (`"CHL"`), la región en las provincias de Chile (`"CL-MA"`), la provincia en las comunas de Chile (`"014"`), el estado en los condados de EE.UU. (`"US-SD"`) |
-| `parentID` | cadena | El `id` de la feature padre, listo para un join | 82.983 features. Ausente en ADM0, en las features `"unassigned"` y donde no se publica ningún nivel padre — el ADM4 de Guadalupe, Martinica, Reunión y Mayotte y el ADM3 de la Guayana Francesa, territorios sin ADM0 en el catálogo |
+| `parentID` | cadena | El `id` de la feature padre, listo para un join | 98.897 features. Ausente en ADM0, en las features `"unassigned"` y donde no se publica ningún nivel padre — el ADM4 de Guadalupe, Martinica, Reunión y Mayotte y el ADM3 de la Guayana Francesa, territorios sin ADM0 en el catálogo |
 
 La comuna chilena de Camiña lleva las tres a la vez: `adm1ISO` es su región
 (`CL-TA`), `parentISO` su provincia (`014`) y `parentID` el id de la provincia
@@ -94,11 +94,11 @@ sola vez en `wgj finalize`:
    el orden del id de origen: `COL:ADM2:albania`, `COL:ADM2:albania-2`,
    `COL:ADM2:albania-3`.
 
-Medido sobre los datos actuales: 831 ids están indexados por un código real
-(todos los ADM0, los 378 ADM1, las 56 provincias y las 345 comunas de Chile),
-12.780 por `adm1.slug`, 2.584 solo por el slug, y 169 llevan sufijo numérico
-(COL 84, HND 28, SLV 18, ARG 16, GTM 6, USA 6, MEX 4, BLZ 2, BRA 2, VIR 2,
-SUR 1).
+Medido sobre los datos actuales: 2.283 ids están indexados por un código real,
+83.425 por `adm1.slug`, 12.110 solo por el slug, y 1.566 llevan sufijo
+numérico. Los
+[problemas de datos conocidos](../about/roadmap.md#problemas-de-datos-conocidos)
+los cuentan por país.
 
 !!! warning "Los ids con sufijo son estables por versión de datos — fija una"
 
@@ -113,8 +113,8 @@ SUR 1).
 Una clave se puede fijar a mano en `pipeline/src/wgj/tables/id_overrides.json`
 — indexado por ISO3, nivel y el `src_shape_id` de la feature (o su `shapeISO`
 en las fuentes nacionales), con la parte de la clave que va tras
-`{ISO3}:{LEVEL}:` como valor. Hoy está vacío: las correcciones de `shapeISO`
-resolvieron todas las colisiones conocidas. `wgj finalize` se niega a
+`{ISO3}:{LEVEL}:` como valor. Evita que un `id` publicado pase a una
+unidad homónima cuando otra cambia de padre o de nombre. `wgj finalize` se niega a
 ejecutarse mientras quede una colisión y nombra las features, así que una
 entrada nueva ahí es la forma de resolverla.
 
@@ -157,7 +157,7 @@ features hoy — lleva un campo extra:
 
 | Clave | Tipo | Significado |
 |---|---|---|
-| `src_shape_id` | cadena | Identificador opaco propio de geoBoundaries para la unidad, p. ej. `66186276B69138566591314`. Estable dentro de una release de geoBoundaries; no es un código territorial. Es también la clave con la que `shapeiso_fixes.json` e `id_overrides.json` señalan una feature |
+| `src_shape_id` | cadena | Identificador opaco propio de geoBoundaries para la unidad, p. ej. `66186276B69138566591314`. Estable dentro de una release de geoBoundaries; no es un código territorial. Es también la clave con la que las tablas de correcciones señalan una feature. Una pieza de una feature que la fuente había fusionado añade la clave de su padre (`80513517B48061932483413.BO-T`, el Cercado de Tarija). El ADM1 de Argentina, dibujado a partir de sus departamentos, no lleva ninguno |
 
 Los otros cuatro campos de geoBoundaries (`shapeName`, `shapeISO`,
 `shapeGroup`, `shapeType`) ya coinciden con el vocabulario estándar, que es

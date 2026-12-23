@@ -20,6 +20,10 @@
     "en": "geoBoundaries' emirates are copyleft (ODbL); only the Natural Earth outline is published.",
     "es": "Los emiratos de geoBoundaries son copyleft (ODbL); solo se publica el contorno de Natural Earth."
   },
+  "ARG": {
+    "en": "The 24 first-level outlines are drawn from the departments: upstream's own layer has no Entre Ríos and misplaces the Autonomous City of Buenos Aires.",
+    "es": "Los 24 contornos de primer nivel se dibujan a partir de los departamentos: la capa de origen no tiene Entre Ríos y ubica mal la Ciudad Autónoma de Buenos Aires."
+  },
   "ARM": {
     "en": "Unit count of the communities (39) not yet checked against the post-2016 consolidation.",
     "es": "El número de comunidades (39) aún no se ha contrastado con la consolidación posterior a 2016."

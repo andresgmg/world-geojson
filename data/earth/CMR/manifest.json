@@ -94,8 +94,8 @@
     {
       "level": "ADM2",
       "path": "data/earth/CMR/CMR_ADM2.geojson",
-      "bytes": 177552,
-      "sha256": "c95270cc855f9c955b936a49cd33e496237066d808d2980526820729df70f6e6",
+      "bytes": 177592,
+      "sha256": "93afeeded812fad22a8c994744d2ff4f649e1b4e788880a3411d7c8824e7b0b9",
       "features": 60,
       "bbox": [
         8.49476,
@@ -117,15 +117,14 @@
         "src_shape_id"
       ],
       "preview": "data/earth/CMR/preview/CMR_ADM2.preview.geojson",
-      "preview_bytes": 25043,
+      "preview_bytes": 25040,
       "simplification": {
         "method": "visvalingam",
         "tolerance_m": 100
       },
       "license": "CC-BY-4.0",
       "src_provider": "Open Africa",
-      "src_year": "2016",
-      "unassigned": 1
+      "src_year": "2016"
     }
   ]
 }

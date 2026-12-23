@@ -22,7 +22,9 @@ docs/reference/properties.md:
                   ADM1 (taken from the split parts, whose file name is the
                   parent's key). A feature the build's spatial join put under
                   the wrong parent is moved to the right part first, from
-                  wgj/tables/parent_fixes.json.
+                  wgj/tables/parent_fixes.json. A feature that upstream made by
+                  merging namesakes of several parents is first cut into one
+                  feature per parent, from wgj/tables/split_units.json.
 - `parentISO`     The parent's key at the previous published level, skipping
                   the registry's intermediate levels (they and the municipal
                   tier below them point at ADM1).
@@ -45,6 +47,7 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
+from itertools import pairwise
 from pathlib import Path
 
 from wgj.antimeridian import split_geometry
@@ -58,6 +61,7 @@ from wgj.registry import (
     name_fixes,
     parent_fixes,
     shapeiso_fixes,
+    split_units,
 )
 from wgj.text import slug
 
@@ -80,6 +84,59 @@ def apply_fixes(props: dict, fixes: dict[str, str]) -> None:
     # An opaque upstream id is not a code. Leave the slot honestly empty.
     if props.get("shapeISO") and props["shapeISO"] == props.get("src_shape_id"):
         props["shapeISO"] = ""
+
+
+def in_ring(x: float, y: float, ring: list[list[float]]) -> bool:
+    """Even-odd test of a point against one linear ring."""
+    inside = False
+    for (x1, y1, *_), (x2, y2, *_) in pairwise(ring):
+        if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1:
+            inside = not inside
+    return inside
+
+
+def split_id(src: str, key: str) -> str:
+    """The `src_shape_id` of one piece: upstream's id, then the parent's key."""
+    return f"{src}.{key}"
+
+
+def split_merged(feats: list[dict], units: dict[str, dict[str, list[float]]]) -> list[dict]:
+    """Cut each feature named in `units` into one feature per ADM1 parent.
+
+    For upstream units dissolved by name across parents. Each polygon goes to
+    the parent whose point lies inside it; a polygon without a point, or with
+    two, stops the run rather than guess. A piece's `src_shape_id` differs from
+    the original's, so a second run finds nothing left to cut.
+    """
+    out: list[dict] = []
+    for f in feats:
+        src = f["properties"].get("src_shape_id", "")
+        points = units.get(src)
+        if not points:
+            out.append(f)
+            continue
+        g = f["geometry"]
+        polygons = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+        found: dict[str, list] = {}
+        for polygon in polygons:
+            keys = [k for k, (x, y) in points.items() if in_ring(x, y, polygon[0])]
+            if len(keys) != 1:
+                raise SystemExit(
+                    f"{f['properties']['shapeName']} ({src}): a polygon holds {len(keys)} of the "
+                    f"points in wgj/tables/split_units.json, not one"
+                )
+            found[keys[0]] = polygon
+        if set(found) != set(points):
+            lost = ", ".join(sorted(set(points) - set(found)))
+            raise SystemExit(f"{f['properties']['shapeName']} ({src}): no polygon for {lost}")
+        out += [
+            {
+                "properties": {**f["properties"], "src_shape_id": split_id(src, k)},
+                "geometry": {"type": "Polygon", "coordinates": found[k]},
+            }
+            for k in points
+        ]
+    return out
 
 
 def move_to_parents(
@@ -207,6 +264,7 @@ class Country:
         self.fixes = shapeiso_fixes().get(self.iso3, {})
         self.names = name_fixes().get(self.iso3, {})
         self.parents = parent_fixes().get(self.iso3, {})
+        self.merged = split_units().get(self.iso3, {})
         self.overrides = id_overrides().get(self.iso3, {})
         self.intermediate = set(intermediate_levels(countries().get(self.iso3, {})))
         self.warnings: list[str] = []
@@ -254,6 +312,11 @@ class Country:
         """Rewrite one level's files; return the set of keys it defines."""
         combined_path, combined, parts = self._load_level(level)
 
+        merged = self.merged.get(level, {})
+        if merged:
+            combined = split_merged(combined, merged) if combined is not None else None
+            parts = {p: split_merged(fs, merged) for p, fs in parts.items()}
+
         # Fixes first, on every copy, so idents and codes agree.
         level_fixes = self.fixes.get(level, {})
         level_names = self.names.get(level, {})
@@ -263,7 +326,10 @@ class Country:
             if name:
                 f["properties"]["shapeName"] = name
 
-        level_parents = self.parents.get(level, {})
+        level_parents = {
+            **self.parents.get(level, {}),
+            **{split_id(src, key): key for src, points in merged.items() for key in points},
+        }
         placed = move_to_parents(parts, level_parents)
         self.emptied += [p for p in parts if p not in placed]
         parts = placed

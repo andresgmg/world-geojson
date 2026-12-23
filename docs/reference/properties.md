@@ -55,9 +55,9 @@ only in Chile:
 
 | Key | Type | Meaning | Present on |
 |---|---|---|---|
-| `adm1ISO` | string | Key of the ADM1 unit the feature belongs to — the code its split part is named after | Every feature below ADM1 in a country that publishes an ADM1 (13,181 features), in the combined level files as well as in the parts. `"unassigned"` on the 12 features whose parent could not be determined (ARG 8, BRA 3, USA 1). Not on ADM1 itself |
+| `adm1ISO` | string | Key of the ADM1 unit the feature belongs to — the code its split part is named after | Every feature below ADM1 in a country that publishes an ADM1 (84,783 features), in the combined level files as well as in the parts. `"unassigned"` on the 132 features whose parent could not be determined (FRA 129, VNM 2, USA 1). Not on ADM1 itself |
 | `parentISO` | string | Key of the parent at the **previous published level**, skipping intermediate levels: those and the municipal tier below them point at ADM1 (see [Administrative levels](admin-levels.md#intermediate-levels)) | Every feature that has a parent level in the catalog: the ISO3 on ADM1 (`"CHL"`), the region on Chile's provinces (`"CL-MA"`), the province on Chile's communes (`"014"`), the state on US counties (`"US-SD"`) |
-| `parentID` | string | The parent's feature `id`, ready to join | 82,983 features. Absent on ADM0, on `"unassigned"` features, and where no parent level is published — the ADM4 of Guadeloupe, Martinique, Réunion and Mayotte and French Guiana's ADM3, whose territories have no ADM0 in the catalog |
+| `parentID` | string | The parent's feature `id`, ready to join | 98,897 features. Absent on ADM0, on `"unassigned"` features, and where no parent level is published — the ADM4 of Guadeloupe, Martinique, Réunion and Mayotte and French Guiana's ADM3, whose territories have no ADM0 in the catalog |
 
 Chile's commune Camiña carries all three at once: `adm1ISO` is its region
 (`CL-TA`), `parentISO` its province (`014`) and `parentID` the province's id
@@ -91,10 +91,10 @@ repository. The key is chosen by one rule, implemented once in
    upstream id: `COL:ADM2:albania`, `COL:ADM2:albania-2`,
    `COL:ADM2:albania-3`.
 
-Measured on the current data: 831 ids are keyed by a real code (every ADM0,
-all 378 ADM1, Chile's 56 provinces and 345 communes), 12,780 by
-`adm1.slug`, 2,584 by the slug alone, and 169 carry a numeric suffix (COL 84,
-HND 28, SLV 18, ARG 16, GTM 6, USA 6, MEX 4, BLZ 2, BRA 2, VIR 2, SUR 1).
+Measured on the current data: 2,283 ids are keyed by a real code, 83,425 by
+`adm1.slug`, 12,110 by the slug alone, and 1,566 carry a numeric suffix. The
+[known data problems](../about/roadmap.md#known-data-problems) count those by
+country.
 
 !!! warning "Suffixed ids are stable per data version — pin one"
 
@@ -107,8 +107,9 @@ HND 28, SLV 18, ARG 16, GTM 6, USA 6, MEX 4, BLZ 2, BRA 2, VIR 2, SUR 1).
 
 A key can be pinned by hand in `pipeline/src/wgj/tables/id_overrides.json` —
 keyed by ISO3, level and the feature's `src_shape_id` (or `shapeISO` for
-national sources), the value being the key part after `{ISO3}:{LEVEL}:`. It is
-empty today: the `shapeISO` corrections resolved every known collision.
+national sources), the value being the key part after `{ISO3}:{LEVEL}:`. It
+keeps a published `id` from passing to a namesake when a unit changes parent or
+name.
 `wgj finalize` refuses to run while a collision remains and names the features,
 so a new entry there is the way to resolve one.
 
@@ -150,7 +151,7 @@ Every feature taken from geoBoundaries — ADM1 and below, 15,726 features today
 
 | Key | Type | Meaning |
 |---|---|---|
-| `src_shape_id` | string | geoBoundaries' own opaque identifier for the unit, e.g. `66186276B69138566591314`. Stable within a geoBoundaries release; not a territorial code. It is also the key under which `shapeiso_fixes.json` and `id_overrides.json` address a feature |
+| `src_shape_id` | string | geoBoundaries' own opaque identifier for the unit, e.g. `66186276B69138566591314`. Stable within a geoBoundaries release; not a territorial code. It is also the key under which the tables of corrections address a feature. A piece of a feature that upstream had merged adds its parent's key (`80513517B48061932483413.BO-T`, Tarija's Cercado). Argentina's ADM1, drawn from its departments, has none |
 
 geoBoundaries' other four fields (`shapeName`, `shapeISO`, `shapeGroup`,
 `shapeType`) already match the standard vocabulary, which is why this project

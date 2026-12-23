@@ -217,7 +217,7 @@ regeneration safe.
 | `source.license`, `source.licenses` | both commands | Rolled up from `datasets[].license` |
 | `status` | `wgj build`, if absent | Hand edits survive. `review` when `countries.json` marks the entry `verify` |
 | `notes` | `wgj build`, if absent | Seeded from the `note` in `countries.json`; hand edits survive |
-| `datasets[].simplification`, `license`, `src_provider`, `src_year`, `unassigned` | **`wgj build`** | Provenance of the build; `wgj manifest` carries them over unchanged, except `unassigned` on a split level, which it recounts from the parts |
+| `datasets[].simplification`, `license`, `src_provider`, `src_year`, `unassigned` | **`wgj build`** | Provenance of the build; `wgj manifest` carries them over unchanged, except `unassigned`, which it recounts from the files |
 | everything else in `datasets[]` | **`wgj manifest`** | Measured from the files: `path`, `bytes`, `sha256`, `features`, `bbox`, `geometry_types`, `properties`, `preview`, `preview_bytes`, `split_by`, `parts` |
 
 `wgj manifest` replaces the `datasets` array wholesale and leaves

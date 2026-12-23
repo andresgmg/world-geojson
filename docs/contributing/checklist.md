@@ -131,8 +131,11 @@ needs a human.
       a documented upstream error to the unit's real ISO 3166-2 code, and the
       PR says where the error is documented — the file is not for inventing
       codes
-- [ ] A new entry in `pipeline/src/wgj/tables/parent_fixes.json` follows the
-      country's official register, and the PR links it
+- [ ] A new entry in `pipeline/src/wgj/tables/parent_fixes.json` follows a
+      register of the country's units, and the PR links it
+- [ ] A new entry in `split_units.json`, `merge_units.json` or
+      `adm1_from_units.json` leaves the official number of units, and the PR
+      says where that number comes from
 - [ ] A new entry in `pipeline/src/wgj/tables/id_overrides.json` is explained
       in the PR
 - [ ] If an ADM1 code was corrected, the municipal parts were re-derived

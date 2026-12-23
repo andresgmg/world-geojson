@@ -6,8 +6,8 @@
   "totals": {
     "countries": 243,
     "datasets": 499,
-    "features": 99381,
-    "bytes": 400214822
+    "features": 99384,
+    "bytes": 401612918
   },
   "countries": [
     {
@@ -184,7 +184,7 @@
           "level": "ADM2",
           "path": "data/earth/AFG/AFG_ADM2.geojson",
           "bytes": 2474166,
-          "sha256": "b320d22420592b58f7ea7a80c21dae1743d03db51b43447530916d785e48bf5f",
+          "sha256": "c527dc14d37d199d886d44026c1fc91942736207bb81944e94d1fe57e95eeb2d",
           "features": 398,
           "bbox": [
             60.472083,
@@ -211,9 +211,9 @@
           "parts": [
             {
               "path": "data/earth/AFG/ADM2/AF-BAL.geojson",
-              "bytes": 83551,
-              "sha256": "cdb5b6a63d54d6b44d4627fd6a019e80008514ab758367d9ee3fbb738b7d17cf",
-              "features": 16,
+              "bytes": 78905,
+              "sha256": "67c3aed2931c4b0c04c41c1b789fcf381b5116d47430d1ee6c87616b8c182f3d",
+              "features": 15,
               "bbox": [
                 66.252016,
                 35.669052,
@@ -221,7 +221,7 @@
                 37.398422
               ],
               "geometry_types": {
-                "Polygon": 16
+                "Polygon": 15
               },
               "properties": [
                 "adm1ISO",
@@ -419,17 +419,17 @@
             },
             {
               "path": "data/earth/AFG/ADM2/AF-GHA.geojson",
-              "bytes": 104802,
-              "sha256": "9480782d09861f1505e13b266c90954c81307a8dd187df8255884638a3db7ce2",
-              "features": 21,
+              "bytes": 94460,
+              "sha256": "e006b64cf1e5a33ac31f4afd6ec69ad9967a81fbed31717a1901b04021277bff",
+              "features": 19,
               "bbox": [
                 66.82031,
-                31.923888,
+                32.075785,
                 68.827788,
                 34.232568
               ],
               "geometry_types": {
-                "Polygon": 21
+                "Polygon": 19
               },
               "properties": [
                 "adm1ISO",
@@ -601,17 +601,17 @@
             },
             {
               "path": "data/earth/AFG/ADM2/AF-KAP.geojson",
-              "bytes": 24274,
-              "sha256": "2f8a4f8aaffa6b30a4438c5f212824ffd17854b3f7ca6814c164d99739b5b864",
-              "features": 8,
+              "bytes": 22827,
+              "sha256": "bea116db7690ceac66f63f3af56a9d7a1d43c63b1794ab4d4ccd9773ff6e762b",
+              "features": 7,
               "bbox": [
                 69.274793,
                 34.634674,
                 69.926237,
-                35.368476
+                35.185199
               ],
               "geometry_types": {
-                "Polygon": 8
+                "Polygon": 7
               },
               "properties": [
                 "adm1ISO",
@@ -835,9 +835,9 @@
             },
             {
               "path": "data/earth/AFG/ADM2/AF-PAN.geojson",
-              "bytes": 23457,
-              "sha256": "6477fff474faa1e496bb121a306ab44424b37e91ee29c88dfcdb1952aa7a3aad",
-              "features": 5,
+              "bytes": 27848,
+              "sha256": "3a177b4f142297f9bf8e4b9680d2758ff80cc57de31b4133bbf203521897c5a1",
+              "features": 7,
               "bbox": [
                 69.242206,
                 35.07643,
@@ -845,7 +845,7 @@
                 35.903434
               ],
               "geometry_types": {
-                "Polygon": 5
+                "Polygon": 7
               },
               "properties": [
                 "adm1ISO",
@@ -861,9 +861,9 @@
             },
             {
               "path": "data/earth/AFG/ADM2/AF-PAR.geojson",
-              "bytes": 45023,
-              "sha256": "988b94e78be134a5ed9b4da78691c9cd3f544aef26a352517813d99b076d75ae",
-              "features": 11,
+              "bytes": 42079,
+              "sha256": "4ee114a4155ea4bc9203d2c1cd47bd74b214a31830068e50cdc86381e8569632",
+              "features": 10,
               "bbox": [
                 68.189787,
                 34.58526,
@@ -871,7 +871,7 @@
                 35.426602
               ],
               "geometry_types": {
-                "Polygon": 11
+                "Polygon": 10
               },
               "properties": [
                 "adm1ISO",
@@ -939,17 +939,17 @@
             },
             {
               "path": "data/earth/AFG/ADM2/AF-SAM.geojson",
-              "bytes": 47519,
-              "sha256": "87e6f66324805e6341936a29956c0750de3aeb80feb7bfceaabf1cece0671540",
-              "features": 6,
+              "bytes": 52165,
+              "sha256": "68795d3dd5efb63dbb6889a7b7f19bb304dd2a68dd0a5c321541ae83f0920940",
+              "features": 7,
               "bbox": [
                 66.874869,
                 35.346681,
                 68.568788,
-                36.586215
+                36.641895
               ],
               "geometry_types": {
-                "Polygon": 6
+                "Polygon": 7
               },
               "properties": [
                 "adm1ISO",
@@ -1043,17 +1043,17 @@
             },
             {
               "path": "data/earth/AFG/ADM2/AF-WAR.geojson",
-              "bytes": 57376,
-              "sha256": "ff44e2ac5948e468b9d2f51ffa9f043ca9dcd585d495f8494c87404384dd10d7",
-              "features": 8,
+              "bytes": 62202,
+              "sha256": "a1c92e27b40128923640edd434e6421e68370af5dd4e9ff1518e4b4c236e69bf",
+              "features": 9,
               "bbox": [
                 67.214161,
-                33.684029,
+                33.680647,
                 68.97018,
                 34.798781
               ],
               "geometry_types": {
-                "Polygon": 8
+                "Polygon": 9
               },
               "properties": [
                 "adm1ISO",
@@ -1069,9 +1069,9 @@
             },
             {
               "path": "data/earth/AFG/ADM2/AF-ZAB.geojson",
-              "bytes": 73997,
-              "sha256": "009fef67086a08c9b40063609b5865f99e8758645fdc4f7fac90b11e2a181cb1",
-              "features": 10,
+              "bytes": 79513,
+              "sha256": "18b666f7fafba316bc83a2a77037e16dc2feaa58a5f7744f4192510c4dbbcadc",
+              "features": 11,
               "bbox": [
                 66.184183,
                 31.497735,
@@ -1079,7 +1079,7 @@
                 33.075619
               ],
               "geometry_types": {
-                "Polygon": 10
+                "Polygon": 11
               },
               "properties": [
                 "adm1ISO",
@@ -2145,7 +2145,6 @@
       "manifest": "data/earth/ARG/manifest.json",
       "license": "mixed",
       "licenses": [
-        "CC-BY-2.5",
         "CC-BY-3.0-IGO",
         "public-domain"
       ],
@@ -2176,11 +2175,11 @@
         "license": "mixed",
         "retrieved": "2026-08-11",
         "licenses": [
-          "CC-BY-2.5",
           "CC-BY-3.0-IGO",
           "public-domain"
         ]
       },
+      "notes": "The 24 first-level outlines are drawn from the departments: upstream's own layer has no Entre Ríos and misplaces the Autonomous City of Buenos Aires.",
       "datasets": [
         {
           "level": "ADM0",
@@ -2215,18 +2214,18 @@
         {
           "level": "ADM1",
           "path": "data/earth/ARG/ARG_ADM1.geojson",
-          "bytes": 107974,
-          "sha256": "a0abac238e12471bc0d9dddbc30a652bf85c72cfc6b0bdee0c96096f74e282de",
-          "features": 23,
+          "bytes": 1510548,
+          "sha256": "ee65f152960b6f2b854d0e55572973069a8a13fc9a4f6358aabe0682a9669b35",
+          "features": 24,
           "bbox": [
-            -73.531182,
-            -54.844037,
-            -53.601347,
-            -21.805624
+            -73.566589,
+            -55.057698,
+            -53.637369,
+            -21.781135
           ],
           "geometry_types": {
-            "MultiPolygon": 1,
-            "Polygon": 22
+            "MultiPolygon": 7,
+            "Polygon": 17
           },
           "properties": [
             "parentID",
@@ -2234,24 +2233,23 @@
             "shapeGroup",
             "shapeISO",
             "shapeName",
-            "shapeType",
-            "src_shape_id"
+            "shapeType"
           ],
           "preview": "data/earth/ARG/preview/ARG_ADM1.preview.geojson",
-          "preview_bytes": 10513,
+          "preview_bytes": 72891,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
           },
-          "license": "CC-BY-2.5",
-          "src_provider": "geoBoundaries, Wikimedia",
-          "src_year": "2006"
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "Instituto Geografico Nacional and UNHCR, OCHA ROLAC",
+          "src_year": "2020"
         },
         {
           "level": "ADM2",
           "path": "data/earth/ARG/ARG_ADM2.geojson",
-          "bytes": 4367927,
-          "sha256": "8ab2fa9b38f6e1cd6c3379fbdfdaf3b2037dd2c255c843718f07dc87afa926b6",
+          "bytes": 4368197,
+          "sha256": "c6716745e3f94cdda7238ad03c059cd082e530b7de76607cd22bd92a770eb0a4",
           "features": 525,
           "bbox": [
             -73.566589,
@@ -2274,7 +2272,7 @@
             "src_shape_id"
           ],
           "preview": "data/earth/ARG/preview/ARG_ADM2.preview.geojson",
-          "preview_bytes": 340780,
+          "preview_bytes": 340730,
           "split_by": "ADM1",
           "parts": [
             {
@@ -2305,18 +2303,18 @@
             },
             {
               "path": "data/earth/ARG/ADM2/AR-B.geojson",
-              "bytes": 891480,
-              "sha256": "349500ed6af78457ed6627285aec3c699436f0238c72c41bc6c5614229bfd0a4",
-              "features": 141,
+              "bytes": 601010,
+              "sha256": "46144fced26b18fd69f8430c7a680f703ade67025d5cedb659325761db033262",
+              "features": 135,
               "bbox": [
                 -63.384346,
                 -41.037855,
                 -56.665027,
-                -30.158971
+                -33.258484
               ],
               "geometry_types": {
                 "MultiPolygon": 5,
-                "Polygon": 136
+                "Polygon": 130
               },
               "properties": [
                 "adm1ISO",
@@ -2332,17 +2330,17 @@
             },
             {
               "path": "data/earth/ARG/ADM2/AR-C.geojson",
-              "bytes": 20750,
-              "sha256": "381f20ef1e8130d0cc2e477350b252e9a689c1cc43929791384bd73307c7094d",
-              "features": 18,
+              "bytes": 13999,
+              "sha256": "1c4da96c0b15a5b9cae454917854d2cd4b773bf36c55bc11cdc72fa6f2e268e6",
+              "features": 15,
               "bbox": [
-                -58.776825,
-                -34.912224,
-                -58.333485,
-                -34.445923
+                -58.531465,
+                -34.705315,
+                -58.335231,
+                -34.526526
               ],
               "geometry_types": {
-                "Polygon": 18
+                "Polygon": 15
               },
               "properties": [
                 "adm1ISO",
@@ -2383,6 +2381,32 @@
               "code": "AR-D"
             },
             {
+              "path": "data/earth/ARG/ADM2/AR-E.geojson",
+              "bytes": 305623,
+              "sha256": "d765af93991dbdcf42cf543bbdc8d805cc192c12841237e28c7c5f763880292f",
+              "features": 17,
+              "bbox": [
+                -60.776184,
+                -34.039775,
+                -57.797397,
+                -30.158971
+              ],
+              "geometry_types": {
+                "Polygon": 17
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "AR-E"
+            },
+            {
               "path": "data/earth/ARG/ADM2/AR-F.geojson",
               "bytes": 78048,
               "sha256": "59271e9f1570294aad08477588bdbf616ee6cda50f522ef8a37561ee3070bc13",
@@ -2410,17 +2434,17 @@
             },
             {
               "path": "data/earth/ARG/ADM2/AR-G.geojson",
-              "bytes": 163331,
-              "sha256": "288a12551c3c7d22df3c60b55b31402161c375b1177ff61140fbebcebb4c44d2",
-              "features": 26,
+              "bytes": 166164,
+              "sha256": "83616866beaf33543faf91c412089e943c3c492e52283e7bbc9351716f654c56",
+              "features": 27,
               "bbox": [
                 -65.188125,
-                -30.056461,
+                -30.479928,
                 -61.711134,
                 -25.649034
               ],
               "geometry_types": {
-                "Polygon": 26
+                "Polygon": 27
               },
               "properties": [
                 "adm1ISO",
@@ -2488,9 +2512,9 @@
             },
             {
               "path": "data/earth/ARG/ADM2/AR-K.geojson",
-              "bytes": 236195,
-              "sha256": "bb1b0777ff80ed9d10c0eee778879ab6c36e3903dc61dfd636d7ff83cdfdce37",
-              "features": 18,
+              "bytes": 217100,
+              "sha256": "2380fdbe3f360301e47a1ea9f9079d4b10bfc41007c90a584d0deb8f07f83e58",
+              "features": 16,
               "bbox": [
                 -69.095264,
                 -30.119602,
@@ -2498,7 +2522,7 @@
                 -25.168313
               ],
               "geometry_types": {
-                "Polygon": 18
+                "Polygon": 16
               },
               "properties": [
                 "adm1ISO",
@@ -2698,17 +2722,17 @@
             },
             {
               "path": "data/earth/ARG/ADM2/AR-T.geojson",
-              "bytes": 126592,
-              "sha256": "843cb537c52add7b9b9a47b8977c6199d2427f0fb4bba3d51ef45cc1cb3b0bbf",
-              "features": 15,
+              "bytes": 145688,
+              "sha256": "fbdeddc323dc7af11bad5c04498c2592f729afc1dba7483fa3c6c8f21e3a640a",
+              "features": 17,
               "bbox": [
-                -66.14082,
+                -66.178021,
                 -28.013917,
                 -64.481988,
                 -26.058288
               ],
               "geometry_types": {
-                "Polygon": 15
+                "Polygon": 17
               },
               "properties": [
                 "adm1ISO",
@@ -2805,9 +2829,9 @@
             },
             {
               "path": "data/earth/ARG/ADM2/AR-X.geojson",
-              "bytes": 222715,
-              "sha256": "96263bb7fdd699d17931f03962659fd3eb6e191c28d0e59e1787cb11af0825e8",
-              "features": 27,
+              "bytes": 219882,
+              "sha256": "b9966e19f70e50926bad3a5780e1c92a412826d0eec8be6fd6a402692163ae7a",
+              "features": 26,
               "bbox": [
                 -65.771984,
                 -35.000135,
@@ -2815,7 +2839,7 @@
                 -29.500423
               ],
               "geometry_types": {
-                "Polygon": 27
+                "Polygon": 26
               },
               "properties": [
                 "adm1ISO",
@@ -2881,30 +2905,6 @@
                 "src_shape_id"
               ],
               "code": "AR-Z"
-            },
-            {
-              "path": "data/earth/ARG/ADM2/unassigned.geojson",
-              "bytes": 8132,
-              "sha256": "ebb01304f5ce8ab791e5c2025dce073096ae36022ba5c4113a7372c827d47fcb",
-              "features": 8,
-              "bbox": [
-                -58.475866,
-                -34.662607,
-                -58.335231,
-                -34.526526
-              ],
-              "geometry_types": {
-                "Polygon": 8
-              },
-              "properties": [
-                "adm1ISO",
-                "shapeGroup",
-                "shapeISO",
-                "shapeName",
-                "shapeType",
-                "src_shape_id"
-              ],
-              "code": "unassigned"
             }
           ],
           "simplification": {
@@ -2913,8 +2913,7 @@
           },
           "license": "CC-BY-3.0-IGO",
           "src_provider": "Instituto Geografico Nacional and UNHCR, OCHA ROLAC",
-          "src_year": "2020",
-          "unassigned": 8
+          "src_year": "2020"
         }
       ]
     },
@@ -4955,7 +4954,7 @@
           "level": "ADM4",
           "path": "data/earth/BEL/BEL_ADM4.geojson",
           "bytes": 952617,
-          "sha256": "c95bf6073d51985af6e7c40dee71382c88cb6a2b369fae03c85ecd361015ceae",
+          "sha256": "d400b958220fe08c1dc3e8184e3f9089611894dd29932cabf1a005134604e806",
           "features": 589,
           "bbox": [
             2.54421,
@@ -5010,9 +5009,9 @@
             },
             {
               "path": "data/earth/BEL/ADM4/BE-VLG.geojson",
-              "bytes": 447134,
-              "sha256": "ec8be9c95534a86c6b96a7f917a20af7a8b82866726381f5b5d115416ff23b44",
-              "features": 307,
+              "bytes": 447763,
+              "sha256": "5175bc90d9fb7b61e824d8cbbff1a4e606e658bfc190d129ed006b9a0f3d4ba8",
+              "features": 308,
               "bbox": [
                 2.54421,
                 50.688513,
@@ -5020,7 +5019,7 @@
                 51.505225
               ],
               "geometry_types": {
-                "MultiPolygon": 1,
+                "MultiPolygon": 2,
                 "Polygon": 306
               },
               "properties": [
@@ -5037,9 +5036,9 @@
             },
             {
               "path": "data/earth/BEL/ADM4/BE-WAL.geojson",
-              "bytes": 487901,
-              "sha256": "69c0c660fb60c0cc7638df210dc99c5d65a1422981f190ebe3c7edabd8ff6466",
-              "features": 263,
+              "bytes": 487272,
+              "sha256": "2d631b924c05c7580f24ac9897320ea6db9c2cc8d49e6218584ec01358f00012",
+              "features": 262,
               "bbox": [
                 2.842893,
                 49.49835,
@@ -5047,7 +5046,6 @@
                 50.812478
               ],
               "geometry_types": {
-                "MultiPolygon": 1,
                 "Polygon": 262
               },
               "properties": [
@@ -6222,7 +6220,7 @@
           "level": "ADM3",
           "path": "data/earth/BGD/BGD_ADM3.geojson",
           "bytes": 2867265,
-          "sha256": "485cff2596bff776ad3c8d4cc1622920bd416954e074724910ddd71729e9295e",
+          "sha256": "9e135768e2108625a6b780d7e2ca2856a7649b27ad5e2c3feb861797291bb883",
           "features": 544,
           "bbox": [
             88.008628,
@@ -6250,9 +6248,9 @@
           "parts": [
             {
               "path": "data/earth/BGD/ADM3/BD-A.geojson",
-              "bytes": 225601,
-              "sha256": "35ecfce11b53db3bdf74888f2d95f2269a7b4089f4c613edbb57a3fffd66e9f4",
-              "features": 39,
+              "bytes": 228620,
+              "sha256": "d50c223f5fb9fc25b4a81ff3aee41c05192a1827ce8b8b562438a4b62f633a54",
+              "features": 40,
               "bbox": [
                 89.857638,
                 21.769193,
@@ -6261,7 +6259,7 @@
               ],
               "geometry_types": {
                 "MultiPolygon": 19,
-                "Polygon": 20
+                "Polygon": 21
               },
               "properties": [
                 "adm1ISO",
@@ -6331,18 +6329,18 @@
             },
             {
               "path": "data/earth/BGD/ADM3/BD-D.geojson",
-              "bytes": 421223,
-              "sha256": "356ffc0a45510974461858271aedc02f2ea2612ac6fdc78ea1fadd364d6cb545",
-              "features": 65,
+              "bytes": 418204,
+              "sha256": "0c489e48aa3d59fa75d7fb63780b82a002dd07d9e4b34fce99f4f8c4f4631e90",
+              "features": 64,
               "bbox": [
                 88.557174,
                 21.652526,
-                89.995997,
+                89.969621,
                 24.193875
               ],
               "geometry_types": {
                 "MultiPolygon": 4,
-                "Polygon": 61
+                "Polygon": 60
               },
               "properties": [
                 "adm1ISO",
@@ -8681,9 +8679,9 @@
         {
           "level": "ADM2",
           "path": "data/earth/BOL/BOL_ADM2.geojson",
-          "bytes": 2212660,
-          "sha256": "ad801eae688f0d7fcacd16ba2638a5ce03cb75a4a13848d2c4a27b98763e1a05",
-          "features": 110,
+          "bytes": 2207728,
+          "sha256": "3fa0ea2598bdcab96e69bc7936e475a37e32374092eba690c6679e71b69a34d8",
+          "features": 112,
           "bbox": [
             -69.645146,
             -22.906568,
@@ -8691,8 +8689,8 @@
             -9.669633
           ],
           "geometry_types": {
-            "MultiPolygon": 11,
-            "Polygon": 99
+            "MultiPolygon": 9,
+            "Polygon": 103
           },
           "properties": [
             "adm1ISO",
@@ -8705,7 +8703,7 @@
             "src_shape_id"
           ],
           "preview": "data/earth/BOL/preview/BOL_ADM2.preview.geojson",
-          "preview_bytes": 124522,
+          "preview_bytes": 124284,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
@@ -10352,7 +10350,7 @@
           "level": "ADM2",
           "path": "data/earth/BTN/BTN_ADM2.geojson",
           "bytes": 637239,
-          "sha256": "5bfba95bec5f85014fe8b38843539f6ef3974139a6ef9c7ea028a1d8add8cd6b",
+          "sha256": "1e0cd77cc1be4aa76c1b1dc25a4d1b9f1faf68ffc2e4f6c0e4f013ba9a8ab603",
           "features": 205,
           "bbox": [
             88.746041,
@@ -10379,17 +10377,17 @@
           "parts": [
             {
               "path": "data/earth/BTN/ADM2/BT-11.geojson",
-              "bytes": 32758,
-              "sha256": "e8ba95ef9e86a363137ae2d539b30a2a8accdd3efd33f2f00d58ccc06f4dd1c8",
-              "features": 12,
+              "bytes": 25952,
+              "sha256": "8baf631101dcb7b200e49e7f9f814d73016361c66ce1b9108df0a196105c59ed",
+              "features": 10,
               "bbox": [
                 89.122185,
                 27.188965,
-                89.651989,
-                27.856943
+                89.549052,
+                27.784994
               ],
               "geometry_types": {
-                "Polygon": 12
+                "Polygon": 10
               },
               "properties": [
                 "adm1ISO",
@@ -10483,17 +10481,17 @@
             },
             {
               "path": "data/earth/BTN/ADM2/BT-15.geojson",
-              "bytes": 34743,
-              "sha256": "c45c6b2c596e3d5ee2334a1f57b0bc62d2b9b906c7b64f8b404fe4b9c0f13f6e",
-              "features": 11,
+              "bytes": 30475,
+              "sha256": "d1e812f4d15e2f74979124f0238627bc453590a1be4359f412e3d625d1e6c46f",
+              "features": 8,
               "bbox": [
-                89.330441,
+                89.225814,
                 27.144636,
-                89.892613,
+                89.765644,
                 28.000885
               ],
               "geometry_types": {
-                "Polygon": 11
+                "Polygon": 8
               },
               "properties": [
                 "adm1ISO",
@@ -10535,17 +10533,17 @@
             },
             {
               "path": "data/earth/BTN/ADM2/BT-22.geojson",
-              "bytes": 32479,
-              "sha256": "35ef86e7eb792b4b6663fad10feedf8ea69fcc930468890981d12e5f7540870f",
-              "features": 12,
+              "bytes": 38312,
+              "sha256": "e3dba662a75637de2f330a049f03c864f67bc28b25f28cc200f2f8fccf888ce1",
+              "features": 14,
               "bbox": [
                 89.633965,
-                26.737179,
+                26.700656,
                 90.075442,
                 27.280893
               ],
               "geometry_types": {
-                "Polygon": 12
+                "Polygon": 14
               },
               "properties": [
                 "adm1ISO",
@@ -10561,17 +10559,17 @@
             },
             {
               "path": "data/earth/BTN/ADM2/BT-23.geojson",
-              "bytes": 14636,
-              "sha256": "2e8ce615f8ebaae00ef2c1bf0b828c455c953a392c643895cb8a4ccbaebdfb93",
-              "features": 6,
+              "bytes": 25710,
+              "sha256": "ea2683020c0dde45db8ae02374fb1b2c16f9089800df1d581b47a305db03ac43",
+              "features": 11,
               "bbox": [
-                89.772989,
-                27.513207,
+                89.632531,
+                27.467388,
                 90.067364,
                 27.863437
               ],
               "geometry_types": {
-                "Polygon": 6
+                "Polygon": 11
               },
               "properties": [
                 "adm1ISO",
@@ -10613,17 +10611,17 @@
             },
             {
               "path": "data/earth/BTN/ADM2/BT-31.geojson",
-              "bytes": 32567,
-              "sha256": "e9d0984a1a9493616921f9059fefeeba61a6145c297e3772803949b1e0e0daa0",
-              "features": 13,
+              "bytes": 33119,
+              "sha256": "514aec5d87a2c7abcadfd4e793c441a5edfac55744d76bb96a93dd024f760ed9",
+              "features": 12,
               "bbox": [
-                89.734831,
-                26.700656,
+                90.009713,
+                26.730702,
                 90.776824,
-                27.150628
+                27.22095
               ],
               "geometry_types": {
-                "Polygon": 13
+                "Polygon": 12
               },
               "properties": [
                 "adm1ISO",
@@ -10639,17 +10637,17 @@
             },
             {
               "path": "data/earth/BTN/ADM2/BT-32.geojson",
-              "bytes": 28952,
-              "sha256": "beeb5828978542fa94447dc6b449531d81ee6e1975e4eb9ea128dede0774e6ea",
-              "features": 6,
+              "bytes": 22566,
+              "sha256": "4a90e34f0fdf644275af7e4e1e0469b390bfaa8b9999c9448f6cfdeca9ac957e",
+              "features": 5,
               "bbox": [
                 90.261513,
-                26.945823,
+                27.136824,
                 90.74948,
                 27.789461
               ],
               "geometry_types": {
-                "Polygon": 6
+                "Polygon": 5
               },
               "properties": [
                 "adm1ISO",
@@ -10717,17 +10715,17 @@
             },
             {
               "path": "data/earth/BTN/ADM2/BT-41.geojson",
-              "bytes": 47967,
-              "sha256": "39ae6b389503267ad7d04bef37f46ff7ee6197e5b416532441513e2d91f9128c",
-              "features": 16,
+              "bytes": 44105,
+              "sha256": "6fcb8740522d64ff71e01df1cb8326c4709e571135cec319f9e5d33693eaf65e",
+              "features": 15,
               "bbox": [
                 91.375256,
-                26.940686,
+                27.015593,
                 92.124754,
                 27.486023
               ],
               "geometry_types": {
-                "Polygon": 16
+                "Polygon": 15
               },
               "properties": [
                 "adm1ISO",
@@ -10769,17 +10767,17 @@
             },
             {
               "path": "data/earth/BTN/ADM2/BT-43.geojson",
-              "bytes": 18781,
-              "sha256": "d0383765055a5d49b124f280177212f6ca9ed8f2c9f3dfd89861ed750bb32dba",
-              "features": 7,
+              "bytes": 30610,
+              "sha256": "a9fbb10ff25b1cb37f75e7cd7626c13b8f56e2186d317ed0d0c12fc983f5fb73",
+              "features": 11,
               "bbox": [
-                91.178714,
-                26.873743,
-                91.513399,
-                27.170505
+                91.000838,
+                26.781234,
+                91.549737,
+                27.179859
               ],
               "geometry_types": {
-                "Polygon": 7
+                "Polygon": 11
               },
               "properties": [
                 "adm1ISO",
@@ -10821,17 +10819,17 @@
             },
             {
               "path": "data/earth/BTN/ADM2/BT-45.geojson",
-              "bytes": 39118,
-              "sha256": "e84570a4cf30dd7fb89fef53811c63954504042ba2e0448bee0db65ec20ed992",
-              "features": 13,
+              "bytes": 32594,
+              "sha256": "27a5a6c7f36c722084e980dfe90853d698711aa373ab6a6373bf9ecb9c2ed8c3",
+              "features": 11,
               "bbox": [
-                91.000838,
-                26.781234,
+                91.391634,
+                26.791383,
                 92.121836,
                 27.250004
               ],
               "geometry_types": {
-                "Polygon": 13
+                "Polygon": 11
               },
               "properties": [
                 "adm1ISO",
@@ -10873,17 +10871,17 @@
             },
             {
               "path": "data/earth/BTN/ADM2/BT-TY.geojson",
-              "bytes": 22620,
-              "sha256": "240bb540365aae867c5fa6d1e29e258a9a97a3d9dab46e3de8a767eebc1bbb1b",
-              "features": 9,
+              "bytes": 21177,
+              "sha256": "9e186db4c56ac04a8ddf9b56e03b5b2f0afcf589973ab32bdb09dd9eee3832f3",
+              "features": 8,
               "bbox": [
                 91.337274,
-                27.345781,
+                27.374986,
                 91.767513,
                 27.980634
               ],
               "geometry_types": {
-                "Polygon": 9
+                "Polygon": 8
               },
               "properties": [
                 "adm1ISO",
@@ -14247,8 +14245,8 @@
         {
           "level": "ADM2",
           "path": "data/earth/CMR/CMR_ADM2.geojson",
-          "bytes": 177552,
-          "sha256": "c95270cc855f9c955b936a49cd33e496237066d808d2980526820729df70f6e6",
+          "bytes": 177592,
+          "sha256": "93afeeded812fad22a8c994744d2ff4f649e1b4e788880a3411d7c8824e7b0b9",
           "features": 60,
           "bbox": [
             8.49476,
@@ -14270,15 +14268,14 @@
             "src_shape_id"
           ],
           "preview": "data/earth/CMR/preview/CMR_ADM2.preview.geojson",
-          "preview_bytes": 25043,
+          "preview_bytes": 25040,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
           },
           "license": "CC-BY-4.0",
           "src_provider": "Open Africa",
-          "src_year": "2016",
-          "unassigned": 1
+          "src_year": "2016"
         }
       ]
     },
@@ -16863,7 +16860,7 @@
           "level": "ADM2",
           "path": "data/earth/DOM/DOM_ADM2.geojson",
           "bytes": 650375,
-          "sha256": "8eb178f4180db6aca4434a88eaa57e2e8299a4f0c228e0fb1e2c575a60af4c34",
+          "sha256": "55f8a31573ac963b493ad68d04fab74f2a62219499083b657ef2d43e29c1ef02",
           "features": 155,
           "bbox": [
             -72.003883,
@@ -17208,17 +17205,17 @@
             },
             {
               "path": "data/earth/DOM/ADM2/DO-13.geojson",
-              "bytes": 26208,
-              "sha256": "20e9ee1a6cd9ddac745a2a01ce33c805bdd600ddc4cd135ca27f7414ca3d3d24",
-              "features": 5,
+              "bytes": 24006,
+              "sha256": "2fec670003aba4dc5bf384d69fbb8cd436ae47e003028d63296f14c3d34472e4",
+              "features": 4,
               "bbox": [
                 -70.950508,
                 18.678946,
                 -70.266617,
-                19.374941
+                19.36697
               ],
               "geometry_types": {
-                "Polygon": 5
+                "Polygon": 4
               },
               "properties": [
                 "adm1ISO",
@@ -17522,9 +17519,9 @@
             },
             {
               "path": "data/earth/DOM/ADM2/DO-25.geojson",
-              "bytes": 29366,
-              "sha256": "b9b7703d9bbf297d72bc3e90071253f185355f8fab6a4b235e713904de9541d4",
-              "features": 8,
+              "bytes": 31567,
+              "sha256": "d4cd69c0d830fce031025b0fce50ec063f6534abab93205a3a680ecf19d7439d",
+              "features": 9,
               "bbox": [
                 -71.246986,
                 19.017036,
@@ -17532,7 +17529,7 @@
                 19.647375
               ],
               "geometry_types": {
-                "Polygon": 8
+                "Polygon": 9
               },
               "properties": [
                 "adm1ISO",
@@ -19976,8 +19973,8 @@
         {
           "level": "ADM2",
           "path": "data/earth/FJI/FJI_ADM2.geojson",
-          "bytes": 249323,
-          "sha256": "281f12aa94f9266d21422193de680702f13c45f4fc2eb7414b69a1c0d86d3563",
+          "bytes": 249357,
+          "sha256": "37b619f461aebfac7f48c46202aad8e5267c77bd64a70deeea4aed061c2752b9",
           "features": 15,
           "bbox": [
             -180.0,
@@ -20000,7 +19997,7 @@
             "src_shape_id"
           ],
           "preview": "data/earth/FJI/preview/FJI_ADM2.preview.geojson",
-          "preview_bytes": 14574,
+          "preview_bytes": 14568,
           "split_by": "ADM1",
           "parts": [
             {
@@ -20032,17 +20029,18 @@
             },
             {
               "path": "data/earth/FJI/ADM2/FJ-E.geojson",
-              "bytes": 59150,
-              "sha256": "ff00fb2c2c6598a29b870f8258a87ca4922f2c7064295ad3b89efba9f5e4c5a1",
-              "features": 3,
+              "bytes": 61507,
+              "sha256": "7ce5ba188c82113165cdca570fbd1070de5201ac39ae52b3532dfaf52a5303dd",
+              "features": 4,
               "bbox": [
                 -179.886867,
                 -20.672307,
                 179.953455,
-                -16.745878
+                -12.479785
               ],
               "geometry_types": {
-                "MultiPolygon": 3
+                "MultiPolygon": 3,
+                "Polygon": 1
               },
               "properties": [
                 "adm1ISO",
@@ -20108,30 +20106,6 @@
                 "src_shape_id"
               ],
               "code": "FJ-W"
-            },
-            {
-              "path": "data/earth/FJI/ADM2/unassigned.geojson",
-              "bytes": 2418,
-              "sha256": "ab7d5d39123fe951db1559b8790eb29d7f186286bbd2c0b0292de66a98c48231",
-              "features": 1,
-              "bbox": [
-                177.005951,
-                -12.524561,
-                177.140015,
-                -12.479785
-              ],
-              "geometry_types": {
-                "Polygon": 1
-              },
-              "properties": [
-                "adm1ISO",
-                "shapeGroup",
-                "shapeISO",
-                "shapeName",
-                "shapeType",
-                "src_shape_id"
-              ],
-              "code": "unassigned"
             }
           ],
           "simplification": {
@@ -20140,8 +20114,7 @@
           },
           "license": "CC-BY-4.0",
           "src_provider": "pacificdata.org",
-          "src_year": "2020",
-          "unassigned": 1
+          "src_year": "2020"
         }
       ]
     },
@@ -21000,8 +20973,8 @@
         {
           "level": "ADM2",
           "path": "data/earth/FSM/FSM_ADM2.geojson",
-          "bytes": 75191,
-          "sha256": "09bf5206fe19aa3195c41fd8573a1628c5105f8ccce93d0a03f8307e0d3385fb",
+          "bytes": 75233,
+          "sha256": "83eda7bf6c1b39c9681da1c28a52a6dca63e8f5d2cdd007a7837cc9caf823d93",
           "features": 75,
           "bbox": [
             137.48608,
@@ -21024,7 +20997,7 @@
             "src_shape_id"
           ],
           "preview": "data/earth/FSM/preview/FSM_ADM2.preview.geojson",
-          "preview_bytes": 21182,
+          "preview_bytes": 21178,
           "split_by": "ADM1",
           "parts": [
             {
@@ -21110,18 +21083,18 @@
             },
             {
               "path": "data/earth/FSM/ADM2/FM-YAP.geojson",
-              "bytes": 18677,
-              "sha256": "d078c05df628cab05ec30902256c55ebf0fe8cdc633432f3efd8aacbe642934b",
-              "features": 19,
+              "bytes": 19064,
+              "sha256": "37f38605e6faf36043447712b4c680d719d03251cd3e8116d55506c862f98aa8",
+              "features": 20,
               "bbox": [
                 137.48608,
-                7.238724,
+                6.681759,
                 147.040178,
                 10.090335
               ],
               "geometry_types": {
                 "MultiPolygon": 3,
-                "Polygon": 16
+                "Polygon": 17
               },
               "properties": [
                 "adm1ISO",
@@ -21134,30 +21107,6 @@
                 "src_shape_id"
               ],
               "code": "FM-YAP"
-            },
-            {
-              "path": "data/earth/FSM/ADM2/unassigned.geojson",
-              "bytes": 436,
-              "sha256": "ec9dce340f6ee5966840be2b5ca6c339926ab76d98e297ef6307dc34582249ac",
-              "features": 1,
-              "bbox": [
-                143.074848,
-                6.681759,
-                143.078388,
-                6.684021
-              ],
-              "geometry_types": {
-                "Polygon": 1
-              },
-              "properties": [
-                "adm1ISO",
-                "shapeGroup",
-                "shapeISO",
-                "shapeName",
-                "shapeType",
-                "src_shape_id"
-              ],
-              "code": "unassigned"
             }
           ],
           "simplification": {
@@ -21166,8 +21115,7 @@
           },
           "license": "CC-BY-3.0-IGO",
           "src_provider": "OCHA ROP, Federated States of Micronesia Division of Statistics, 2010 Census of Population and Housing and Secretariat of the Pacific Community, Statistics for Development Division",
-          "src_year": "2019",
-          "unassigned": 1
+          "src_year": "2019"
         }
       ]
     },
@@ -25591,7 +25539,7 @@
           "level": "ADM2",
           "path": "data/earth/IRQ/IRQ_ADM2.geojson",
           "bytes": 413614,
-          "sha256": "90a58177e3762d37c968c7616d339f829440485876ee38bc6306d0a778b889ac",
+          "sha256": "37cb9506d6309792659dde38db02c951dc69db5dcfc469c614c85f27e9bb5d62",
           "features": 101,
           "bbox": [
             38.794836,
@@ -25696,17 +25644,17 @@
             },
             {
               "path": "data/earth/IRQ/ADM2/IQ-BB.geojson",
-              "bytes": 20976,
-              "sha256": "26bbbe7cddbc55c8bfe7b18880f2f50e8a97483747a622354ddba66b8f9a3b41",
-              "features": 6,
+              "bytes": 13325,
+              "sha256": "d09456c6bb6fac79b711051749e5e76af732138989c605cc7fae1c861c183119",
+              "features": 4,
               "bbox": [
-                43.84661,
+                43.971859,
                 32.104757,
                 45.214016,
-                33.259466
+                33.056045
               ],
               "geometry_types": {
-                "Polygon": 6
+                "Polygon": 4
               },
               "properties": [
                 "adm1ISO",
@@ -25722,17 +25670,17 @@
             },
             {
               "path": "data/earth/IRQ/ADM2/IQ-BG.geojson",
-              "bytes": 11051,
-              "sha256": "8abbe447a5a95ccb38b02d62393c9a77b8aca32f0615874acf4cf0cdb66fd82f",
-              "features": 4,
+              "bytes": 25668,
+              "sha256": "2eb20ca4002767802820c08e87ba5fd756111744aaccd44aa3fcfb338322e0cc",
+              "features": 7,
               "bbox": [
-                44.242051,
-                32.98768,
-                44.588636,
-                33.621415
+                43.84661,
+                32.811361,
+                44.94152,
+                33.74807
               ],
               "geometry_types": {
-                "Polygon": 4
+                "Polygon": 7
               },
               "properties": [
                 "adm1ISO",
@@ -25774,17 +25722,17 @@
             },
             {
               "path": "data/earth/IRQ/ADM2/IQ-DI.geojson",
-              "bytes": 32041,
-              "sha256": "89781a3cb804ca22a7a83f64f3b3a4e714bde14e0ce15ebd48850dc52fff5bb1",
-              "features": 7,
+              "bytes": 29023,
+              "sha256": "5a18ac7f4784a6bf93e8bf98884258feeecc8a0359a0a3b5f72301562c1b2991",
+              "features": 6,
               "bbox": [
                 44.298031,
-                32.999412,
+                33.04816,
                 46.004242,
                 35.094016
               ],
               "geometry_types": {
-                "Polygon": 7
+                "Polygon": 6
               },
               "properties": [
                 "adm1ISO",
@@ -25826,17 +25774,17 @@
             },
             {
               "path": "data/earth/IRQ/ADM2/IQ-KA.geojson",
-              "bytes": 4822,
-              "sha256": "b9984b11fdae0535de4d4a71f13f73c032651134b0491a895e14e084a9fb1233",
-              "features": 2,
+              "bytes": 7043,
+              "sha256": "e7ee6233022bd14af05eea94f2548bda401d3bfb36778cce328c7f6f01022740",
+              "features": 3,
               "bbox": [
                 43.192386,
                 32.152485,
-                44.268063,
+                44.326851,
                 32.843288
               ],
               "geometry_types": {
-                "Polygon": 2
+                "Polygon": 3
               },
               "properties": [
                 "adm1ISO",
@@ -26008,17 +25956,17 @@
             },
             {
               "path": "data/earth/IRQ/ADM2/IQ-SD.geojson",
-              "bytes": 30458,
-              "sha256": "c223236dfe86de02ece591af6c99ea2e81b7835a612ad67ca16aa274cd0e488f",
-              "features": 8,
+              "bytes": 24287,
+              "sha256": "c44b792ab2bd3ebaa3965c33c8c2cb027d7e187bf13f97f9559b8595f93da072",
+              "features": 7,
               "bbox": [
                 42.526077,
-                33.177938,
+                33.641054,
                 44.976242,
                 35.682374
               ],
               "geometry_types": {
-                "Polygon": 8
+                "Polygon": 7
               },
               "properties": [
                 "adm1ISO",
@@ -28225,7 +28173,7 @@
           "level": "ADM2",
           "path": "data/earth/KOR/KOR_ADM2.geojson",
           "bytes": 577158,
-          "sha256": "4b65131f02dda53a7bc829244fd67eaa7c3e0fb35f0c07dd6239f965468016bc",
+          "sha256": "1cd6c8b861b0477f22d079540b3a21e1ff32f90eb33eaf3ad5d09d838f5bded2",
           "features": 228,
           "bbox": [
             124.611168,
@@ -28253,9 +28201,9 @@
           "parts": [
             {
               "path": "data/earth/KOR/ADM2/KR-11.geojson",
-              "bytes": 22242,
-              "sha256": "d7fd6d4d3e95cce41f62546a3c85978a8883f6c8cbd9a2e27d763ec61ddfdfa9",
-              "features": 24,
+              "bytes": 23139,
+              "sha256": "c74fec90310490e4690714a1b80761beca3374ff2a157b806f2eeeffc57b27de",
+              "features": 25,
               "bbox": [
                 126.770105,
                 37.414967,
@@ -28263,7 +28211,7 @@
                 37.690623
               ],
               "geometry_types": {
-                "Polygon": 24
+                "Polygon": 25
               },
               "properties": [
                 "adm1ISO",
@@ -28279,17 +28227,17 @@
             },
             {
               "path": "data/earth/KOR/ADM2/KR-26.geojson",
-              "bytes": 16273,
-              "sha256": "e13e78e6d96c7cbdf8a5a40fe89290af77877895755ebf4f0a027f15434f399f",
-              "features": 14,
+              "bytes": 21826,
+              "sha256": "6f4d40a1bf430b4b855eb08e8157306105a89297d5819e19558224fb49083715",
+              "features": 16,
               "bbox": [
-                128.932573,
-                35.0356,
-                129.215574,
-                35.302757
+                128.789239,
+                34.988265,
+                129.294018,
+                35.379494
               ],
               "geometry_types": {
-                "Polygon": 14
+                "Polygon": 16
               },
               "properties": [
                 "adm1ISO",
@@ -28305,16 +28253,17 @@
             },
             {
               "path": "data/earth/KOR/ADM2/KR-27.geojson",
-              "bytes": 6670,
-              "sha256": "e615f882ad68742016d8fef3faa36d2fe881c73b450fe2134888b29d63c75220",
-              "features": 7,
+              "bytes": 9693,
+              "sha256": "baebc9337b9a9114ec37b818462de84d946620d18c38737436252211eda21854",
+              "features": 8,
               "bbox": [
-                128.461475,
-                35.76643,
+                128.349152,
+                35.6071,
                 128.765122,
                 36.013311
               ],
               "geometry_types": {
+                "MultiPolygon": 1,
                 "Polygon": 7
               },
               "properties": [
@@ -28331,18 +28280,18 @@
             },
             {
               "path": "data/earth/KOR/ADM2/KR-28.geojson",
-              "bytes": 9292,
-              "sha256": "7556f7508dd44e8c7768d35455f1df2303bc9c210b0a55c4a4c73aeaf60c13cd",
-              "features": 6,
+              "bytes": 28675,
+              "sha256": "8a1961e8781cc2fcd46a913db5756ef3b6e38ae990f763afd91a4672cb45345e",
+              "features": 10,
               "bbox": [
-                126.356884,
-                37.337605,
-                126.783787,
-                37.534005
+                124.611168,
+                37.017588,
+                126.785472,
+                37.983393
               ],
               "geometry_types": {
-                "MultiPolygon": 1,
-                "Polygon": 5
+                "MultiPolygon": 3,
+                "Polygon": 7
               },
               "properties": [
                 "adm1ISO",
@@ -28358,17 +28307,17 @@
             },
             {
               "path": "data/earth/KOR/ADM2/KR-29.geojson",
-              "bytes": 1336,
-              "sha256": "2d969a704084360ee47bc5f6b99df84fa12fe5aba6e7717af9fa87ef644153c0",
-              "features": 1,
+              "bytes": 5733,
+              "sha256": "b20a9fffb5602855c0db33cc7432e4856e235bde4b0a0901317001b5ab01c322",
+              "features": 5,
               "bbox": [
-                126.844893,
-                35.110171,
+                126.653366,
+                35.048877,
                 127.02736,
                 35.254218
               ],
               "geometry_types": {
-                "Polygon": 1
+                "Polygon": 5
               },
               "properties": [
                 "adm1ISO",
@@ -28384,17 +28333,17 @@
             },
             {
               "path": "data/earth/KOR/ADM2/KR-30.geojson",
-              "bytes": 5042,
-              "sha256": "523b72f5d1373505f32f1ab9146fdd57ce283f5d7867957efdc14ebfd801cc2e",
-              "features": 4,
+              "bytes": 6527,
+              "sha256": "4aec2f36af60f1e7a3119490c3f4a843b302949c7469dfa7ed67469806bcc4d8",
+              "features": 5,
               "bbox": [
                 127.252504,
                 36.178626,
-                127.506577,
+                127.561479,
                 36.48897
               ],
               "geometry_types": {
-                "Polygon": 4
+                "Polygon": 5
               },
               "properties": [
                 "adm1ISO",
@@ -28436,18 +28385,18 @@
             },
             {
               "path": "data/earth/KOR/ADM2/KR-41.geojson",
-              "bytes": 78543,
-              "sha256": "500af7d343c6034f0777ada28e9786dd489a9d6488852adfc5c6705c551f8491",
-              "features": 36,
+              "bytes": 58263,
+              "sha256": "4dd105a71a2081b8f2f8bc550392bae363de1c9dc340106481ed3d8334dfb042",
+              "features": 31,
               "bbox": [
-                124.611168,
+                126.379023,
                 36.885418,
                 127.857551,
                 38.290585
               ],
               "geometry_types": {
-                "MultiPolygon": 3,
-                "Polygon": 33
+                "MultiPolygon": 1,
+                "Polygon": 30
               },
               "properties": [
                 "adm1ISO",
@@ -28463,17 +28412,17 @@
             },
             {
               "path": "data/earth/KOR/ADM2/KR-42.geojson",
-              "bytes": 50183,
-              "sha256": "a5fd894c094c2638c207efc65297763faa9c33c175336039cc89b0cb4b8cf47c",
-              "features": 19,
+              "bytes": 46995,
+              "sha256": "d277e7a4d5c1db085ff907a9e5b99bdc55258cc3f4b397b3342759851fa237e6",
+              "features": 18,
               "bbox": [
                 127.115423,
-                36.644589,
-                129.477045,
+                37.020128,
+                129.363598,
                 38.599048
               ],
               "geometry_types": {
-                "Polygon": 19
+                "Polygon": 18
               },
               "properties": [
                 "adm1ISO",
@@ -28515,9 +28464,9 @@
             },
             {
               "path": "data/earth/KOR/ADM2/KR-44.geojson",
-              "bytes": 41315,
-              "sha256": "84066ab9f81c9a5b2df7781a398c401c77adf5a9f5dcdc621dd65367fef59f7a",
-              "features": 16,
+              "bytes": 39830,
+              "sha256": "e2150949803c7c2e1e64c62aaa87e323e5413bb7313d976f9a172170e0314100",
+              "features": 15,
               "bbox": [
                 126.116815,
                 35.971363,
@@ -28526,7 +28475,7 @@
               ],
               "geometry_types": {
                 "MultiPolygon": 3,
-                "Polygon": 13
+                "Polygon": 12
               },
               "properties": [
                 "adm1ISO",
@@ -28569,9 +28518,9 @@
             },
             {
               "path": "data/earth/KOR/ADM2/KR-46.geojson",
-              "bytes": 116934,
-              "sha256": "84ac13cc79671a8c82f40c29775298ae1412865c2ed8258a6f0adc3fe3341c16",
-              "features": 25,
+              "bytes": 112537,
+              "sha256": "7a2bbac924cd80edfa24619b6f643dcf905ce301c5c9b61c7e057761d43a254d",
+              "features": 21,
               "bbox": [
                 125.087781,
                 33.998613,
@@ -28580,7 +28529,7 @@
               ],
               "geometry_types": {
                 "MultiPolygon": 7,
-                "Polygon": 18
+                "Polygon": 14
               },
               "properties": [
                 "adm1ISO",
@@ -28596,8 +28545,8 @@
             },
             {
               "path": "data/earth/KOR/ADM2/KR-47.geojson",
-              "bytes": 65778,
-              "sha256": "9e7824d894b8d78f697efdb0d5f398782b0bfbbc6d9079ea6c3012df2e35c912",
+              "bytes": 65942,
+              "sha256": "9b452caacf46d954b32967c38acae75f33a76f1d25ac13d4f27a9bf8b0490213",
               "features": 23,
               "bbox": [
                 127.791374,
@@ -28606,8 +28555,7 @@
                 37.537023
               ],
               "geometry_types": {
-                "MultiPolygon": 1,
-                "Polygon": 22
+                "Polygon": 23
               },
               "properties": [
                 "adm1ISO",
@@ -28623,18 +28571,18 @@
             },
             {
               "path": "data/earth/KOR/ADM2/KR-48.geojson",
-              "bytes": 83366,
-              "sha256": "b2b2882713a42e109c41e48cfc5dcc9e0341c278f6166b0ff9d92ad7bfb96c38",
-              "features": 20,
+              "bytes": 77815,
+              "sha256": "104a9a71ea3f9d021d8dc78d9717e4880d748fbd01694f25b989925a0b64c2f6",
+              "features": 18,
               "bbox": [
                 127.579844,
                 34.611229,
-                129.294018,
+                129.212337,
                 35.906953
               ],
               "geometry_types": {
                 "MultiPolygon": 3,
-                "Polygon": 17
+                "Polygon": 15
               },
               "properties": [
                 "adm1ISO",
@@ -37626,8 +37574,8 @@
         {
           "level": "ADM2",
           "path": "data/earth/NPL/NPL_ADM2.geojson",
-          "bytes": 98972,
-          "sha256": "dcd1aceff46867193f4bdfd00f64171ef2780f16b1fd1387ca7142bc52c95a81",
+          "bytes": 98964,
+          "sha256": "ab7ced47f2e64cd7ac7d7d8dc11167ac96b82def254f43555befbff04c1e999f",
           "features": 75,
           "bbox": [
             80.070784,
@@ -37649,7 +37597,7 @@
             "src_shape_id"
           ],
           "preview": "data/earth/NPL/preview/NPL_ADM2.preview.geojson",
-          "preview_bytes": 24191,
+          "preview_bytes": 24183,
           "split_by": "ADM1",
           "parts": [
             {
@@ -37681,7 +37629,7 @@
             {
               "path": "data/earth/NPL/ADM2/NP-P2.geojson",
               "bytes": 11394,
-              "sha256": "6012803a0a32fe4fc6783500f282f25925eac2ced68158ce6005ef9fb9ce5744",
+              "sha256": "56931ac68813aaec957ba49fe960a219239c4d43246608549a26e460baea388b",
               "features": 8,
               "bbox": [
                 84.448751,
@@ -37706,8 +37654,8 @@
             },
             {
               "path": "data/earth/NPL/ADM2/NP-P3.geojson",
-              "bytes": 20812,
-              "sha256": "1f0fd7332877bd4bc653c09d9f262b289dc643d052bcdd48cab461dbba25a6c5",
+              "bytes": 20808,
+              "sha256": "3ae9ca59b75d7402ec62d514a07b76ceb274b4eea1a30de6dc87baff25e437fb",
               "features": 13,
               "bbox": [
                 83.892066,
@@ -37733,7 +37681,7 @@
             {
               "path": "data/earth/NPL/ADM2/NP-P4.geojson",
               "bytes": 14525,
-              "sha256": "3745644c1b3d18a52b07569110d9abaab1fc902134a7b4cc6a7f51c5cffa9f4f",
+              "sha256": "e2edc2f3ea9b37e195cc5db3c4c759fb7563c03e40a7bb6b86f8f16f035e7071",
               "features": 11,
               "bbox": [
                 82.864203,
@@ -37759,7 +37707,7 @@
             {
               "path": "data/earth/NPL/ADM2/NP-P5.geojson",
               "bytes": 10105,
-              "sha256": "b9dd9da95491d96aacddeb2edb5b027978e217d3a99b9dfb15a81b29c6fe7c85",
+              "sha256": "90df53c480d74e600b163b7c132226697a632139f6b20e45787685f6b16d882d",
               "features": 10,
               "bbox": [
                 81.05606,
@@ -37784,8 +37732,8 @@
             },
             {
               "path": "data/earth/NPL/ADM2/NP-P6.geojson",
-              "bytes": 14305,
-              "sha256": "58e6fd9419b0c1e6cafe8c07ceccb6380450363d96a70cd24416087ca2368a89",
+              "bytes": 14303,
+              "sha256": "cb0b5cd702d89dff0c6e3037fd4360e6c451d38bebe05f682892d706edd3c226",
               "features": 10,
               "bbox": [
                 80.990952,
@@ -37810,8 +37758,8 @@
             },
             {
               "path": "data/earth/NPL/ADM2/NP-P7.geojson",
-              "bytes": 12129,
-              "sha256": "bcf4b6452232bef000337291fded8bfb8725f430cd0d1aac872112a29a969329",
+              "bytes": 12127,
+              "sha256": "2617b8e5ba29f76176ab711ebc8f59fe4b3c086e1b65f41e89ba617358d3b90a",
               "features": 9,
               "bbox": [
                 80.070784,
@@ -45851,8 +45799,8 @@
         {
           "level": "ADM2",
           "path": "data/earth/SLB/SLB_ADM2.geojson",
-          "bytes": 531470,
-          "sha256": "34c3467fb2e5c3e89f41f94a4cf7d929f8420cd7a56c9b39b4c6070cd320d98f",
+          "bytes": 531546,
+          "sha256": "7aea86f4de72fdb46324fca48b1a06e39b96950816a472e27db8cb68bf9283c2",
           "features": 50,
           "bbox": [
             155.512275,
@@ -45875,7 +45823,7 @@
             "src_shape_id"
           ],
           "preview": "data/earth/SLB/preview/SLB_ADM2.preview.geojson",
-          "preview_bytes": 35848,
+          "preview_bytes": 35838,
           "split_by": "ADM1",
           "parts": [
             {
@@ -45932,17 +45880,17 @@
             },
             {
               "path": "data/earth/SLB/ADM2/SB-CT.geojson",
-              "bytes": 1839,
-              "sha256": "201585389aab3b207536f72f02f15774f0efc111b0bfc70145339f40535bf1fb",
-              "features": 2,
+              "bytes": 2529,
+              "sha256": "550d1eaea6c25773b9c211563cc8ae588162e958c890560ea02381671b069da7",
+              "features": 3,
               "bbox": [
-                159.948157,
+                159.918065,
                 -9.458317,
                 160.022749,
                 -9.415989
               ],
               "geometry_types": {
-                "Polygon": 2
+                "Polygon": 3
               },
               "properties": [
                 "adm1ISO",
@@ -45958,9 +45906,9 @@
             },
             {
               "path": "data/earth/SLB/ADM2/SB-GU.geojson",
-              "bytes": 40522,
-              "sha256": "e9c0f91a190c18867e336365e802e63ee10e5899a60f8c85b970abeab4e93cd6",
-              "features": 9,
+              "bytes": 39832,
+              "sha256": "8338b8d51466ee9a7ebdd0095d677dd5f241873734b4541b459e469ca2b7265f",
+              "features": 8,
               "bbox": [
                 159.584578,
                 -9.946066,
@@ -45969,7 +45917,7 @@
               ],
               "geometry_types": {
                 "MultiPolygon": 1,
-                "Polygon": 8
+                "Polygon": 7
               },
               "properties": [
                 "adm1ISO",
@@ -46011,17 +45959,17 @@
             },
             {
               "path": "data/earth/SLB/ADM2/SB-MK.geojson",
-              "bytes": 37197,
-              "sha256": "f12715f4b672c94ec14d11f911f6c58a315693509d514022808561396af1df91",
-              "features": 3,
+              "bytes": 42249,
+              "sha256": "3364341f99b20b11d53d651d4698a3cfd8b1bf1c5823e0ea3d90079ac76025d6",
+              "features": 4,
               "bbox": [
                 161.266973,
                 -10.90078,
                 162.486989,
-                -10.127456
+                -9.713992
               ],
               "geometry_types": {
-                "MultiPolygon": 3
+                "MultiPolygon": 4
               },
               "properties": [
                 "adm1ISO",
@@ -46037,14 +45985,14 @@
             },
             {
               "path": "data/earth/SLB/ADM2/SB-ML.geojson",
-              "bytes": 71819,
-              "sha256": "3113f47a1f51f0618eeb39ad0e7a1bdbfad70f22dec2ecc3efa94d5037135fef",
+              "bytes": 71720,
+              "sha256": "c395498b2626ef3564b0871572327ea8edf04bab7f9ad74ca82f2b5d6e4e2675",
               "features": 14,
               "bbox": [
-                160.558602,
-                -10.303757,
-                162.006847,
-                -7.904029
+                159.190017,
+                -9.729007,
+                162.950535,
+                -5.092126
               ],
               "geometry_types": {
                 "MultiPolygon": 9,
@@ -46090,17 +46038,17 @@
             },
             {
               "path": "data/earth/SLB/ADM2/SB-TE.geojson",
-              "bytes": 26009,
-              "sha256": "1cae876442948965c31cf3fbd7fb3f98b9cbefb34864b1a27a6104fd02837747",
-              "features": 2,
+              "bytes": 30283,
+              "sha256": "0fef6a70a797ecd5145e14fd2e31b98bca47a3bb21f18ddda3839aa04ecc06ab",
+              "features": 3,
               "bbox": [
-                165.750007,
+                165.718261,
                 -12.307936,
                 169.852553,
                 -9.762455
               ],
               "geometry_types": {
-                "MultiPolygon": 2
+                "MultiPolygon": 3
               },
               "properties": [
                 "adm1ISO",
@@ -46139,30 +46087,6 @@
                 "src_shape_id"
               ],
               "code": "SB-WE"
-            },
-            {
-              "path": "data/earth/SLB/ADM2/unassigned.geojson",
-              "bytes": 9247,
-              "sha256": "4b7da43f22cf6a21f588ed12ab7a1d562b83fe8271702f6d1a544f8ee109742c",
-              "features": 2,
-              "bbox": [
-                159.190017,
-                -10.325094,
-                166.380885,
-                -5.092126
-              ],
-              "geometry_types": {
-                "MultiPolygon": 2
-              },
-              "properties": [
-                "adm1ISO",
-                "shapeGroup",
-                "shapeISO",
-                "shapeName",
-                "shapeType",
-                "src_shape_id"
-              ],
-              "code": "unassigned"
             }
           ],
           "simplification": {
@@ -46171,8 +46095,7 @@
           },
           "license": "CC-BY-3.0-IGO",
           "src_provider": "Solomon Islands National Statistics Office (SINSO), OCHA ROAP",
-          "src_year": "2018",
-          "unassigned": 2
+          "src_year": "2018"
         }
       ]
     },

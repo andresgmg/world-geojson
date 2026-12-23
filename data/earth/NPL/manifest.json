@@ -93,8 +93,8 @@
     {
       "level": "ADM2",
       "path": "data/earth/NPL/NPL_ADM2.geojson",
-      "bytes": 98972,
-      "sha256": "dcd1aceff46867193f4bdfd00f64171ef2780f16b1fd1387ca7142bc52c95a81",
+      "bytes": 98964,
+      "sha256": "ab7ced47f2e64cd7ac7d7d8dc11167ac96b82def254f43555befbff04c1e999f",
       "features": 75,
       "bbox": [
         80.070784,
@@ -116,7 +116,7 @@
         "src_shape_id"
       ],
       "preview": "data/earth/NPL/preview/NPL_ADM2.preview.geojson",
-      "preview_bytes": 24191,
+      "preview_bytes": 24183,
       "split_by": "ADM1",
       "parts": [
         {
@@ -148,7 +148,7 @@
         {
           "path": "data/earth/NPL/ADM2/NP-P2.geojson",
           "bytes": 11394,
-          "sha256": "6012803a0a32fe4fc6783500f282f25925eac2ced68158ce6005ef9fb9ce5744",
+          "sha256": "56931ac68813aaec957ba49fe960a219239c4d43246608549a26e460baea388b",
           "features": 8,
           "bbox": [
             84.448751,
@@ -173,8 +173,8 @@
         },
         {
           "path": "data/earth/NPL/ADM2/NP-P3.geojson",
-          "bytes": 20812,
-          "sha256": "1f0fd7332877bd4bc653c09d9f262b289dc643d052bcdd48cab461dbba25a6c5",
+          "bytes": 20808,
+          "sha256": "3ae9ca59b75d7402ec62d514a07b76ceb274b4eea1a30de6dc87baff25e437fb",
           "features": 13,
           "bbox": [
             83.892066,
@@ -200,7 +200,7 @@
         {
           "path": "data/earth/NPL/ADM2/NP-P4.geojson",
           "bytes": 14525,
-          "sha256": "3745644c1b3d18a52b07569110d9abaab1fc902134a7b4cc6a7f51c5cffa9f4f",
+          "sha256": "e2edc2f3ea9b37e195cc5db3c4c759fb7563c03e40a7bb6b86f8f16f035e7071",
           "features": 11,
           "bbox": [
             82.864203,
@@ -226,7 +226,7 @@
         {
           "path": "data/earth/NPL/ADM2/NP-P5.geojson",
           "bytes": 10105,
-          "sha256": "b9dd9da95491d96aacddeb2edb5b027978e217d3a99b9dfb15a81b29c6fe7c85",
+          "sha256": "90df53c480d74e600b163b7c132226697a632139f6b20e45787685f6b16d882d",
           "features": 10,
           "bbox": [
             81.05606,
@@ -251,8 +251,8 @@
         },
         {
           "path": "data/earth/NPL/ADM2/NP-P6.geojson",
-          "bytes": 14305,
-          "sha256": "58e6fd9419b0c1e6cafe8c07ceccb6380450363d96a70cd24416087ca2368a89",
+          "bytes": 14303,
+          "sha256": "cb0b5cd702d89dff0c6e3037fd4360e6c451d38bebe05f682892d706edd3c226",
           "features": 10,
           "bbox": [
             80.990952,
@@ -277,8 +277,8 @@
         },
         {
           "path": "data/earth/NPL/ADM2/NP-P7.geojson",
-          "bytes": 12129,
-          "sha256": "bcf4b6452232bef000337291fded8bfb8725f430cd0d1aac872112a29a969329",
+          "bytes": 12127,
+          "sha256": "2617b8e5ba29f76176ab711ebc8f59fe4b3c086e1b65f41e89ba617358d3b90a",
           "features": 9,
           "bbox": [
             80.070784,

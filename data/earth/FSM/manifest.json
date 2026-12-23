@@ -92,8 +92,8 @@
     {
       "level": "ADM2",
       "path": "data/earth/FSM/FSM_ADM2.geojson",
-      "bytes": 75191,
-      "sha256": "09bf5206fe19aa3195c41fd8573a1628c5105f8ccce93d0a03f8307e0d3385fb",
+      "bytes": 75233,
+      "sha256": "83eda7bf6c1b39c9681da1c28a52a6dca63e8f5d2cdd007a7837cc9caf823d93",
       "features": 75,
       "bbox": [
         137.48608,
@@ -116,7 +116,7 @@
         "src_shape_id"
       ],
       "preview": "data/earth/FSM/preview/FSM_ADM2.preview.geojson",
-      "preview_bytes": 21182,
+      "preview_bytes": 21178,
       "split_by": "ADM1",
       "parts": [
         {
@@ -202,18 +202,18 @@
         },
         {
           "path": "data/earth/FSM/ADM2/FM-YAP.geojson",
-          "bytes": 18677,
-          "sha256": "d078c05df628cab05ec30902256c55ebf0fe8cdc633432f3efd8aacbe642934b",
-          "features": 19,
+          "bytes": 19064,
+          "sha256": "37f38605e6faf36043447712b4c680d719d03251cd3e8116d55506c862f98aa8",
+          "features": 20,
           "bbox": [
             137.48608,
-            7.238724,
+            6.681759,
             147.040178,
             10.090335
           ],
           "geometry_types": {
             "MultiPolygon": 3,
-            "Polygon": 16
+            "Polygon": 17
           },
           "properties": [
             "adm1ISO",
@@ -226,30 +226,6 @@
             "src_shape_id"
           ],
           "code": "FM-YAP"
-        },
-        {
-          "path": "data/earth/FSM/ADM2/unassigned.geojson",
-          "bytes": 436,
-          "sha256": "ec9dce340f6ee5966840be2b5ca6c339926ab76d98e297ef6307dc34582249ac",
-          "features": 1,
-          "bbox": [
-            143.074848,
-            6.681759,
-            143.078388,
-            6.684021
-          ],
-          "geometry_types": {
-            "Polygon": 1
-          },
-          "properties": [
-            "adm1ISO",
-            "shapeGroup",
-            "shapeISO",
-            "shapeName",
-            "shapeType",
-            "src_shape_id"
-          ],
-          "code": "unassigned"
         }
       ],
       "simplification": {
@@ -258,8 +234,7 @@
       },
       "license": "CC-BY-3.0-IGO",
       "src_provider": "OCHA ROP, Federated States of Micronesia Division of Statistics, 2010 Census of Population and Housing and Secretariat of the Pacific Community, Statistics for Development Division",
-      "src_year": "2019",
-      "unassigned": 1
+      "src_year": "2019"
     }
   ]
 }

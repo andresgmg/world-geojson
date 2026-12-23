@@ -93,7 +93,7 @@
       "level": "ADM2",
       "path": "data/earth/IRQ/IRQ_ADM2.geojson",
       "bytes": 413614,
-      "sha256": "90a58177e3762d37c968c7616d339f829440485876ee38bc6306d0a778b889ac",
+      "sha256": "37cb9506d6309792659dde38db02c951dc69db5dcfc469c614c85f27e9bb5d62",
       "features": 101,
       "bbox": [
         38.794836,
@@ -198,17 +198,17 @@
         },
         {
           "path": "data/earth/IRQ/ADM2/IQ-BB.geojson",
-          "bytes": 20976,
-          "sha256": "26bbbe7cddbc55c8bfe7b18880f2f50e8a97483747a622354ddba66b8f9a3b41",
-          "features": 6,
+          "bytes": 13325,
+          "sha256": "d09456c6bb6fac79b711051749e5e76af732138989c605cc7fae1c861c183119",
+          "features": 4,
           "bbox": [
-            43.84661,
+            43.971859,
             32.104757,
             45.214016,
-            33.259466
+            33.056045
           ],
           "geometry_types": {
-            "Polygon": 6
+            "Polygon": 4
           },
           "properties": [
             "adm1ISO",
@@ -224,17 +224,17 @@
         },
         {
           "path": "data/earth/IRQ/ADM2/IQ-BG.geojson",
-          "bytes": 11051,
-          "sha256": "8abbe447a5a95ccb38b02d62393c9a77b8aca32f0615874acf4cf0cdb66fd82f",
-          "features": 4,
+          "bytes": 25668,
+          "sha256": "2eb20ca4002767802820c08e87ba5fd756111744aaccd44aa3fcfb338322e0cc",
+          "features": 7,
           "bbox": [
-            44.242051,
-            32.98768,
-            44.588636,
-            33.621415
+            43.84661,
+            32.811361,
+            44.94152,
+            33.74807
           ],
           "geometry_types": {
-            "Polygon": 4
+            "Polygon": 7
           },
           "properties": [
             "adm1ISO",
@@ -276,17 +276,17 @@
         },
         {
           "path": "data/earth/IRQ/ADM2/IQ-DI.geojson",
-          "bytes": 32041,
-          "sha256": "89781a3cb804ca22a7a83f64f3b3a4e714bde14e0ce15ebd48850dc52fff5bb1",
-          "features": 7,
+          "bytes": 29023,
+          "sha256": "5a18ac7f4784a6bf93e8bf98884258feeecc8a0359a0a3b5f72301562c1b2991",
+          "features": 6,
           "bbox": [
             44.298031,
-            32.999412,
+            33.04816,
             46.004242,
             35.094016
           ],
           "geometry_types": {
-            "Polygon": 7
+            "Polygon": 6
           },
           "properties": [
             "adm1ISO",
@@ -328,17 +328,17 @@
         },
         {
           "path": "data/earth/IRQ/ADM2/IQ-KA.geojson",
-          "bytes": 4822,
-          "sha256": "b9984b11fdae0535de4d4a71f13f73c032651134b0491a895e14e084a9fb1233",
-          "features": 2,
+          "bytes": 7043,
+          "sha256": "e7ee6233022bd14af05eea94f2548bda401d3bfb36778cce328c7f6f01022740",
+          "features": 3,
           "bbox": [
             43.192386,
             32.152485,
-            44.268063,
+            44.326851,
             32.843288
           ],
           "geometry_types": {
-            "Polygon": 2
+            "Polygon": 3
           },
           "properties": [
             "adm1ISO",
@@ -510,17 +510,17 @@
         },
         {
           "path": "data/earth/IRQ/ADM2/IQ-SD.geojson",
-          "bytes": 30458,
-          "sha256": "c223236dfe86de02ece591af6c99ea2e81b7835a612ad67ca16aa274cd0e488f",
-          "features": 8,
+          "bytes": 24287,
+          "sha256": "c44b792ab2bd3ebaa3965c33c8c2cb027d7e187bf13f97f9559b8595f93da072",
+          "features": 7,
           "bbox": [
             42.526077,
-            33.177938,
+            33.641054,
             44.976242,
             35.682374
           ],
           "geometry_types": {
-            "Polygon": 8
+            "Polygon": 7
           },
           "properties": [
             "adm1ISO",

@@ -251,7 +251,76 @@ def test_parent_fixes_name_real_features_and_parents(real_data: Path) -> None:
         keys = {f["id"].split(":", 2)[2] for f in adm1}
         for level, parents in levels.items():
             assert set(parents.values()) <= keys
+            if not (country / level).is_dir():  # an intermediate level: one file, no parts
+                feats = json.loads((country / f"{iso3}_{level}.geojson").read_text("utf-8"))
+                of = {
+                    f["properties"]["src_shape_id"]: f["properties"]["adm1ISO"]
+                    for f in feats["features"]
+                }
+                assert {uid: of[uid] for uid in parents} == parents, iso3
+                continue
             for key in set(parents.values()):
                 part = json.loads((country / level / f"{key}.geojson").read_text("utf-8"))
                 here = {f["properties"]["src_shape_id"] for f in part["features"]}
                 assert {uid for uid, k in parents.items() if k == key} <= here, (iso3, key)
+
+
+def _square(x: float, y: float) -> list:
+    return [[[x, y], [x + 1, y], [x + 1, y + 1], [x, y + 1], [x, y]]]
+
+
+def _merged() -> dict:
+    f = _feat("Cercado", "", "S1")
+    f["geometry"] = {"type": "MultiPolygon", "coordinates": [_square(0, 0), _square(5, 5)]}
+    return f
+
+
+def test_split_merged_cuts_a_feature_into_one_per_parent() -> None:
+    units = {"S1": {"XX-A": [5.5, 5.5], "XX-B": [0.5, 0.5]}}
+    other = _feat("Other", "", "S2")
+    out = fz.split_merged([_merged(), other], units)
+    assert [f["properties"]["src_shape_id"] for f in out] == ["S1.XX-A", "S1.XX-B", "S2"]
+    assert [f["geometry"]["coordinates"] for f in out[:2]] == [_square(5, 5), _square(0, 0)]
+    assert all(f["properties"]["shapeName"] == "Cercado" for f in out[:2])
+    assert out[2] is other
+    assert fz.split_merged(out, units) == out, "a second run finds nothing to cut"
+
+
+@pytest.mark.parametrize(
+    ("points", "message"),
+    [
+        ({"XX-A": [5.5, 5.5]}, "holds 0 of"),
+        ({"XX-A": [5.2, 5.2], "XX-B": [5.5, 5.5], "XX-C": [0.5, 0.5]}, "holds 2 of"),
+        ({"XX-A": [5.5, 5.5], "XX-B": [0.5, 0.5], "XX-C": [9, 9]}, "no polygon for XX-C"),
+    ],
+)
+def test_split_merged_refuses_to_guess(points: dict, message: str) -> None:
+    with pytest.raises(SystemExit, match=message):
+        fz.split_merged([_merged()], {"S1": points})
+
+
+def test_split_units_get_their_parent_and_id(data_copy: Path) -> None:
+    """The pieces carry the parent the table names, in an unsplit level too."""
+    dom = data_copy / "earth" / "DOM"
+    parts = sorted((dom / "ADM2").glob("*.geojson"))
+    keys = [p.stem for p in parts]
+    feature = json.loads(parts[0].read_text("utf-8"))["features"][0]
+    feature["geometry"] = _merged()["geometry"]
+    feature["properties"]["shapeName"] = "Cercado"
+    uid = feature["properties"]["src_shape_id"]
+    shutil.rmtree(dom / "ADM2")
+    (dom / "DOM_ADM2.geojson").write_bytes(serialise([feature]))
+
+    def country() -> fz.Country:
+        c = fz.Country(dom)
+        c.parents = {}
+        c.merged = {"ADM2": {uid: {keys[0]: [0.5, 0.5], keys[1]: [5.5, 5.5]}}}
+        c.finalize()
+        return c
+
+    country().write()
+    out = json.loads((dom / "DOM_ADM2.geojson").read_text("utf-8"))["features"]
+    assert {f["id"]: f["properties"]["parentID"] for f in out} == {
+        f"DOM:ADM2:{k}.cercado": f"DOM:ADM1:{k}" for k in keys
+    }
+    assert country().stale() == []

@@ -92,9 +92,8 @@ things to know:
 - **Units whose parent could not be determined** go to
   `{LEVEL}/unassigned.geojson` rather than being dropped, with
   `adm1ISO: "unassigned"` and no `parentID`, and the manifest records the
-  count in `unassigned`. Today: ARG ADM2 (8 — the comunas of Buenos Aires
-  city, which the upstream ADM1 omits), USA ADM2 (1) and FRA
-  ADM5 (129 — the communes of the five overseas departments).
+  count in `unassigned`. Today: FRA ADM5 (129 — the communes of the five
+  overseas departments), VNM ADM2 (2 — disputed islands) and USA ADM2 (1).
 
 The pipeline falls back to a slug of the ADM1 name if the upstream code is
 empty; no part currently needs it.
