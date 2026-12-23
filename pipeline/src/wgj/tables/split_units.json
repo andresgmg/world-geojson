@@ -1,0 +1,34 @@
+{
+  "$comment": [
+    "Features that upstream made by merging namesakes of several ADM1 units, cut back",
+    "into one feature per parent by `wgj finalize`. Keyed by ISO3, then level, then",
+    "the feature's `src_shape_id`; the value gives, for each ADM1 key, a point",
+    "[longitude, latitude] inside that parent's unit. A piece's `src_shape_id` is",
+    "upstream's followed by a dot and the ADM1 key.",
+    "",
+    "BOL ADM2: Bolivia has four provinces named Cercado; the points are their",
+    "capitals, Trinidad, Cochabamba, Oruro and Tarija."
+  ],
+  "BOL": {
+    "ADM2": {
+      "80513517B48061932483413": {
+        "BO-B": [
+          -64.9,
+          -14.83
+        ],
+        "BO-C": [
+          -66.157,
+          -17.39
+        ],
+        "BO-O": [
+          -67.11,
+          -17.97
+        ],
+        "BO-T": [
+          -64.73,
+          -21.53
+        ]
+      }
+    }
+  }
+}

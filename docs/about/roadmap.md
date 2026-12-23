@@ -354,8 +354,8 @@ Tracked, not hidden.
 | Antártica commune (12202) absent — 345 of 346 | Chile ADM3 | Won't fix; the official DPA package excludes the Antarctic claim |
 | 15 countries have no permissively licensed ADM1 | Americas | Awaiting a permissive source |
 | Most municipal units have no official code upstream, so `shapeISO` is `""` on 15,364 features | 22 municipal datasets from geoBoundaries | By design since 1.0.0 — an empty code is honest, an opaque id was not. Use `id`; a national source with codes would close it |
-| 169 name-keyed ids carry a numeric suffix (`COL:ADM2:albania-2`) because the upstream has several units with the same name and no code | COL 84, HND 28, SLV 18, ARG 16, GTM 6, USA 6, MEX 4, BLZ 2, BRA 2, VIR 2, SUR 1 | Stable per data version; may renumber on an upstream refresh — pin a version |
-| 9 municipal units overlap no ADM1 parent | ARG ADM2 (8, Buenos Aires city), USA ADM2 (1) | Kept in `unassigned` parts with `adm1ISO: "unassigned"` and no `parentID` |
+| 149 name-keyed ids carry a numeric suffix (`COL:ADM2:albania-2`) because the upstream has several units with the same name and no code | COL 84, HND 28, SLV 18, GTM 6, USA 6, BLZ 2, BRA 2, VIR 2, SUR 1 | Stable per data version; may renumber on an upstream refresh — pin a version |
+| 1 municipal unit overlaps no ADM1 parent | USA ADM2 | Kept in an `unassigned` part with `adm1ISO: "unassigned"` and no `parentID` |
 | Municipal tier assignment unverified for 19 territories | `pipeline/src/wgj/tables/countries.json` | Marked `verify` and shipped as `review` |
 | Peru's districts unavailable — geoBoundaries stops at provinces | Peru | Awaiting a source |
 | 19 countries have no permissively licensed ADM1 | Europe | Awaiting a permissive source |
@@ -371,7 +371,7 @@ Tracked, not hidden.
 | Crimea: inside Russia's outline in Natural Earth, inside Ukraine's raions in geoBoundaries | RUS ADM0, UKR ADM0 and ADM2 | Documented in [Disputed boundaries](disputed-boundaries.md) |
 | 29 countries have no permissively licensed ADM1 | Africa | Awaiting a permissive source |
 | `shapeISO` is `""` on 7,490 features — every African municipal dataset but Seychelles' | 41 municipal datasets from geoBoundaries | By design, as above; use `id` |
-| 193 name-keyed ids carry a numeric suffix, mostly Malagasy communes that share a name in different districts — Madagascar's first level is not published, so the name is the only key | MDG 150, EGY 33, MLI 4, GIN 2, NER 2, UGA 2 | Stable per data version; may renumber on an upstream refresh — pin a version |
+| 197 name-keyed ids carry a numeric suffix, mostly Malagasy communes that share a name in different districts — Madagascar's first level is not published, so the name is the only key | MDG 150, EGY 34, MLI 4, CMR 2, GIN 2, NER 2, UGA 2, DZA 1 | Stable per data version; may renumber on an upstream refresh — pin a version |
 | Fourteen Egyptian units are named "Zemam Out", and two are named "Suhag" next to one named "Suhag-2" | EGY ADM2 | Upstream names; the second Suhag is pinned as `suhag-3` in `id_overrides.json` |
 | Municipal tier assignment unverified for 18 territories | AGO, BDI, BFA, BWA, CAF, CIV, COM, ETH, GMB, GNQ, LSO, MDG, MLI, MYT, REU, SLE, SYC, UGA | Marked `verify` and shipped as `review` |
 | Constituencies left out: seven of 109 are named "Luderitz", and six overlap no region | NAM ADM2 | Awaiting a better source |
@@ -379,16 +379,17 @@ Tracked, not hidden.
 | Upstream first-level codes were missing or malformed and are corrected in `shapeiso_fixes.json` | CIV (none), ZAF (no `ZA-` prefix), ZWE (not ISO), CAF, BEN, SDN | Fixed |
 | Western Sahara: Natural Earth draws the area west of the Moroccan berm inside Morocco | MAR ADM0, ESH ADM0 | Documented in [Disputed boundaries](disputed-boundaries.md) |
 | 26 territories have no permissively licensed ADM1 | Asia | Awaiting a permissive source |
-| 365 name-keyed ids carry a numeric suffix, mostly Cambodian communes and Mongolian sums that share a name in different provinces, whose first level is not published | KHM 204, MNG 62, CHN 34, PHL 32, VNM 12, THA 10, BGD 4, LAO 3, NPL 2, MDV 1, YEM 1 | Stable per data version; may renumber on an upstream refresh — pin a version |
+| 357 name-keyed ids carry a numeric suffix, mostly Cambodian communes and Mongolian sums that share a name in different provinces, whose first level is not published | KHM 205, MNG 62, CHN 36, PHL 32, THA 10, BGD 4, LAO 3, NPL 3, MDV 1, YEM 1 | Stable per data version; may renumber on an upstream refresh — pin a version |
 | 2 island districts have no ADM1 parent | VNM ADM2 (Hoang Sa, Truong Sa) | Disputed; kept in an `unassigned` part on purpose. See [Disputed boundaries](disputed-boundaries.md) |
 | Upstream first-level codes and names were missing or wrong: China's provinces all carry `CHN` and Guangdong is named "Guangzhou Province"; Macao's county-level unit has no name; Côn Đảo is a 64th Vietnamese province sharing Bà Rịa–Vũng Tàu's code | CHN, VNM | Fixed in `shapeiso_fixes.json` and `name_fixes.json` |
 | Taiwan, Hong Kong and Macao are both territories of their own and units of China's first level | TWN, HKG, MAC, CHN ADM1 | By design, as ISO 3166-1 and 3166-2 list them; see [Disputed boundaries](disputed-boundaries.md) |
 | Municipal tier assignment unverified for 21 territories | ARM, BGD, CHN, GEO, IDN, KHM, KOR, LKA, MDV, MMR, MYS, NPL, PAK, PHL, PRK, PSE, SGP, SYR, TLS, UZB, VNM | Marked `verify` and shipped as `review` |
 | 7 territories have no permissively licensed ADM1 | Oceania | Awaiting a permissive source |
 | Ten New Zealand names with macrons arrive double-encoded (`Å\u008ctorohanga`) | NZL ADM2 | Fixed in `name_fixes.json` |
-| 4 municipal units overlap no ADM1 parent | FJI ADM2 (Rotuma), FSM ADM2 (Eauripik), SLB ADM2 (2) | Kept in `unassigned` parts |
+| First-level outlines too small or displaced: Gwangju is 133 km² where its five districts add up to 509, and Baghdad 915 where its units add up to 5,114 | KOR (7 of 17), IRQ (4 of 18), BTN (10 of 20) ADM1 | Upstream; the units below carry the right parent. Can be redrawn from them, as Argentina's were |
 | Christmas Island, the Cocos (Keeling) Islands and Tokelau ship nothing | CXR, CCK, TKL | No outline in Natural Earth under their codes, no subdivisions upstream |
-| Municipal tier assignment unverified for 9 territories | ASM, AUS, FJI, FSM, NZL, PNG, SLB, VUT, WSM | Marked `verify` and shipped as `review` || Legacy files still at the repository root | `comunas.geojson` and friends | Deprecated; stay through 1.x, removed in v2.0.0 |
+| Municipal tier assignment unverified for 9 territories | ASM, AUS, FJI, FSM, NZL, PNG, SLB, VUT, WSM | Marked `verify` and shipped as `review` |
+| Legacy files still at the repository root | `comunas.geojson` and friends | Deprecated; stay through 1.x, removed in v2.0.0 |
 
 ## Not planned
 

@@ -131,7 +131,7 @@
       "level": "ADM4",
       "path": "data/earth/BEL/BEL_ADM4.geojson",
       "bytes": 952617,
-      "sha256": "c95bf6073d51985af6e7c40dee71382c88cb6a2b369fae03c85ecd361015ceae",
+      "sha256": "d400b958220fe08c1dc3e8184e3f9089611894dd29932cabf1a005134604e806",
       "features": 589,
       "bbox": [
         2.54421,
@@ -186,9 +186,9 @@
         },
         {
           "path": "data/earth/BEL/ADM4/BE-VLG.geojson",
-          "bytes": 447134,
-          "sha256": "ec8be9c95534a86c6b96a7f917a20af7a8b82866726381f5b5d115416ff23b44",
-          "features": 307,
+          "bytes": 447763,
+          "sha256": "5175bc90d9fb7b61e824d8cbbff1a4e606e658bfc190d129ed006b9a0f3d4ba8",
+          "features": 308,
           "bbox": [
             2.54421,
             50.688513,
@@ -196,7 +196,7 @@
             51.505225
           ],
           "geometry_types": {
-            "MultiPolygon": 1,
+            "MultiPolygon": 2,
             "Polygon": 306
           },
           "properties": [
@@ -213,9 +213,9 @@
         },
         {
           "path": "data/earth/BEL/ADM4/BE-WAL.geojson",
-          "bytes": 487901,
-          "sha256": "69c0c660fb60c0cc7638df210dc99c5d65a1422981f190ebe3c7edabd8ff6466",
-          "features": 263,
+          "bytes": 487272,
+          "sha256": "2d631b924c05c7580f24ac9897320ea6db9c2cc8d49e6218584ec01358f00012",
+          "features": 262,
           "bbox": [
             2.842893,
             49.49835,
@@ -223,7 +223,6 @@
             50.812478
           ],
           "geometry_types": {
-            "MultiPolygon": 1,
             "Polygon": 262
           },
           "properties": [

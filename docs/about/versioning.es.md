@@ -34,11 +34,11 @@ las costas corregidas son esperables dentro de una misma versión.
 | Eliminar un dataset | **Mayor** |
 | Añadir un país o un nivel | Menor |
 | Añadir una propiedad opcional | Menor |
-| Mover una feature archivada bajo el padre equivocado — la siguen su archivo de parte, sus campos de jerarquía y su `id` basado en el nombre | Menor |
+| Mover una feature archivada bajo el padre equivocado, corregir un nombre o deshacer una fusión o división errónea de unidades — los siguen el archivo de parte, los campos de jerarquía y el `id` basado en el nombre | Menor |
 | Refinar geometría | Parche |
-| Corregir un nombre o una errata | Parche |
+| Corregir un nombre o una errata de la que no dependa ningún `id` | Parche |
 
-La fila del padre equivocado es la única excepción a las reglas de `id` y de
+La última fila de cambios menores es la única excepción a las reglas de `id` y de
 archivos que la preceden: el valor publicado era falso, y dejarlo hasta la
 siguiente versión mayor seguiría dando respuestas erróneas. Cada `id` antiguo y
 nuevo figura en el [Registro de cambios](changelog.md), ningún `id` se reutiliza

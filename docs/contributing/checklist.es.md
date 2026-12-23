@@ -137,7 +137,10 @@ demás necesita una persona.
       la unidad, y el PR dice dónde está documentado el error — el archivo no
       sirve para inventar códigos
 - [ ] Una entrada nueva en `pipeline/src/wgj/tables/parent_fixes.json` sigue
-      el registro oficial del país, y el PR lo enlaza
+      un registro de las unidades del país, y el PR lo enlaza
+- [ ] Una entrada nueva en `split_units.json`, `merge_units.json` o
+      `adm1_from_units.json` deja el número oficial de unidades, y el PR dice de
+      dónde sale ese número
 - [ ] Una entrada nueva en `pipeline/src/wgj/tables/id_overrides.json` se
       explica en el PR
 - [ ] Si se corrigió un código ADM1, las partes municipales se volvieron a

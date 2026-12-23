@@ -94,8 +94,8 @@
     {
       "level": "ADM2",
       "path": "data/earth/FJI/FJI_ADM2.geojson",
-      "bytes": 249323,
-      "sha256": "281f12aa94f9266d21422193de680702f13c45f4fc2eb7414b69a1c0d86d3563",
+      "bytes": 249357,
+      "sha256": "37b619f461aebfac7f48c46202aad8e5267c77bd64a70deeea4aed061c2752b9",
       "features": 15,
       "bbox": [
         -180.0,
@@ -118,7 +118,7 @@
         "src_shape_id"
       ],
       "preview": "data/earth/FJI/preview/FJI_ADM2.preview.geojson",
-      "preview_bytes": 14574,
+      "preview_bytes": 14568,
       "split_by": "ADM1",
       "parts": [
         {
@@ -150,17 +150,18 @@
         },
         {
           "path": "data/earth/FJI/ADM2/FJ-E.geojson",
-          "bytes": 59150,
-          "sha256": "ff00fb2c2c6598a29b870f8258a87ca4922f2c7064295ad3b89efba9f5e4c5a1",
-          "features": 3,
+          "bytes": 61507,
+          "sha256": "7ce5ba188c82113165cdca570fbd1070de5201ac39ae52b3532dfaf52a5303dd",
+          "features": 4,
           "bbox": [
             -179.886867,
             -20.672307,
             179.953455,
-            -16.745878
+            -12.479785
           ],
           "geometry_types": {
-            "MultiPolygon": 3
+            "MultiPolygon": 3,
+            "Polygon": 1
           },
           "properties": [
             "adm1ISO",
@@ -226,30 +227,6 @@
             "src_shape_id"
           ],
           "code": "FJ-W"
-        },
-        {
-          "path": "data/earth/FJI/ADM2/unassigned.geojson",
-          "bytes": 2418,
-          "sha256": "ab7d5d39123fe951db1559b8790eb29d7f186286bbd2c0b0292de66a98c48231",
-          "features": 1,
-          "bbox": [
-            177.005951,
-            -12.524561,
-            177.140015,
-            -12.479785
-          ],
-          "geometry_types": {
-            "Polygon": 1
-          },
-          "properties": [
-            "adm1ISO",
-            "shapeGroup",
-            "shapeISO",
-            "shapeName",
-            "shapeType",
-            "src_shape_id"
-          ],
-          "code": "unassigned"
         }
       ],
       "simplification": {
@@ -258,8 +235,7 @@
       },
       "license": "CC-BY-4.0",
       "src_provider": "pacificdata.org",
-      "src_year": "2020",
-      "unassigned": 1
+      "src_year": "2020"
     }
   ]
 }

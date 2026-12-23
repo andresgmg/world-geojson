@@ -30,11 +30,11 @@ coastlines are expected within a version.
 | Removing a dataset | **Major** |
 | Adding a country or a level | Minor |
 | Adding an optional property | Minor |
-| Moving a feature filed under the wrong parent — its part file, hierarchy fields and name-keyed `id` follow | Minor |
+| Moving a feature filed under the wrong parent, correcting a name, or undoing a wrong merge or split of units — the part file, hierarchy fields and name-keyed `id` follow | Minor |
 | Refining geometry | Patch |
-| Correcting a name or a typo | Patch |
+| Correcting a name or a typo that no `id` is keyed by | Patch |
 
-The wrong-parent row is the one exception to the `id` and file rules above it:
+The last minor row is the one exception to the `id` and file rules above it:
 the published value was false, and leaving it until the next major would keep
 giving wrong answers. Every old and new `id` is listed in the
 [Changelog](changelog.md), no `id` is reused for another place, and an

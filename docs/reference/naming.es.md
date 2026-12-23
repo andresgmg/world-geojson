@@ -93,9 +93,9 @@ tenga que adivinarla. Dos cosas a saber:
 - **Las unidades cuyo padre no se pudo determinar** van a
   `{LEVEL}/unassigned.geojson` en vez de descartarse, con
   `adm1ISO: "unassigned"` y sin `parentID`, y el manifiesto registra el
-  recuento en `unassigned`. Hoy: ARG ADM2 (8 — las comunas de la ciudad de
-  Buenos Aires, que el ADM1 de origen omite), USA ADM2 (1) y
-  FRA ADM5 (129 — las comunas de los cinco departamentos de ultramar).
+  recuento en `unassigned`. Hoy: FRA ADM5 (129 — las comunas de los
+  cinco departamentos de ultramar), VNM ADM2 (2 — islas en disputa) y USA
+  ADM2 (1).
 
 El pipeline recurre a un slug del nombre del ADM1 si el código de origen viene
 vacío; ninguna parte lo necesita actualmente.

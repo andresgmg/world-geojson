@@ -365,8 +365,8 @@ Registrados, no escondidos.
 | Falta la comuna Antártica (12202) — 345 de 346 | Chile ADM3 | No se corrige; el paquete DPA oficial excluye la reclamación antártica |
 | 15 países sin ADM1 con licencia permisiva | América | Pendiente de fuente permisiva |
 | La mayoría de las unidades municipales no tienen código oficial en origen, así que `shapeISO` es `""` en 15.364 features | 22 datasets municipales de geoBoundaries | Por diseño desde 1.0.0 — un código vacío es honesto, un id opaco no lo era. Usa `id`; lo cerraría una fuente nacional con códigos |
-| 169 ids basados en el nombre llevan sufijo numérico (`COL:ADM2:albania-2`) porque la fuente tiene varias unidades con el mismo nombre y sin código | COL 84, HND 28, SLV 18, ARG 16, GTM 6, USA 6, MEX 4, BLZ 2, BRA 2, VIR 2, SUR 1 | Estables por versión de datos; pueden renumerarse con un refresco de la fuente — fija una versión |
-| 9 unidades municipales no solapan con ningún padre ADM1 | ARG ADM2 (8, ciudad de Buenos Aires), USA ADM2 (1) | Conservadas en partes `unassigned` con `adm1ISO: "unassigned"` y sin `parentID` |
+| 149 ids basados en el nombre llevan sufijo numérico (`COL:ADM2:albania-2`) porque la fuente tiene varias unidades con el mismo nombre y sin código | COL 84, HND 28, SLV 18, GTM 6, USA 6, BLZ 2, BRA 2, VIR 2, SUR 1 | Estables por versión de datos; pueden renumerarse con un refresco de la fuente — fija una versión |
+| 1 unidad municipal no solapa con ningún padre ADM1 | USA ADM2 | Conservada en una parte `unassigned` con `adm1ISO: "unassigned"` y sin `parentID` |
 | Asignación del tier municipal sin verificar en 19 territorios | `pipeline/src/wgj/tables/countries.json` | Marcados `verify` y publicados como `review` |
 | Los distritos de Perú no están disponibles — geoBoundaries se detiene en provincias | Perú | Pendiente de fuente |
 | 19 países sin ADM1 con licencia permisiva | Europa | Pendiente de fuente permisiva |
@@ -382,7 +382,7 @@ Registrados, no escondidos.
 | Crimea: dentro del contorno de Rusia en Natural Earth, dentro de los raiones de Ucrania en geoBoundaries | RUS ADM0, UKR ADM0 y ADM2 | Documentado en [Fronteras disputadas](disputed-boundaries.md) |
 | 29 países sin ADM1 con licencia permisiva | África | Pendiente de fuente permisiva |
 | `shapeISO` es `""` en 7.490 features — todos los datasets municipales africanos salvo el de Seychelles | 41 datasets municipales de geoBoundaries | Por diseño, como arriba; usa `id` |
-| 193 ids basados en el nombre llevan sufijo numérico, sobre todo comunas malgaches que comparten nombre en distritos distintos — el primer nivel de Madagascar no se publica, así que el nombre es la única clave | MDG 150, EGY 33, MLI 4, GIN 2, NER 2, UGA 2 | Estables por versión de datos; pueden renumerarse con un refresco de la fuente — fija una versión |
+| 197 ids basados en el nombre llevan sufijo numérico, sobre todo comunas malgaches que comparten nombre en distritos distintos — el primer nivel de Madagascar no se publica, así que el nombre es la única clave | MDG 150, EGY 34, MLI 4, CMR 2, GIN 2, NER 2, UGA 2, DZA 1 | Estables por versión de datos; pueden renumerarse con un refresco de la fuente — fija una versión |
 | Catorce unidades egipcias se llaman "Zemam Out", y dos se llaman "Suhag" junto a otra llamada "Suhag-2" | EGY ADM2 | Nombres de origen; el segundo Suhag queda fijado como `suhag-3` en `id_overrides.json` |
 | Asignación del tier municipal sin verificar en 18 territorios | AGO, BDI, BFA, BWA, CAF, CIV, COM, ETH, GMB, GNQ, LSO, MDG, MLI, MYT, REU, SLE, SYC, UGA | Marcados `verify` y publicados como `review` |
 | Circunscripciones fuera: siete de 109 se llaman "Luderitz" y seis no solapan con ninguna región | NAM ADM2 | Pendiente de una fuente mejor |
@@ -390,16 +390,17 @@ Registrados, no escondidos.
 | Los códigos de primer nivel de origen faltaban o estaban mal formados y se corrigen en `shapeiso_fixes.json` | CIV (ninguno), ZAF (sin prefijo `ZA-`), ZWE (no ISO), CAF, BEN, SDN | Corregido |
 | Sáhara Occidental: Natural Earth dibuja la zona al oeste del muro marroquí dentro de Marruecos | MAR ADM0, ESH ADM0 | Documentado en [Fronteras disputadas](disputed-boundaries.md) |
 | 26 territorios sin ADM1 con licencia permisiva | Asia | Pendiente de fuente permisiva |
-| 365 ids basados en nombre llevan un sufijo numérico, sobre todo comunas de Camboya y sums de Mongolia que comparten nombre en provincias distintas, cuyo primer nivel no se publica | KHM 204, MNG 62, CHN 34, PHL 32, VNM 12, THA 10, BGD 4, LAO 3, NPL 2, MDV 1, YEM 1 | Estables por versión de datos; pueden renumerarse al actualizar el origen — fija una versión |
+| 357 ids basados en nombre llevan un sufijo numérico, sobre todo comunas de Camboya y sums de Mongolia que comparten nombre en provincias distintas, cuyo primer nivel no se publica | KHM 205, MNG 62, CHN 36, PHL 32, THA 10, BGD 4, LAO 3, NPL 3, MDV 1, YEM 1 | Estables por versión de datos; pueden renumerarse al actualizar el origen — fija una versión |
 | 2 distritos insulares no tienen padre ADM1 | VNM ADM2 (Hoang Sa, Truong Sa) | En disputa; se conservan a propósito en una parte `unassigned`. Ver [Fronteras disputadas](disputed-boundaries.md) |
 | Códigos y nombres de primer nivel ausentes o erróneos en origen: todas las provincias de China llevan `CHN` y Guangdong se llama «Guangzhou Province»; la unidad de nivel de condado de Macao no tiene nombre; Côn Đảo aparece como una 64.ª provincia de Vietnam con el código de Bà Rịa–Vũng Tàu | CHN, VNM | Corregido en `shapeiso_fixes.json` y `name_fixes.json` |
 | Taiwán, Hong Kong y Macao son territorios propios y también unidades del primer nivel de China | TWN, HKG, MAC, CHN ADM1 | Por diseño, como los listan ISO 3166-1 y 3166-2; ver [Fronteras disputadas](disputed-boundaries.md) |
 | Asignación del nivel municipal sin verificar en 21 territorios | ARM, BGD, CHN, GEO, IDN, KHM, KOR, LKA, MDV, MMR, MYS, NPL, PAK, PHL, PRK, PSE, SGP, SYR, TLS, UZB, VNM | Marcados `verify` y publicados como `review` |
 | 7 territorios sin ADM1 con licencia permisiva | Oceanía | Pendiente de fuente permisiva |
 | Diez nombres de Nueva Zelanda con macrones llegan con doble codificación (`Å\u008ctorohanga`) | NZL ADM2 | Corregido en `name_fixes.json` |
-| 4 unidades municipales no se solapan con ningún ADM1 | FJI ADM2 (Rotuma), FSM ADM2 (Eauripik), SLB ADM2 (2) | Se conservan en partes `unassigned` |
+| Contornos de primer nivel demasiado pequeños o desplazados: Gwangju tiene 133 km² y sus cinco distritos suman 509; Bagdad, 915, y sus unidades suman 5.114 | ADM1 de KOR (7 de 17), IRQ (4 de 18) y BTN (10 de 20) | En origen; las unidades de abajo llevan el padre correcto. Se pueden redibujar a partir de ellas, como los de Argentina |
 | Isla de Navidad, Islas Cocos (Keeling) y Tokelau no publican nada | CXR, CCK, TKL | Sin contorno en Natural Earth con sus códigos, sin subdivisiones en origen |
-| Asignación del nivel municipal sin verificar en 9 territorios | ASM, AUS, FJI, FSM, NZL, PNG, SLB, VUT, WSM | Marcados `verify` y publicados como `review` || Archivos heredados aún en la raíz | `comunas.geojson` y compañía | Obsoletos; se mantienen durante la serie 1.x y se retiran en v2.0.0 |
+| Asignación del nivel municipal sin verificar en 9 territorios | ASM, AUS, FJI, FSM, NZL, PNG, SLB, VUT, WSM | Marcados `verify` y publicados como `review` |
+| Archivos heredados aún en la raíz | `comunas.geojson` y compañía | Obsoletos; se mantienen durante la serie 1.x y se retiran en v2.0.0 |
 
 ## No previsto
 

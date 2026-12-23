@@ -9,7 +9,13 @@
     "and doubles Ningxia's name. CHN ADM2: Macao comes with no name at all.",
     "",
     "NZL ADM2: ten names with macrons arrive double-encoded (UTF-8 read as",
-    "Latin-1): 'Å\\u008ctorohanga' for 'Ōtorohanga'."
+    "Latin-1): 'Å\\u008ctorohanga' for 'Ōtorohanga'.",
+    "",
+    "NPL ADM2: six districts carry another district's name or a half of one: Parsa is",
+    "'Bara', Siraha is 'Saptari', Rupandehi is 'Nawalapur', Dailekh is 'Jajarkot',",
+    "Jajarkot is 'Rukum_W', and the undivided Rukum is 'Rukum_E'. Read by position",
+    "from OCHA's boundaries (data.humdata.org/dataset/cod-ab-npl). Four more are",
+    "misspelt: Bajura, Dadeldhura, Kavrepalanchok and Syangja."
   ],
   "CHN": {
     "ADM1": {
@@ -18,6 +24,20 @@
     },
     "ADM2": {
       "17275852B34966799109471": "Macao"
+    }
+  },
+  "NPL": {
+    "ADM2": {
+      "79688334B34133508701345": "Jajarkot",
+      "79688334B23259783147235": "Dailekh",
+      "79688334B59716070388160": "Parsa",
+      "79688334B6316349348825": "Rukum",
+      "79688334B17767934844471": "Rupandehi",
+      "79688334B4946100078623": "Siraha",
+      "79688334B96987688238633": "Syangja",
+      "79688334B97946202169470": "Bajura",
+      "79688334B96988603655579": "Dadeldhura",
+      "79688334B6633706619717": "Kavrepalanchok"
     }
   },
   "NZL": {

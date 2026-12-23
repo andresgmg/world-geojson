@@ -89,6 +89,24 @@ def parent_fixes() -> dict[str, dict[str, dict[str, str]]]:
 
 
 @cache
+def split_units() -> dict[str, dict[str, dict[str, dict[str, list[float]]]]]:
+    """ISO3 -> level -> src_shape_id -> ADM1 key -> a point inside that unit."""
+    return _load("split_units.json")
+
+
+@cache
+def merge_units() -> dict[str, dict[str, dict[str, list[str]]]]:
+    """ISO3 -> level -> src_shape_id to keep -> the src_shape_ids of its other pieces."""
+    return _load("merge_units.json")
+
+
+@cache
+def adm1_from_units() -> dict[str, dict[str, str]]:
+    """ISO3 -> ADM1 key -> shapeName, for an ADM1 drawn from the municipal tier."""
+    return _load("adm1_from_units.json")
+
+
+@cache
 def id_overrides() -> dict[str, dict[str, dict[str, str]]]:
     """ISO3 -> level -> ident -> feature-id key."""
     return _load("id_overrides.json")

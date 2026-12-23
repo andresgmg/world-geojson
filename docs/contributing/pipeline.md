@@ -152,7 +152,8 @@ them so that every feature carries:
   and cleared to `""` where the upstream shipped its opaque id instead of a
   code;
 - `adm1ISO`, `parentISO` and `parentID` — the hierarchy, derived from the
-  split parts and the level above, after moving the features listed in
+  split parts and the level above, after cutting the features listed in
+  `pipeline/src/wgj/tables/split_units.json` and moving those listed in
   `pipeline/src/wgj/tables/parent_fixes.json` to their real parent's part;
 - a `bbox` recomputed from the coordinates;
 
@@ -160,16 +161,19 @@ and writes the file in the canonical layout — one feature per line, compact
 separators, at most 6 decimals — so running it twice is a no-op. It refuses
 to run while two features would get the same `id`, and names them.
 
-Four registries feed it. They live in the package's `tables/` directory next
-to `countries.json`, and are the files a contributor may need to edit by
-hand:
+Five registries feed it, and two more correct the geometry before it. They
+live in the package's `tables/` directory next to `countries.json`, and are the
+files a contributor may need to edit by hand:
 
 | Registry | What goes in it |
 |---|---|
 | `pipeline/src/wgj/tables/shapeiso_fixes.json` | Corrections to upstream `shapeISO` values, keyed by ISO3, level and the feature's `src_shape_id` (`"*"` addresses every feature of a level; a value of `""` clears the code). Only documented upstream errors: the corrected value is the ISO 3166-2 code of the unit named in `shapeName`. Four entries today — `SU-SD` → `US-SD`, `MX-MEX` → `MX-CMX`, `EC-H` → `EC-X`, and Belize's ADM2 codes cleared |
-| `pipeline/src/wgj/tables/name_fixes.json` | Corrections to upstream `shapeName` values, addressed the same way. Only documented upstream errors: a missing name, or a name that is not the unit's (China's Guangdong, upstream "Guangzhou Province") |
-| `pipeline/src/wgj/tables/parent_fixes.json` | Corrections to the ADM1 parent, addressed the same way, the value being the parent's key. For a unit the largest-overlap join filed under a neighbour, or under none. Only what the country's official register says: 61 Brazilian municipalities, 48 Chinese counties and 23 Vietnamese districts. The file's `$comment` names each register |
+| `pipeline/src/wgj/tables/name_fixes.json` | Corrections to upstream `shapeName` values, addressed the same way. Only documented upstream errors: a missing name, or a name that is not the unit's (China's Guangdong, upstream "Guangzhou Province"; Nepal's Siraha, upstream "Saptari") |
+| `pipeline/src/wgj/tables/parent_fixes.json` | Corrections to the ADM1 parent, addressed the same way, the value being the parent's key. For a unit the largest-overlap join filed under a neighbour, or under none. Only what a register of the country's units says: 223 units in 15 countries. The file's `$comment` names each register |
 | `pipeline/src/wgj/tables/id_overrides.json` | Manual `id` keys, addressed the same way, the value being the part after `{ISO3}:{LEVEL}:`. For when the automatic rule would collide or mislead, or to keep a published `id` from changing hands |
+| `pipeline/src/wgj/tables/split_units.json` | Features that upstream made by merging namesakes of several parents, cut back into one per parent: a point inside each (Bolivia's four Cercado provinces) |
+| `pipeline/src/wgj/tables/merge_units.json` | Units that upstream split in several features: the one to keep and its other pieces (Bolivia's Gualberto Villarroel). Applied by `wgj build` |
+| `pipeline/src/wgj/tables/adm1_from_units.json` | Countries whose ADM1 is drawn by dissolving their municipal units, because upstream's layer is wrong and the units are right (Argentina). Applied by `wgj build` |
 
 Do not use any of them to invent a code: a unit without an ISO 3166-2 code keeps
 `shapeISO: ""` and gets a name-based `id`.
@@ -203,6 +207,14 @@ only those, joining them to the committed ADM1, and finalizes the country:
 ```bash
 wgj fetch --iso3 ITA
 wgj build --intermediate ITA
+```
+
+A new entry in `merge_units.json` or `adm1_from_units.json` is applied to the
+committed files the same way, without the sources:
+
+```bash
+wgj build --repair ARG
+wgj finalize data/earth/ARG
 ```
 
 ## 3. Previews
@@ -353,7 +365,7 @@ The pipeline is the Python package `wgj` under `pipeline/` —
 |---|---|
 | `wgj.cli` | The `wgj` command: one subcommand per step, plus `all` |
 | `wgj.paths` | Where things live; `WGJ_DATA` points the package at another data tree |
-| `wgj.registry` | Loads the tables in `pipeline/src/wgj/tables/` — `countries.json`, `shapeiso_fixes.json`, `name_fixes.json`, `id_overrides.json`, `iso3166_2.json` |
+| `wgj.registry` | Loads the tables in `pipeline/src/wgj/tables/` — `countries.json`, `shapeiso_fixes.json`, `name_fixes.json`, `parent_fixes.json`, `split_units.json`, `merge_units.json`, `adm1_from_units.json`, `id_overrides.json`, `iso3166_2.json` |
 | `wgj.licensing` | Upstream licence text mapped onto SPDX ids, and the allow-list |
 | `wgj.levels`, `wgj.text` | The ADM levels and the file names built on them; small text helpers |
 | `wgj.geojson_io` | Streaming scan, SHA-256, the canonical writer |

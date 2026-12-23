@@ -155,7 +155,8 @@ que cada feature lleve:
   `pipeline/src/wgj/tables/shapeiso_fixes.json`, y vaciado a `""` donde la
   fuente entregó su id opaco en vez de un código;
 - `adm1ISO`, `parentISO` y `parentID` — la jerarquía, derivada de las partes
-  partidas y del nivel superior, después de mover las features listadas en
+  partidas y del nivel superior, después de cortar las features listadas en
+  `pipeline/src/wgj/tables/split_units.json` y de mover las listadas en
   `pipeline/src/wgj/tables/parent_fixes.json` a la parte de su padre real;
 - un `bbox` recalculado desde las coordenadas;
 
@@ -164,16 +165,19 @@ separadores compactos, como máximo 6 decimales — de modo que ejecutarlo dos
 veces no cambia nada. Se niega a ejecutarse mientras dos features fueran a
 recibir el mismo `id`, y las nombra.
 
-Lo alimentan cuatro registros. Viven en el directorio `tables/` del paquete,
-junto a `countries.json`, y son los archivos que un contribuidor puede
-tener que editar a mano:
+Lo alimentan cinco registros, y otros dos corrigen antes la geometría. Viven en
+el directorio `tables/` del paquete, junto a `countries.json`, y son los
+archivos que un contribuidor puede tener que editar a mano:
 
 | Registro | Qué contiene |
 |---|---|
 | `pipeline/src/wgj/tables/shapeiso_fixes.json` | Correcciones a valores de `shapeISO` de origen, indexadas por ISO3, nivel y el `src_shape_id` de la feature (`"*"` señala todas las features de un nivel; el valor `""` vacía el código). Solo errores documentados de la fuente: el valor corregido es el código ISO 3166-2 de la unidad que nombra `shapeName`. Cuatro entradas hoy — `SU-SD` → `US-SD`, `MX-MEX` → `MX-CMX`, `EC-H` → `EC-X`, y los códigos ADM2 de Belice vaciados |
-| `pipeline/src/wgj/tables/name_fixes.json` | Correcciones a valores de `shapeName` de origen, señaladas de la misma forma. Solo errores documentados de la fuente: un nombre ausente, o uno que no es el de la unidad (Guangdong de China, «Guangzhou Province» en origen) |
-| `pipeline/src/wgj/tables/parent_fixes.json` | Correcciones al padre ADM1, señaladas de la misma forma, con la clave del padre como valor. Para una unidad que la unión por mayor solapamiento dejó en el vecino, o sin padre. Solo lo que dice el registro oficial del país: 61 municipios de Brasil, 48 condados de China y 23 distritos de Vietnam. El `$comment` del archivo nombra cada registro |
+| `pipeline/src/wgj/tables/name_fixes.json` | Correcciones a valores de `shapeName` de origen, señaladas de la misma forma. Solo errores documentados de la fuente: un nombre ausente, o uno que no es el de la unidad (Guangdong de China, «Guangzhou Province» en origen; Siraha de Nepal, «Saptari» en origen) |
+| `pipeline/src/wgj/tables/parent_fixes.json` | Correcciones al padre ADM1, señaladas de la misma forma, con la clave del padre como valor. Para una unidad que la unión por mayor solapamiento dejó en el vecino, o sin padre. Solo lo que dice un registro de las unidades del país: 223 unidades en 15 países. El `$comment` del archivo nombra cada registro |
 | `pipeline/src/wgj/tables/id_overrides.json` | Claves de `id` manuales, señaladas de la misma forma, con la parte posterior a `{ISO3}:{LEVEL}:` como valor. Para cuando la regla automática colisionaría o induciría a error, o para que un `id` publicado no cambie de dueño |
+| `pipeline/src/wgj/tables/split_units.json` | Features que la fuente creó fusionando unidades homónimas de varios padres, cortadas en una por padre: un punto dentro de cada una (las cuatro provincias Cercado de Bolivia) |
+| `pipeline/src/wgj/tables/merge_units.json` | Unidades que la fuente partió en varias features: la que se conserva y sus otras piezas (Gualberto Villarroel de Bolivia). Lo aplica `wgj build` |
+| `pipeline/src/wgj/tables/adm1_from_units.json` | Países cuyo ADM1 se dibuja disolviendo sus unidades municipales, porque la capa de origen está mal y las unidades están bien (Argentina). Lo aplica `wgj build` |
 
 No uses ninguno de ellos para inventar un código: una unidad sin código
 ISO 3166-2 se queda con `shapeISO: ""` y recibe un `id` basado en el nombre.
@@ -207,6 +211,14 @@ solo esos, uniéndolos al ADM1 commiteado, y finaliza el país:
 ```bash
 wgj fetch --iso3 ITA
 wgj build --intermediate ITA
+```
+
+Una entrada nueva en `merge_units.json` o `adm1_from_units.json` se aplica igual
+a los archivos commiteados, sin las fuentes:
+
+```bash
+wgj build --repair ARG
+wgj finalize data/earth/ARG
 ```
 
 ## 3. Previews
@@ -366,7 +378,7 @@ responsabilidad:
 |---|---|
 | `wgj.cli` | El comando `wgj`: un subcomando por paso, más `all` |
 | `wgj.paths` | Dónde vive cada cosa; `WGJ_DATA` apunta el paquete a otro árbol de datos |
-| `wgj.registry` | Carga las tablas de `pipeline/src/wgj/tables/` — `countries.json`, `shapeiso_fixes.json`, `name_fixes.json`, `id_overrides.json`, `iso3166_2.json` |
+| `wgj.registry` | Carga las tablas de `pipeline/src/wgj/tables/` — `countries.json`, `shapeiso_fixes.json`, `name_fixes.json`, `parent_fixes.json`, `split_units.json`, `merge_units.json`, `adm1_from_units.json`, `id_overrides.json`, `iso3166_2.json` |
 | `wgj.licensing` | El texto de licencia de origen mapeado a ids SPDX, y la lista blanca |
 | `wgj.levels`, `wgj.text` | Los niveles ADM y los nombres de archivo construidos sobre ellos; pequeños helpers de texto |
 | `wgj.geojson_io` | Lectura en streaming, SHA-256, el escritor canónico |

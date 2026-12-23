@@ -20,7 +20,11 @@
     "",
     "CHN ADM2: Weixian (Hebei), Banmaxian (Qinghai) and Changhaixian (Liaoning) gained",
     "namesakes from parent_fixes.json. The units already there keep their ids and the",
-    "newcomers take the next suffixes, for the same reason as Brazil's."
+    "newcomers take the next suffixes, for the same reason as Brazil's.",
+    "",
+    "The other countries' pins do the same for units that parent_fixes.json moved",
+    "beside a namesake. NPL ADM2: the real Bara, Saptari and Jajarkot do not take the",
+    "ids that named Parsa, Siraha and Dailekh until name_fixes.json corrected them."
   ],
   "BRA": {
     "ADM2": {
@@ -42,9 +46,22 @@
       "17275852B52151949988531": "CN-QH.banmaxian-2"
     }
   },
+  "CMR": {
+    "ADM2": {
+      "32672807B95558278906476": "CM-LT.sanaga-maritime",
+      "32672807B64707946298331": "CM-LT.sanaga-maritime-2"
+    }
+  },
   "EGY": {
     "ADM2": {
       "37247803B47370411243252": "suhag-3"
+    }
+  },
+  "NPL": {
+    "ADM2": {
+      "79688334B75970147852459": "NP-P2.bara-2",
+      "79688334B34133508701345": "NP-P6.jajarkot-2",
+      "79688334B89786345808010": "NP-P2.saptari-2"
     }
   }
 }

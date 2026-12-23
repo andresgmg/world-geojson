@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import shutil
 from pathlib import Path
 
 from wgj import manifest
@@ -58,3 +59,21 @@ def test_unassigned_is_recounted_from_the_parts(data_copy: Path) -> None:
     assert adm2["unassigned"] == next(
         p["features"] for p in adm2["parts"] if p["code"] == "unassigned"
     )
+
+
+def test_unassigned_is_recounted_on_a_level_without_parts(data_copy: Path) -> None:
+    dom = data_copy / "earth" / "DOM"
+    part, *_ = sorted((dom / "ADM2").glob("*.geojson"))
+    combined = part.rename(dom / "DOM_ADM2.geojson")
+    shutil.rmtree(dom / "ADM2")
+    prev = {ds["level"]: ds for ds in _manifest(dom)["datasets"]}
+    prev["ADM2"]["unassigned"] = 3
+    adm2 = {ds["level"]: ds for ds in manifest.build_datasets(dom, prev)}["ADM2"]
+    assert "parts" not in adm2 and "unassigned" not in adm2
+
+    data = json.loads(combined.read_text("utf-8"))
+    data["features"][0]["properties"]["adm1ISO"] = "unassigned"
+    combined.write_text(json.dumps(data), "utf-8")
+    prev["ADM2"]["unassigned"] = 3
+    adm2 = {ds["level"]: ds for ds in manifest.build_datasets(dom, prev)}["ADM2"]
+    assert adm2["unassigned"] == 1

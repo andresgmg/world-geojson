@@ -20,11 +20,11 @@
     "license": "mixed",
     "retrieved": "2026-08-11",
     "licenses": [
-      "CC-BY-2.5",
       "CC-BY-3.0-IGO",
       "public-domain"
     ]
   },
+  "notes": "The 24 first-level outlines are drawn from the departments: upstream's own layer has no Entre Ríos and misplaces the Autonomous City of Buenos Aires.",
   "datasets": [
     {
       "level": "ADM0",
@@ -59,18 +59,18 @@
     {
       "level": "ADM1",
       "path": "data/earth/ARG/ARG_ADM1.geojson",
-      "bytes": 107974,
-      "sha256": "a0abac238e12471bc0d9dddbc30a652bf85c72cfc6b0bdee0c96096f74e282de",
-      "features": 23,
+      "bytes": 1510548,
+      "sha256": "ee65f152960b6f2b854d0e55572973069a8a13fc9a4f6358aabe0682a9669b35",
+      "features": 24,
       "bbox": [
-        -73.531182,
-        -54.844037,
-        -53.601347,
-        -21.805624
+        -73.566589,
+        -55.057698,
+        -53.637369,
+        -21.781135
       ],
       "geometry_types": {
-        "MultiPolygon": 1,
-        "Polygon": 22
+        "MultiPolygon": 7,
+        "Polygon": 17
       },
       "properties": [
         "parentID",
@@ -78,24 +78,23 @@
         "shapeGroup",
         "shapeISO",
         "shapeName",
-        "shapeType",
-        "src_shape_id"
+        "shapeType"
       ],
       "preview": "data/earth/ARG/preview/ARG_ADM1.preview.geojson",
-      "preview_bytes": 10513,
+      "preview_bytes": 72891,
       "simplification": {
         "method": "visvalingam",
         "tolerance_m": 100
       },
-      "license": "CC-BY-2.5",
-      "src_provider": "geoBoundaries, Wikimedia",
-      "src_year": "2006"
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Instituto Geografico Nacional and UNHCR, OCHA ROLAC",
+      "src_year": "2020"
     },
     {
       "level": "ADM2",
       "path": "data/earth/ARG/ARG_ADM2.geojson",
-      "bytes": 4367927,
-      "sha256": "8ab2fa9b38f6e1cd6c3379fbdfdaf3b2037dd2c255c843718f07dc87afa926b6",
+      "bytes": 4368197,
+      "sha256": "c6716745e3f94cdda7238ad03c059cd082e530b7de76607cd22bd92a770eb0a4",
       "features": 525,
       "bbox": [
         -73.566589,
@@ -118,7 +117,7 @@
         "src_shape_id"
       ],
       "preview": "data/earth/ARG/preview/ARG_ADM2.preview.geojson",
-      "preview_bytes": 340780,
+      "preview_bytes": 340730,
       "split_by": "ADM1",
       "parts": [
         {
@@ -149,18 +148,18 @@
         },
         {
           "path": "data/earth/ARG/ADM2/AR-B.geojson",
-          "bytes": 891480,
-          "sha256": "349500ed6af78457ed6627285aec3c699436f0238c72c41bc6c5614229bfd0a4",
-          "features": 141,
+          "bytes": 601010,
+          "sha256": "46144fced26b18fd69f8430c7a680f703ade67025d5cedb659325761db033262",
+          "features": 135,
           "bbox": [
             -63.384346,
             -41.037855,
             -56.665027,
-            -30.158971
+            -33.258484
           ],
           "geometry_types": {
             "MultiPolygon": 5,
-            "Polygon": 136
+            "Polygon": 130
           },
           "properties": [
             "adm1ISO",
@@ -176,17 +175,17 @@
         },
         {
           "path": "data/earth/ARG/ADM2/AR-C.geojson",
-          "bytes": 20750,
-          "sha256": "381f20ef1e8130d0cc2e477350b252e9a689c1cc43929791384bd73307c7094d",
-          "features": 18,
+          "bytes": 13999,
+          "sha256": "1c4da96c0b15a5b9cae454917854d2cd4b773bf36c55bc11cdc72fa6f2e268e6",
+          "features": 15,
           "bbox": [
-            -58.776825,
-            -34.912224,
-            -58.333485,
-            -34.445923
+            -58.531465,
+            -34.705315,
+            -58.335231,
+            -34.526526
           ],
           "geometry_types": {
-            "Polygon": 18
+            "Polygon": 15
           },
           "properties": [
             "adm1ISO",
@@ -227,6 +226,32 @@
           "code": "AR-D"
         },
         {
+          "path": "data/earth/ARG/ADM2/AR-E.geojson",
+          "bytes": 305623,
+          "sha256": "d765af93991dbdcf42cf543bbdc8d805cc192c12841237e28c7c5f763880292f",
+          "features": 17,
+          "bbox": [
+            -60.776184,
+            -34.039775,
+            -57.797397,
+            -30.158971
+          ],
+          "geometry_types": {
+            "Polygon": 17
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AR-E"
+        },
+        {
           "path": "data/earth/ARG/ADM2/AR-F.geojson",
           "bytes": 78048,
           "sha256": "59271e9f1570294aad08477588bdbf616ee6cda50f522ef8a37561ee3070bc13",
@@ -254,17 +279,17 @@
         },
         {
           "path": "data/earth/ARG/ADM2/AR-G.geojson",
-          "bytes": 163331,
-          "sha256": "288a12551c3c7d22df3c60b55b31402161c375b1177ff61140fbebcebb4c44d2",
-          "features": 26,
+          "bytes": 166164,
+          "sha256": "83616866beaf33543faf91c412089e943c3c492e52283e7bbc9351716f654c56",
+          "features": 27,
           "bbox": [
             -65.188125,
-            -30.056461,
+            -30.479928,
             -61.711134,
             -25.649034
           ],
           "geometry_types": {
-            "Polygon": 26
+            "Polygon": 27
           },
           "properties": [
             "adm1ISO",
@@ -332,9 +357,9 @@
         },
         {
           "path": "data/earth/ARG/ADM2/AR-K.geojson",
-          "bytes": 236195,
-          "sha256": "bb1b0777ff80ed9d10c0eee778879ab6c36e3903dc61dfd636d7ff83cdfdce37",
-          "features": 18,
+          "bytes": 217100,
+          "sha256": "2380fdbe3f360301e47a1ea9f9079d4b10bfc41007c90a584d0deb8f07f83e58",
+          "features": 16,
           "bbox": [
             -69.095264,
             -30.119602,
@@ -342,7 +367,7 @@
             -25.168313
           ],
           "geometry_types": {
-            "Polygon": 18
+            "Polygon": 16
           },
           "properties": [
             "adm1ISO",
@@ -542,17 +567,17 @@
         },
         {
           "path": "data/earth/ARG/ADM2/AR-T.geojson",
-          "bytes": 126592,
-          "sha256": "843cb537c52add7b9b9a47b8977c6199d2427f0fb4bba3d51ef45cc1cb3b0bbf",
-          "features": 15,
+          "bytes": 145688,
+          "sha256": "fbdeddc323dc7af11bad5c04498c2592f729afc1dba7483fa3c6c8f21e3a640a",
+          "features": 17,
           "bbox": [
-            -66.14082,
+            -66.178021,
             -28.013917,
             -64.481988,
             -26.058288
           ],
           "geometry_types": {
-            "Polygon": 15
+            "Polygon": 17
           },
           "properties": [
             "adm1ISO",
@@ -649,9 +674,9 @@
         },
         {
           "path": "data/earth/ARG/ADM2/AR-X.geojson",
-          "bytes": 222715,
-          "sha256": "96263bb7fdd699d17931f03962659fd3eb6e191c28d0e59e1787cb11af0825e8",
-          "features": 27,
+          "bytes": 219882,
+          "sha256": "b9966e19f70e50926bad3a5780e1c92a412826d0eec8be6fd6a402692163ae7a",
+          "features": 26,
           "bbox": [
             -65.771984,
             -35.000135,
@@ -659,7 +684,7 @@
             -29.500423
           ],
           "geometry_types": {
-            "Polygon": 27
+            "Polygon": 26
           },
           "properties": [
             "adm1ISO",
@@ -725,30 +750,6 @@
             "src_shape_id"
           ],
           "code": "AR-Z"
-        },
-        {
-          "path": "data/earth/ARG/ADM2/unassigned.geojson",
-          "bytes": 8132,
-          "sha256": "ebb01304f5ce8ab791e5c2025dce073096ae36022ba5c4113a7372c827d47fcb",
-          "features": 8,
-          "bbox": [
-            -58.475866,
-            -34.662607,
-            -58.335231,
-            -34.526526
-          ],
-          "geometry_types": {
-            "Polygon": 8
-          },
-          "properties": [
-            "adm1ISO",
-            "shapeGroup",
-            "shapeISO",
-            "shapeName",
-            "shapeType",
-            "src_shape_id"
-          ],
-          "code": "unassigned"
         }
       ],
       "simplification": {
@@ -757,8 +758,7 @@
       },
       "license": "CC-BY-3.0-IGO",
       "src_provider": "Instituto Geografico Nacional and UNHCR, OCHA ROLAC",
-      "src_year": "2020",
-      "unassigned": 8
+      "src_year": "2020"
     }
   ]
 }

@@ -6,6 +6,153 @@ data in [Versioning & stability](versioning.md).
 
 ## Unreleased
 
+### Fixed — Argentina's provinces
+
+- **ADM1 now has Entre Ríos (`ARG:ADM1:AR-E`), and with it the 24
+  jurisdictions.** The source had drawn it as part of Buenos Aires, and the
+  Autonomous City over the suburbs to its west.
+- **All 24 outlines are now drawn from the departments** of the municipal tier,
+  so provinces and departments share their borders. The ids do not change. The
+  file grows from 0.1 to 1.5 MB, its licence is the departments' (CC BY 3.0 IGO
+  in place of CC BY 2.5), and its features no longer carry `src_shape_id`.
+- 39 departments change province, among them the 17 of Entre Ríos, 11 partidos
+  of Greater Buenos Aires that were in the City, and 8 comunas of the City that
+  were in none; `ARG/ADM2/unassigned.geojson` is gone. They are in the table of
+  the next section.
+- La Rioja is no longer named "La Roja".
+
+### Fixed — units under the wrong parent in 11 more countries
+
+- **52 units change parent**, for the same reason as Brazil's municipalities
+  below. Each was checked against two OCHA datasets, the register of units and
+  the boundaries, and moved only where both agree.
+- The same fields change as in Brazil: the part file, `adm1ISO`, `parentISO`,
+  `parentID` and the feature `id`. **If you store any of these ids, update
+  them** with this table, which includes Argentina's 39. No id now means another
+  place.
+- The `unassigned` parts of Fiji, Micronesia and the Solomon Islands are gone.
+
+| Id prefix | Unit | Old id | New id |
+|---|---|---|---|
+| `AFG:ADM2:` | Feroz Nakhchir | `AF-BAL.feroz-nakhchir` | `AF-SAM.feroz-nakhchir` |
+| `AFG:ADM2:` | Jaghatu | `AF-GHA.jaghatu` | `AF-WAR.jaghatu` |
+| `AFG:ADM2:` | Mahmudi Raqi | `AF-PAR.mahmudi-raqi` | `AF-KAP.mahmudi-raqi` |
+| `AFG:ADM2:` | Naw Bahar | `AF-GHA.naw-bahar` | `AF-ZAB.naw-bahar` |
+| `AFG:ADM2:` | Rukha | `AF-KAP.rukha` | `AF-PAN.rukha` |
+| `AFG:ADM2:` | Unaba | `AF-KAP.unaba` | `AF-PAN.unaba` |
+| `ARG:ADM2:` | Colón | `AR-B.colon-2` | `AR-E.colon` |
+| `ARG:ADM2:` | Comuna 1 | `unassigned.comuna-1` | `AR-C.comuna-1` |
+| `ARG:ADM2:` | Comuna 13 | `unassigned.comuna-13` | `AR-C.comuna-13` |
+| `ARG:ADM2:` | Comuna 14 | `unassigned.comuna-14` | `AR-C.comuna-14` |
+| `ARG:ADM2:` | Comuna 2 | `unassigned.comuna-2` | `AR-C.comuna-2` |
+| `ARG:ADM2:` | Comuna 3 | `unassigned.comuna-3` | `AR-C.comuna-3` |
+| `ARG:ADM2:` | Comuna 4 | `unassigned.comuna-4` | `AR-C.comuna-4` |
+| `ARG:ADM2:` | Comuna 5 | `unassigned.comuna-5` | `AR-C.comuna-5` |
+| `ARG:ADM2:` | Comuna 6 | `unassigned.comuna-6` | `AR-C.comuna-6` |
+| `ARG:ADM2:` | Concordia | `AR-B.concordia` | `AR-E.concordia` |
+| `ARG:ADM2:` | Diamante | `AR-B.diamante` | `AR-E.diamante` |
+| `ARG:ADM2:` | Federación | `AR-B.federacion` | `AR-E.federacion` |
+| `ARG:ADM2:` | Federal | `AR-B.federal` | `AR-E.federal` |
+| `ARG:ADM2:` | Feliciano | `AR-B.feliciano` | `AR-E.feliciano` |
+| `ARG:ADM2:` | General San Martín | `AR-C.general-san-martin` | `AR-B.general-san-martin` |
+| `ARG:ADM2:` | Gualeguay | `AR-B.gualeguay` | `AR-E.gualeguay` |
+| `ARG:ADM2:` | Gualeguaychú | `AR-B.gualeguaychu` | `AR-E.gualeguaychu` |
+| `ARG:ADM2:` | Hurlingham | `AR-C.hurlingham` | `AR-B.hurlingham` |
+| `ARG:ADM2:` | Islas del Ibicuy | `AR-B.islas-del-ibicuy` | `AR-E.islas-del-ibicuy` |
+| `ARG:ADM2:` | Ituzaingó | `AR-C.ituzaingo` | `AR-B.ituzaingo` |
+| `ARG:ADM2:` | Juan B. Alberdi | `AR-K.juan-b-alberdi` | `AR-T.juan-b-alberdi` |
+| `ARG:ADM2:` | La Matanza | `AR-C.la-matanza` | `AR-B.la-matanza` |
+| `ARG:ADM2:` | La Paz | `AR-B.la-paz` | `AR-E.la-paz` |
+| `ARG:ADM2:` | Lanús | `AR-C.lanus` | `AR-B.lanus` |
+| `ARG:ADM2:` | Lomas de Zamora | `AR-C.lomas-de-zamora` | `AR-B.lomas-de-zamora` |
+| `ARG:ADM2:` | Morón | `AR-C.moron` | `AR-B.moron` |
+| `ARG:ADM2:` | Nogoya | `AR-B.nogoya` | `AR-E.nogoya` |
+| `ARG:ADM2:` | Paraná | `AR-B.parana` | `AR-E.parana` |
+| `ARG:ADM2:` | Rivadavia | `AR-X.rivadavia` | `AR-G.rivadavia` |
+| `ARG:ADM2:` | San Isidro | `AR-C.san-isidro` | `AR-B.san-isidro` |
+| `ARG:ADM2:` | San Miguel | `AR-C.san-miguel` | `AR-B.san-miguel` |
+| `ARG:ADM2:` | San Salvador | `AR-B.san-salvador` | `AR-E.san-salvador` |
+| `ARG:ADM2:` | Tafí del Valle | `AR-K.tafi-del-valle` | `AR-T.tafi-del-valle` |
+| `ARG:ADM2:` | Tala | `AR-B.tala` | `AR-E.tala` |
+| `ARG:ADM2:` | Tres de Febrero | `AR-C.tres-de-febrero` | `AR-B.tres-de-febrero` |
+| `ARG:ADM2:` | Uruguay | `AR-B.uruguay` | `AR-E.uruguay` |
+| `ARG:ADM2:` | Vicente López | `AR-C.vicente-lopez` | `AR-B.vicente-lopez` |
+| `ARG:ADM2:` | Victoria | `AR-B.victoria` | `AR-E.victoria` |
+| `ARG:ADM2:` | Villaguay | `AR-B.villaguay` | `AR-E.villaguay` |
+| `BGD:ADM3:` | Zianagar | `BD-D.zianagar` | `BD-A.zianagar` |
+| `BEL:ADM4:` | Flobecq | `BE-VLG.flobecq` | `BE-WAL.flobecq` |
+| `BEL:ADM4:` | Mesen | `BE-WAL.mesen` | `BE-VLG.mesen` |
+| `BEL:ADM4:` | Spiere-Helkijn | `BE-WAL.spiere-helkijn` | `BE-VLG.spiere-helkijn` |
+| `BTN:ADM2:` | Bapisa | `BT-15.bapisa` | `BT-23.bapisa` |
+| `BTN:ADM2:` | Bartsham | `BT-TY.bartsham` | `BT-41.bartsham` |
+| `BTN:ADM2:` | Chokhorling | `BT-45.chokhorling` | `BT-43.chokhorling` |
+| `BTN:ADM2:` | Dechhenling | `BT-45.dechhenling` | `BT-43.dechhenling` |
+| `BTN:ADM2:` | Goenshari | `BT-15.goenshari` | `BT-23.goenshari` |
+| `BTN:ADM2:` | Gomdar | `BT-41.gomdar` | `BT-45.gomdar` |
+| `BTN:ADM2:` | Jigmichhoeling | `BT-32.jigmichhoeling` | `BT-31.jigmichhoeling` |
+| `BTN:ADM2:` | Kabjisa | `BT-15.kabjisa` | `BT-23.kabjisa` |
+| `BTN:ADM2:` | Lhamoizingkha | `BT-31.lhamoizingkha` | `BT-22.lhamoizingkha` |
+| `BTN:ADM2:` | Mewang | `BT-11.mewang` | `BT-15.mewang` |
+| `BTN:ADM2:` | Nanong | `BT-41.nanong` | `BT-43.nanong` |
+| `BTN:ADM2:` | Nichula | `BT-31.nichula` | `BT-22.nichula` |
+| `BTN:ADM2:` | Norbugang | `BT-45.norbugang` | `BT-43.norbugang` |
+| `BTN:ADM2:` | Soe | `BT-11.soe` | `BT-15.soe` |
+| `BTN:ADM2:` | Talo | `BT-15.talo` | `BT-23.talo` |
+| `BTN:ADM2:` | Toepisa | `BT-15.toepisa` | `BT-23.toepisa` |
+| `CMR:ADM2:` | Sanaga-Maritime | `unassigned.sanaga-maritime` | `CM-LT.sanaga-maritime-2` |
+| `DOM:ADM2:` | Sabana Iglesia | `DO-13.sabana-iglesia` | `DO-25.sabana-iglesia` |
+| `FJI:ADM2:` | Rotuma | `unassigned.rotuma` | `FJ-E.rotuma` |
+| `IRQ:ADM2:` | Al-Hindiya | `IQ-BB.al-hindiya` | `IQ-KA.al-hindiya` |
+| `IRQ:ADM2:` | Al-Kadhmiyah | `IQ-SD.al-kadhmiyah` | `IQ-BG.al-kadhmiyah` |
+| `IRQ:ADM2:` | Al-Mada'in | `IQ-DI.al-mada-in` | `IQ-BG.al-mada-in` |
+| `IRQ:ADM2:` | Al-Mahmoudiya | `IQ-BB.al-mahmoudiya` | `IQ-BG.al-mahmoudiya` |
+| `FSM:ADM2:` | Eauripik | `unassigned.eauripik` | `FM-YAP.eauripik` |
+| `SLB:ADM2:` | Malaita Outer Island | `unassigned.malaita-outer-island` | `SB-ML.malaita-outer-island` |
+| `SLB:ADM2:` | Temotu Pele | `unassigned.temotu-pele` | `SB-TE.temotu-pele` |
+| `SLB:ADM2:` | Ulawa-Ugi | `SB-ML.ulawa-ugi` | `SB-MK.ulawa-ugi` |
+| `SLB:ADM2:` | West Honiara | `SB-GU.west-honiara` | `SB-CT.west-honiara` |
+| `KOR:ADM2:` | Dalseong-gun | `KR-47.dalseong-gun` | `KR-27.dalseong-gun` |
+| `KOR:ADM2:` | Dong-gu | `KR-44.dong-gu` | `KR-30.dong-gu` |
+| `KOR:ADM2:` | Dong-gu [East District] | `KR-46.dong-gu-east-district` | `KR-29.dong-gu-east-district` |
+| `KOR:ADM2:` | Eunpyeong-gu | `KR-41.eunpyeong-gu` | `KR-11.eunpyeong-gu` |
+| `KOR:ADM2:` | Ganghwa-gun | `KR-41.ganghwa-gun` | `KR-28.ganghwa-gun` |
+| `KOR:ADM2:` | Gangseo-gu | `KR-48.gangseo-gu` | `KR-26.gangseo-gu` |
+| `KOR:ADM2:` | Gijang-gun | `KR-48.gijang-gun` | `KR-26.gijang-gun` |
+| `KOR:ADM2:` | Gwangsan-gu | `KR-46.gwangsan-gu` | `KR-29.gwangsan-gu` |
+| `KOR:ADM2:` | Gyeyang-gu | `KR-41.gyeyang-gu` | `KR-28.gyeyang-gu` |
+| `KOR:ADM2:` | Nam-gu [South District] | `KR-46.nam-gu-south-district` | `KR-29.nam-gu-south-district` |
+| `KOR:ADM2:` | Ongjin-gun | `KR-41.ongjin-gun` | `KR-28.ongjin-gun` |
+| `KOR:ADM2:` | Seo-gu [West District] | `KR-41.seo-gu-west-district` | `KR-28.seo-gu-west-district` |
+| `KOR:ADM2:` | Seo-gu [West District] | `KR-46.seo-gu-west-district` | `KR-29.seo-gu-west-district` |
+| `KOR:ADM2:` | Uljin-gun | `KR-42.uljin-gun` | `KR-47.uljin-gun` |
+
+### Fixed — Nepal's names and Bolivia's provinces
+
+- **Ten of Nepal's 75 districts change name and `id`.** Six carried the name of
+  another district or half of one, and four were misspelt. Every id starts with
+  `NPL:ADM2:`. The real Bara, Saptari and Jajarkot keep a numbered id, so the
+  old ones never point to another district.
+
+| Published name | Name now | Old id | New id |
+|---|---|---|---|
+| Baijura | Bajura | `NP-P7.baijura` | `NP-P7.bajura` |
+| Dadeidhura | Dadeldhura | `NP-P7.dadeidhura` | `NP-P7.dadeldhura` |
+| Jajarkot | Dailekh | `NP-P6.jajarkot` | `NP-P6.dailekh` |
+| Rukum_W | Jajarkot | `NP-P6.rukum-w` | `NP-P6.jajarkot-2` |
+| Kabherepalanchok | Kavrepalanchok | `NP-P3.kabherepalanchok` | `NP-P3.kavrepalanchok` |
+| Bara | Parsa | `NP-P2.bara` | `NP-P2.parsa` |
+| Rukum_E | Rukum | `NP-P6.rukum-e` | `NP-P6.rukum` |
+| Nawalapur | Rupandehi | `NP-P5.nawalapur` | `NP-P5.rupandehi` |
+| Saptari | Siraha | `NP-P2.saptari` | `NP-P2.siraha` |
+| Synagja | Syangja | `NP-P4.synagja` | `NP-P4.syangja` |
+
+- **Bolivia's ADM2 has its 112 provinces.** The four named Cercado were one
+  feature: `BOL:ADM2:BO-B.cercado` is now Beni's only, and
+  `BO-C.cercado` (Cochabamba), `BO-O.cercado` (Oruro) and `BO-T.cercado`
+  (Tarija) are new. Gualberto Villarroel was in two pieces:
+  `BO-L.gualberto-villarroel` is now the whole province and
+  `BO-L.gualberto-villarroe` is gone.
+
 ### Fixed — districts of China and Vietnam under the wrong province
 
 - **48 of China's 2,391 counties and 23 of Vietnam's 708 districts change

@@ -10,9 +10,17 @@ import tempfile
 from pathlib import Path
 
 from wgj.geojson_io import feature_count
+from wgj.licensing import summarise_licences
 from wgj.mapshaper import js_expr, run_mapshaper
 from wgj.paths import CACHE, earth
-from wgj.registry import intermediate_levels, shapeiso_fixes
+from wgj.registry import (
+    adm1_from_units,
+    countries,
+    intermediate_levels,
+    merge_units,
+    parent_fixes,
+    shapeiso_fixes,
+)
 from wgj.simplify import SIZE_BUDGET, simplify
 from wgj.text import slug
 
@@ -128,10 +136,10 @@ def assign_parents(muni: Path, adm1: Path, dest: Path) -> int:
     layers rarely agree exactly along their edges. On Argentina it cut the
     unmatched count from 13 to 8.
 
-    Some genuinely cannot match. geoBoundaries publishes 23 ADM1 units for
-    Argentina, but the country has 24 — the Autonomous City of Buenos Aires is
-    missing — so its comunas overlap no province at all. Those are kept, not
-    dropped; see build_gb_municipal.
+    Some genuinely cannot match: Bach Long Vi, an island district, lies outside
+    every province upstream draws for Vietnam. Those are kept, not dropped (see
+    split_by_adm1), and wgj.finalize gives them the parent that
+    parent_fixes.json names.
     """
     with tempfile.TemporaryDirectory() as tmp:
         t = Path(tmp)
@@ -281,6 +289,7 @@ def build_gb_intermediate(
         if unmatched:
             result["unassigned"] = unmatched
             print(f"      {unmatched} of {feature_count(dest)} features have no ADM1 parent")
+    merge_pieces(dest, iso3, level)
     if dest.stat().st_size > SIZE_BUDGET:
         raise SystemExit(
             f"{dest.name}: over the per-file ceiling and intermediate levels are not split"
@@ -464,6 +473,149 @@ def resplit_municipal(iso3: str, entry: dict) -> None:
     print("      now run: wgj finalize data/earth/" + iso3)
 
 
+def dissolve(features: list[tuple[str, dict]]) -> dict[str, dict]:
+    """Merge (key, geometry) pairs into one geometry per key."""
+    with tempfile.TemporaryDirectory() as tmp:
+        src, dest = Path(tmp) / "in.geojson", Path(tmp) / "out.geojson"
+        data = {
+            "type": "FeatureCollection",
+            "features": [
+                {"type": "Feature", "properties": {"key": key}, "geometry": geometry}
+                for key, geometry in features
+            ],
+        }
+        src.write_text(json.dumps(data), "utf-8")
+        run_mapshaper(
+            [str(src), "-dissolve", "key", "-o", "precision=0.000001", "format=geojson", str(dest)]
+        )
+        out = json.loads(dest.read_text("utf-8"))["features"]
+    return {f["properties"]["key"]: f["geometry"] for f in out}
+
+
+def merge_pieces(path: Path, iso3: str, level: str) -> int:
+    """Join the units that upstream split in several features (merge_units.json).
+
+    The kept feature takes the geometry of all of them; the others go. Returns
+    how many were dropped: none on a file that is already merged.
+    """
+    into = {
+        piece: kept
+        for kept, pieces in merge_units().get(iso3, {}).get(level, {}).items()
+        for piece in pieces
+    }
+    data = json.loads(path.read_text("utf-8"))
+    features = data["features"]
+    uid = [f["properties"].get("src_shape_id", "") for f in features]
+    if not set(into) & set(uid):
+        return 0
+    kept = set(into.values())
+    drawn = dissolve(
+        [
+            (into.get(u, u), f["geometry"])
+            for u, f in zip(uid, features, strict=True)
+            if u in into or u in kept
+        ]
+    )
+    data["features"] = [
+        {**f, "geometry": drawn[u]} if u in drawn else f
+        for u, f in zip(uid, features, strict=True)
+        if u not in into
+    ]
+    path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    dropped = len(features) - len(data["features"])
+    print(f"      {dropped} feature(s) merged into the unit they are a piece of")
+    return dropped
+
+
+def redraw_adm1(iso3: str, entry: dict) -> int:
+    """Draw a country's ADM1 by dissolving its municipal tier (adm1_from_units.json).
+
+    For an ADM1 layer that upstream got wrong while its municipal tier is
+    right: Argentina's has no Entre Ríos (it is part of Buenos Aires) and puts
+    the Autonomous City over its suburbs. The whole layer is redrawn, not only
+    the wrong units, so that neighbours share one border. The units carry no
+    `src_shape_id`: their outline is not an upstream shape. Returns how many
+    were drawn.
+
+    It works on the files in data/, after the municipal split: the parents are
+    the parts', corrected by parent_fixes.json as `wgj finalize` will do.
+    """
+    names = adm1_from_units().get(iso3, {})
+    if not names:
+        return 0
+    level = entry["municipal_level"]
+    out_dir = earth() / iso3
+    parents = parent_fixes().get(iso3, {}).get(level, {})
+    units = [
+        (parents.get(f["properties"].get("src_shape_id", ""), part.stem), f["geometry"])
+        for part in sorted((out_dir / level).glob("*.geojson"), key=lambda p: p.name)
+        for f in json.loads(part.read_text("utf-8"))["features"]
+    ]
+    drawn = dissolve(units)
+    if set(drawn) != set(names):
+        raise SystemExit(
+            f"{iso3}: {level} and wgj/tables/adm1_from_units.json disagree about "
+            f"{', '.join(sorted(set(drawn) ^ set(names)))}"
+        )
+    data = {
+        "type": "FeatureCollection",
+        "features": [
+            {
+                "type": "Feature",
+                "properties": {
+                    "shapeName": name,
+                    "shapeISO": key,
+                    "shapeGroup": iso3,
+                    "shapeType": "ADM1",
+                },
+                "geometry": drawn[key],
+            }
+            for key, name in sorted(names.items())
+        ],
+    }
+    (out_dir / f"{iso3}_ADM1.geojson").write_text(json.dumps(data, ensure_ascii=False), "utf-8")
+    print(f"      {len(names)} ADM1 units drawn from {level}")
+    return len(names)
+
+
+def inherit_provenance(iso3: str, datasets: dict[str, dict]) -> None:
+    """An ADM1 drawn from the municipal tier has that tier's source and licence."""
+    if iso3 not in adm1_from_units():
+        return
+    parent = datasets[countries()[iso3]["municipal_level"]]
+    for key in ("simplification", "license", "src_provider", "src_year"):
+        if key in parent:
+            datasets["ADM1"][key] = parent[key]
+
+
+def repair(iso3: str, entry: dict) -> None:
+    """Apply merge_units.json and adm1_from_units.json to the committed files.
+
+        wgj build --repair ARG BOL
+
+    A build does the same by itself. This is for a new entry in either table,
+    without fetching the sources again.
+    """
+    out_dir = earth() / iso3
+    done = 0
+    for level in intermediate_levels(entry):
+        path = out_dir / f"{iso3}_{level}.geojson"
+        if path.exists():
+            done += merge_pieces(path, iso3, level)
+    if redraw_adm1(iso3, entry):
+        done += 1
+        mpath = out_dir / "manifest.json"
+        manifest = json.loads(mpath.read_text("utf-8"))
+        inherit_provenance(iso3, {d["level"]: d for d in manifest["datasets"]})
+        summarise_licences(manifest)
+        mpath.write_text(
+            json.dumps(manifest, indent=2, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+            newline="\n",
+        )
+    print(f"      now run: wgj finalize data/earth/{iso3}" if done else "      nothing to repair")
+
+
 def build_geoboundaries(iso3: str, entry: dict) -> list[dict]:
     out_dir = earth() / iso3
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -490,6 +642,7 @@ def build_geoboundaries(iso3: str, entry: dict) -> list[dict]:
         muni = build_gb_municipal(iso3, entry, out_dir, adm1_path)
         if muni:
             results.append(muni)
+            redraw_adm1(iso3, entry)
         else:
             print("      not available under a permissive licence")
 
@@ -506,8 +659,8 @@ _GB_CATALOGUE: dict[tuple[str, str], dict] | None = None
 def gb_metadata(iso3: str, level: str) -> dict:
     """Upstream licence and vintage for one geoBoundaries dataset.
 
-    Licences differ *per level*, not per country — Argentina's ADM1 is
-    CC BY 2.5 while its ADM2 is CC BY 3.0 IGO — so this has to be recorded on
+    Licences differ *per level*, not per country — Cameroon's ADM1 is
+    CC BY 3.0 while its ADM2 is CC BY 4.0 — so this has to be recorded on
     the dataset, not on the manifest as a whole.
     """
     global _GB_CATALOGUE

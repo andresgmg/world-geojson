@@ -62,10 +62,22 @@ def rollup(licenses: list[str]) -> tuple[str, list[str] | None]:
 
     A single licence is stated as such; several become ("mixed", [sorted]).
     A territory whose only dataset is a public-domain outline must not read
-    as CC BY, and several countries mix licences across levels — Argentina's
-    ADM1 is CC BY 2.5 and its ADM2 CC BY 3.0 IGO.
+    as CC BY, and several countries mix licences across levels — Cameroon's
+    ADM1 is CC BY 3.0 and its ADM2 CC BY 4.0.
     """
     distinct = sorted(set(licenses))
     if len(distinct) == 1:
         return distinct[0], None
     return "mixed", distinct
+
+
+def summarise_licences(manifest: dict) -> None:
+    """Restate the manifest's country-level licence from its datasets' ones."""
+    licenses = [d["license"] for d in manifest["datasets"] if d.get("license")]
+    if not licenses:
+        return
+    source = manifest["source"]
+    source["license"], mixed = rollup(licenses)
+    source.pop("licenses", None)
+    if mixed:
+        source["licenses"] = mixed

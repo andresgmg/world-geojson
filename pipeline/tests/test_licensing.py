@@ -57,6 +57,18 @@ def test_rollup() -> None:
     )
 
 
+def test_summarise_licences_follows_the_datasets() -> None:
+    manifest = {
+        "source": {"license": "mixed", "licenses": ["CC-BY-2.5", "public-domain"]},
+        "datasets": [{"license": "CC-BY-4.0"}, {"license": "public-domain"}, {}],
+    }
+    licensing.summarise_licences(manifest)
+    assert manifest["source"] == {"license": "mixed", "licenses": ["CC-BY-4.0", "public-domain"]}
+    manifest["datasets"] = [{"license": "CC-BY-4.0"}]
+    licensing.summarise_licences(manifest)
+    assert manifest["source"] == {"license": "CC-BY-4.0"}
+
+
 def test_allow_list_matches_the_schema() -> None:
     """One list, two homes: the fetch-time mapping and the manifest schema's enum."""
     assert schema.allowed_licenses() == licensing.ALLOWED

@@ -136,7 +136,7 @@ Where multiple levels are provided for one country:
   every feature that has a parent level in the catalog, and `adm1ISO` on every
   feature below an ADM1. For geoBoundaries data the parent is derived by a
   largest-overlap spatial join, because the upstream ships no parent
-  reference; where a country's official register contradicts the join, the
+  reference; where the register of a country's units contradicts the join, the
   register wins (`parent_fixes.json`). Units that overlap no parent are kept with
   `adm1ISO: "unassigned"` and no `parentID`. CI checks that every `parentID`
   resolves — see [Property schema](schema.md).

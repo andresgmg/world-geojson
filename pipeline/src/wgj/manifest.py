@@ -23,7 +23,7 @@ import json
 from collections import Counter
 from pathlib import Path
 
-from wgj.geojson_io import scan, sha256
+from wgj.geojson_io import load, scan, sha256
 from wgj.levels import LEVEL_DIR, LEVEL_FILE
 from wgj.paths import rel
 
@@ -58,6 +58,11 @@ def describe(path: Path, preview: Path | None = None) -> dict:
         entry["preview"] = rel(preview)
         entry["preview_bytes"] = preview.stat().st_size
     return entry
+
+
+def count_unassigned(path: Path) -> int:
+    """Features of a level that is not split and that have no ADM1 parent."""
+    return sum(f["properties"].get("adm1ISO") == "unassigned" for f in load(path))
 
 
 # ---------------------------------------------------------------------------
@@ -132,11 +137,15 @@ def build_datasets(d: Path, prev: dict[str, dict]) -> list[dict]:
         for key in carried:
             if key in old:
                 entry[key] = old[key]
-        # Split levels say it themselves: `wgj finalize` may have found a
+        # The files say it themselves: `wgj finalize` may have found a
         # parent for a feature the build had left without one.
         if "parts" in entry:
             entry.pop("unassigned", None)
             loose = sum(p["features"] for p in entry["parts"] if p["code"] == "unassigned")
+            if loose:
+                entry["unassigned"] = loose
+        elif entry.pop("unassigned", None):
+            loose = count_unassigned(d / f"{d.name}_{level}.geojson")
             if loose:
                 entry["unassigned"] = loose
 
