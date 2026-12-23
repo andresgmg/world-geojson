@@ -380,7 +380,7 @@ Tracked, not hidden.
 | Western Sahara: Natural Earth draws the area west of the Moroccan berm inside Morocco | MAR ADM0, ESH ADM0 | Documented in [Disputed boundaries](disputed-boundaries.md) |
 | 26 territories have no permissively licensed ADM1 | Asia | Awaiting a permissive source |
 | 365 name-keyed ids carry a numeric suffix, mostly Cambodian communes and Mongolian sums that share a name in different provinces, whose first level is not published | KHM 204, MNG 62, CHN 34, PHL 32, VNM 12, THA 10, BGD 4, LAO 3, NPL 2, MDV 1, YEM 1 | Stable per data version; may renumber on an upstream refresh — pin a version |
-| 10 municipal units overlap no ADM1 parent | CHN ADM2 (5), VNM ADM2 (5) | Kept in `unassigned` parts |
+| 2 island districts have no ADM1 parent | VNM ADM2 (Hoang Sa, Truong Sa) | Disputed; kept in an `unassigned` part on purpose. See [Disputed boundaries](disputed-boundaries.md) |
 | Upstream first-level codes and names were missing or wrong: China's provinces all carry `CHN` and Guangdong is named "Guangzhou Province"; Macao's county-level unit has no name; Côn Đảo is a 64th Vietnamese province sharing Bà Rịa–Vũng Tàu's code | CHN, VNM | Fixed in `shapeiso_fixes.json` and `name_fixes.json` |
 | Taiwan, Hong Kong and Macao are both territories of their own and units of China's first level | TWN, HKG, MAC, CHN ADM1 | By design, as ISO 3166-1 and 3166-2 list them; see [Disputed boundaries](disputed-boundaries.md) |
 | Municipal tier assignment unverified for 21 territories | ARM, BGD, CHN, GEO, IDN, KHM, KOR, LKA, MDV, MMR, MYS, NPL, PAK, PHL, PRK, PSE, SGP, SYR, TLS, UZB, VNM | Marked `verify` and shipped as `review` |
