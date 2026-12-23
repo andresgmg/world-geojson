@@ -54,8 +54,8 @@ level.
 jsDelivr's `@tag` form:
 
 ```
-https://raw.githubusercontent.com/andresgmg/World-GeoJSON/v1.4.0/<path>
-https://cdn.jsdelivr.net/gh/andresgmg/World-GeoJSON@v1.4.0/<path>
+https://raw.githubusercontent.com/andresgmg/world-geojson/v1.4.0/<path>
+https://cdn.jsdelivr.net/gh/andresgmg/world-geojson@v1.4.0/<path>
 ```
 
 `main` follows the default branch, so an upstream boundary correction reaches

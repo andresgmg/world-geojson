@@ -85,7 +85,7 @@ Para los datasets que la exijan, atribuye tanto a la fuente original como a
 este proyecto:
 
 > Límites de [nombre de la fuente], vía World GeoJSON
-> (<https://github.com/andresgmg/World-GeoJSON>), bajo licencia [licencia].
+> (<https://github.com/andresgmg/world-geojson>), bajo licencia [licencia].
 
 Para los datos actuales de Chile bajo `data/earth/CHL/`:
 
@@ -105,7 +105,7 @@ repositorio:
   author       = {Marquez, Andres},
   title        = {World GeoJSON: open administrative boundaries},
   year         = {2026},
-  howpublished = {\url{https://github.com/andresgmg/World-GeoJSON}}
+  howpublished = {\url{https://github.com/andresgmg/world-geojson}}
 }
 ```
 

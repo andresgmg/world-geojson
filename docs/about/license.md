@@ -83,7 +83,7 @@ than quietly dropped.
 For datasets requiring it, attribute both the original source and this project:
 
 > Boundaries from [source name], via World GeoJSON
-> (<https://github.com/andresgmg/World-GeoJSON>), licensed under [licence].
+> (<https://github.com/andresgmg/world-geojson>), licensed under [licence].
 
 For Chile's current data under `data/earth/CHL/`:
 
@@ -102,7 +102,7 @@ For the legacy `regiones.geojson` and `comunas.geojson` at the repository root:
   author       = {Marquez, Andres},
   title        = {World GeoJSON: open administrative boundaries},
   year         = {2026},
-  howpublished = {\url{https://github.com/andresgmg/World-GeoJSON}}
+  howpublished = {\url{https://github.com/andresgmg/world-geojson}}
 }
 ```
 

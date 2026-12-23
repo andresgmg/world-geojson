@@ -2,7 +2,7 @@
 
 `geoworld` on [PyPI](https://pypi.org/project/geoworld/). Python ≥ 3.11, zero
 dependencies; the source lives in
-[`packages/python/geoworld`](https://github.com/andresgmg/World-GeoJSON/tree/main/packages/python/geoworld).
+[`packages/python/geoworld`](https://github.com/andresgmg/world-geojson/tree/main/packages/python/geoworld).
 
 ```bash
 pip install geoworld
@@ -20,7 +20,7 @@ world = GeoWorld("1.4.0")
 | Argument | Default | Meaning |
 |---|---|---|
 | `version` | `"1.4.0"` (`geoworld.DEFAULT_DATA_VERSION`) | A data release tag without the `v`, or `"main"` |
-| `base_url` | `https://raw.githubusercontent.com/andresgmg/World-GeoJSON/v{version}` | Any static host with the repository layout, including `file:///…` |
+| `base_url` | `https://raw.githubusercontent.com/andresgmg/world-geojson/v{version}` | Any static host with the repository layout, including `file:///…` |
 | `cache_dir` | platform cache dir (see below) | Where files are stored, as `<cache_dir>/<version>/<path>` |
 | `cache` | `True` | `False` keeps files in memory only |
 | `verify` | `True` | Hash every download and cached read against the index |
@@ -129,7 +129,7 @@ an unzipped `world-geojson-v1.4.0-all.zip` from the
 
 ```python
 GeoWorld("1.4.0", base_url="file:///opt/world-geojson")
-GeoWorld("1.4.0", base_url="https://cdn.jsdelivr.net/gh/andresgmg/World-GeoJSON@v1.4.0")
+GeoWorld("1.4.0", base_url="https://cdn.jsdelivr.net/gh/andresgmg/world-geojson@v1.4.0")
 ```
 
 The `version` names the cache namespace; keep it equal to what the mirror

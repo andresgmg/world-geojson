@@ -3,7 +3,7 @@
 Thanks for helping. The full guide lives in the documentation site — this file
 is the short version and points there.
 
-**Documentation:** <https://andresgmg.github.io/World-GeoJSON/contributing/>
+**Documentation:** <https://andresgmg.github.io/world-geojson/contributing/>
 
 ## Before you start
 
@@ -18,11 +18,11 @@ a template with the checks CI runs. Both are under `.github/`.
    GitHub, open a PR. No local setup needed. Every `X.md` has a Spanish twin
    `X.es.md`; please change both when the substance changes.
 2. **Data (a new country, a corrected level).** Read
-   [Approved sources & licensing](https://andresgmg.github.io/World-GeoJSON/contributing/sources/)
+   [Approved sources & licensing](https://andresgmg.github.io/world-geojson/contributing/sources/)
    **first** — an incompatible upstream licence (GADM, ODbL, CC-BY-SA) ends a
    contribution before it starts. Then follow
-   [Add a country](https://andresgmg.github.io/World-GeoJSON/contributing/add-a-country/)
-   and the [review checklist](https://andresgmg.github.io/World-GeoJSON/contributing/checklist/).
+   [Add a country](https://andresgmg.github.io/world-geojson/contributing/add-a-country/)
+   and the [review checklist](https://andresgmg.github.io/world-geojson/contributing/checklist/).
 
 ## Local setup for the pipeline, the client libraries and their tests
 
@@ -48,7 +48,7 @@ runs ruff on each commit.
 The pipeline itself is the `wgj` command (`wgj fetch` → `wgj build` →
 `wgj previews` → `wgj manifest` → `wgj index` → `wgj validate`), installed
 by `requirements-dev.txt` from `pipeline/`; it is documented in
-[Pipeline](https://andresgmg.github.io/World-GeoJSON/contributing/pipeline/).
+[Pipeline](https://andresgmg.github.io/world-geojson/contributing/pipeline/).
 The old `scripts/*.py` entry points are gone; `wgj` is the only one.
 
 ## Where things live
@@ -76,7 +76,7 @@ change to both, and `fixtures/expected/fixtures.json` (regenerated with
   (`validate-data.yml`) and the strict docs build (`docs.yml`).
 - Regenerate manifests after touching data: CI fails on a stale manifest.
 - Never rewrite published history; deprecations go through the process in
-  [Versioning](https://andresgmg.github.io/World-GeoJSON/about/versioning/).
+  [Versioning](https://andresgmg.github.io/world-geojson/about/versioning/).
 
 ## Conduct
 

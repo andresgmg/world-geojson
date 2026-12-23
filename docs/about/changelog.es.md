@@ -8,6 +8,11 @@ datos según [Versionado y estabilidad](versioning.md).
 
 ### Cambiado
 
+- El repositorio es ahora `andresgmg/world-geojson`, todo en minúsculas.
+  GitHub y `raw.githubusercontent.com` no distinguen mayúsculas, así que los
+  enlaces existentes ahí siguen funcionando. El sitio de documentación pasó a
+  `https://andresgmg.github.io/world-geojson/`, y con él el `$id` de los JSON
+  Schemas: actualiza cualquier URL de esquema que uses.
 - Los clientes `geoworld` (Python y JavaScript) usan por defecto los datos
   `1.4.0`, y su tipo `Terms` incluye `adm3` y `adm4`. Llega con las próximas
   etiquetas `python-v*` y `js-v*`; hasta entonces, pasa `version="1.4.0"` /
@@ -365,7 +370,7 @@ de ingeniería, América, el pipeline y el sitio de documentación.
   `scripts/build_index.py`.
 - **JSON Schemas** en `schemas/` (borrador 2020-12) para el manifiesto, el
   índice, una feature, sus propiedades y el registro de países, publicados en
-  `https://andresgmg.github.io/World-GeoJSON/schemas/`. La lista blanca de
+  `https://andresgmg.github.io/world-geojson/schemas/`. La lista blanca de
   licencias es ahora el enum `license` del esquema del manifiesto, y
   `fetch_sources.py` mapea el texto de licencia de origen a los mismos ids.
 - **`scripts/finalize_geojson.py`**, el paso del pipeline que escribe los

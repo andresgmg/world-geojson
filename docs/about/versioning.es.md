@@ -58,8 +58,8 @@ manifiestos de los 28 territorios que ganaron un nivel.
 `main`, o la forma `@etiqueta` de jsDelivr:
 
 ```
-https://raw.githubusercontent.com/andresgmg/World-GeoJSON/v1.4.0/<ruta>
-https://cdn.jsdelivr.net/gh/andresgmg/World-GeoJSON@v1.4.0/<ruta>
+https://raw.githubusercontent.com/andresgmg/world-geojson/v1.4.0/<ruta>
+https://cdn.jsdelivr.net/gh/andresgmg/world-geojson@v1.4.0/<ruta>
 ```
 
 `main` sigue la rama por defecto, así que una corrección de límites aguas

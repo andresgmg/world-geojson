@@ -8,7 +8,7 @@ Rápido, cacheado globalmente, con cabeceras CORS correctas — cuando sirve el
 repositorio.
 
 ```
-https://cdn.jsdelivr.net/gh/andresgmg/World-GeoJSON@main/<ruta>
+https://cdn.jsdelivr.net/gh/andresgmg/world-geojson@main/<ruta>
 ```
 
 !!! danger "jsDelivr puede rechazar este repositorio"
@@ -33,7 +33,7 @@ aplicación, en silencio.
 === "Fijado"
 
     ```
-    https://cdn.jsdelivr.net/gh/andresgmg/World-GeoJSON@v1.4.0/<ruta>
+    https://cdn.jsdelivr.net/gh/andresgmg/world-geojson@v1.4.0/<ruta>
     ```
 
     `v1.4.0` es la release de datos más reciente — ver
@@ -43,13 +43,13 @@ aplicación, en silencio.
 === "Última versión"
 
     ```
-    https://cdn.jsdelivr.net/gh/andresgmg/World-GeoJSON@main/<ruta>
+    https://cdn.jsdelivr.net/gh/andresgmg/world-geojson@main/<ruta>
     ```
 
 ## Raw GitHub
 
 ```
-https://raw.githubusercontent.com/andresgmg/World-GeoJSON/main/<ruta>
+https://raw.githubusercontent.com/andresgmg/world-geojson/main/<ruta>
 ```
 
 Funciona con archivos de cualquier tamaño y envía
@@ -62,7 +62,7 @@ La misma URL con una etiqueta en lugar de `main` fija una versión de los
 datos:
 
 ```
-https://raw.githubusercontent.com/andresgmg/World-GeoJSON/v1.4.0/<ruta>
+https://raw.githubusercontent.com/andresgmg/world-geojson/v1.4.0/<ruta>
 ```
 
 ## Assets de la release
@@ -80,7 +80,7 @@ cuando un CDN rechaza el repositorio por su tamaño:
 
 La primera fue `v1.0.0`, etiquetada desde el merge del contrato de datos; la
 más reciente es `v1.4.0`, que añade los niveles intermedios:
-<https://github.com/andresgmg/World-GeoJSON/releases/tag/v1.4.0>. Las notas
+<https://github.com/andresgmg/world-geojson/releases/tag/v1.4.0>. Las notas
 de la release son la sección correspondiente del
 [Registro de cambios](../about/changelog.md).
 
@@ -92,7 +92,7 @@ licencia, e incrusta todos los manifiestos, en 1 MB aproximadamente (130 KB con 
 sirve desde las mismas URLs que los datos —
 
 ```
-https://raw.githubusercontent.com/andresgmg/World-GeoJSON/main/data/index.json
+https://raw.githubusercontent.com/andresgmg/world-geojson/main/data/index.json
 ```
 
 — y va adjunto a cada release. Su forma, y fragmentos que lo usan, están en
@@ -124,14 +124,14 @@ bastante más pequeño.
 === "Todo"
 
     ```bash
-    git clone https://github.com/andresgmg/World-GeoJSON.git
+    git clone https://github.com/andresgmg/world-geojson.git
     ```
 
 === "Un país (sparse)"
 
     ```bash
-    git clone --filter=blob:none --sparse https://github.com/andresgmg/World-GeoJSON.git
-    cd World-GeoJSON
+    git clone --filter=blob:none --sparse https://github.com/andresgmg/world-geojson.git
+    cd world-geojson
     git sparse-checkout set data/earth/CHL
     ```
 
@@ -142,8 +142,8 @@ bastante más pequeño.
 === "Solo metadatos"
 
     ```bash
-    git clone --filter=blob:none --no-checkout https://github.com/andresgmg/World-GeoJSON.git
-    cd World-GeoJSON
+    git clone --filter=blob:none --no-checkout https://github.com/andresgmg/world-geojson.git
+    cd world-geojson
     git sparse-checkout set --no-cone '/*' '!/data/**' '/data/**/manifest.json'
     git checkout main
     ```

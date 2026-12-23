@@ -6,7 +6,7 @@ helpers that put a level from the [JavaScript client](javascript.md) on a
 handed in, never imported, so the same package works with `window.L` from a
 `<script>` tag, with a bundler, and, when the time comes, with Leaflet 2.
 The source lives in
-[`packages/js/geoworld-leaflet`](https://github.com/andresgmg/World-GeoJSON/tree/main/packages/js/geoworld-leaflet).
+[`packages/js/geoworld-leaflet`](https://github.com/andresgmg/world-geojson/tree/main/packages/js/geoworld-leaflet).
 
 ```bash
 npm install geoworld geoworld-leaflet leaflet
@@ -79,7 +79,7 @@ way the adapter does, for use with your own `L.GeoJSON` options.
 
 ## Example
 
-[`examples/leaflet.html`](https://github.com/andresgmg/World-GeoJSON/blob/main/examples/leaflet.html)
+[`examples/leaflet.html`](https://github.com/andresgmg/world-geojson/blob/main/examples/leaflet.html)
 is a complete page with Leaflet from a script tag, a territory and level
 picker, tooltips and hover styling. `just examples` serves it.
 

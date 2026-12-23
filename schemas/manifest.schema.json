@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://andresgmg.github.io/World-GeoJSON/schemas/manifest.schema.json",
+  "$id": "https://andresgmg.github.io/world-geojson/schemas/manifest.schema.json",
   "title": "World GeoJSON country manifest",
   "description": "data/{body}/{ISO3}/manifest.json — identity, provenance and one entry per published administrative level. See docs/reference/manifest.md.",
   "type": "object",

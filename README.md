@@ -3,7 +3,7 @@
 Open, versioned GeoJSON administrative boundaries — the Americas, Europe,
 Africa, Asia and Oceania today, growing toward every country on Earth, and eventually the Moon and Mars.
 
-**📖 Documentation: <https://andresgmg.github.io/World-GeoJSON/>**
+**📖 Documentation: <https://andresgmg.github.io/world-geojson/>**
 
 *[Versión en español abajo.](#world-geojson-es)*
 
@@ -13,7 +13,7 @@ Africa, Asia and Oceania today, growing toward every country on Earth, and event
 
 ```js
 const url =
-  "https://raw.githubusercontent.com/andresgmg/World-GeoJSON/main/data/earth/CHL/CHL_ADM1.geojson";
+  "https://raw.githubusercontent.com/andresgmg/world-geojson/main/data/earth/CHL/CHL_ADM1.geojson";
 
 const regions = await fetch(url).then((r) => r.json());
 console.log(regions.features.length); // 16
@@ -52,7 +52,7 @@ const world = createClient({ version: "1.4.0" });
 | **Sources** | Natural Earth (every ADM0), geoBoundaries gbOpen under permissive licences only (ADM1 and municipal tiers, pinned to one commit), IDE Chile / SUBDERE DPA 2023 (Chile) |
 | **Index & ids** | `data/index.json` lists every territory and dataset — paths, sizes, SHA-256, bbox, licence, every manifest embedded — in one 1 MB file. Every feature has a stable `id` (`{ISO3}:{LEVEL}:{key}`, e.g. `CHL:ADM3:01402`) and, below the country outline, its parent's id in `parentID` |
 
-The [Catalog](https://andresgmg.github.io/World-GeoJSON/catalog/) lists every
+The [Catalog](https://andresgmg.github.io/world-geojson/catalog/) lists every
 dataset with feature counts, bounding boxes, properties and download links.
 
 ### Legacy files (deprecated)
@@ -71,7 +71,7 @@ BCN dataset with their own property names (`Region`, `Comuna`, `cod_comuna`,
 > on mobile. The replacement is 7 MB, and its preview under 500 KB.
 
 All four stay unchanged through the 1.x series and are removed in v2.0.0. See
-[Versioning](https://andresgmg.github.io/World-GeoJSON/about/versioning/).
+[Versioning](https://andresgmg.github.io/world-geojson/about/versioning/).
 
 ## Where things are going
 
@@ -89,7 +89,7 @@ All four stay unchanged through the 1.x series and are removed in v2.0.0. See
    Thin clients with the same API that read `index.json` at a pinned data
    version, download on demand, cache, verify checksums and navigate by
    feature `id`. See
-   [Client libraries](https://andresgmg.github.io/World-GeoJSON/libraries/).
+   [Client libraries](https://andresgmg.github.io/world-geojson/libraries/).
 4. **Framework adapters** — done: `geoworld-maplibre`, `geoworld-leaflet`
    and `geoworld-react` (npm) put a level on a map or in a component tree in
    one call, with feature state and sub-layers keyed by the stable feature
@@ -97,18 +97,18 @@ All four stay unchanged through the 1.x series and are removed in v2.0.0. See
 
 Every UN M49 region is covered. There is no hosted API, tile
 service or geocoder, and no historical boundaries. The
-[Roadmap](https://andresgmg.github.io/World-GeoJSON/about/roadmap/) has the
+[Roadmap](https://andresgmg.github.io/world-geojson/about/roadmap/) has the
 detail.
 
 ## Contributing
 
 Country contributions are welcome. **Check the licence of your source first** —
-[Approved sources](https://andresgmg.github.io/World-GeoJSON/contributing/sources/)
+[Approved sources](https://andresgmg.github.io/world-geojson/contributing/sources/)
 lists what is usable and what is not. GADM, the most convenient global source,
 is not.
 
 Then follow
-[Add a country](https://andresgmg.github.io/World-GeoJSON/contributing/add-a-country/).
+[Add a country](https://andresgmg.github.io/world-geojson/contributing/add-a-country/).
 
 To run the checks locally: `pip install -r requirements-dev.txt && npm ci`,
 then `ruff check . && mypy && pytest` for the code and
@@ -117,7 +117,7 @@ then `ruff check . && mypy && pytest` for the code and
 ## Licence
 
 Code is [MIT](LICENSE). **Data is licensed per source** — see
-[Licensing & attribution](https://andresgmg.github.io/World-GeoJSON/about/license/).
+[Licensing & attribution](https://andresgmg.github.io/world-geojson/about/license/).
 
 ---
 
@@ -128,13 +128,13 @@ Code is [MIT](LICENSE). **Data is licensed per source** — see
 Límites administrativos en GeoJSON, abiertos y versionados — hoy América,
 Europa, África, Asia y Oceanía, creciendo hacia todos los países del mundo y, más adelante, la Luna y Marte.
 
-**📖 Documentación: <https://andresgmg.github.io/World-GeoJSON/es/>**
+**📖 Documentación: <https://andresgmg.github.io/world-geojson/es/>**
 
 ## Inicio rápido
 
 ```js
 const url =
-  "https://raw.githubusercontent.com/andresgmg/World-GeoJSON/main/data/earth/CHL/CHL_ADM1.geojson";
+  "https://raw.githubusercontent.com/andresgmg/world-geojson/main/data/earth/CHL/CHL_ADM1.geojson";
 
 const regiones = await fetch(url).then((r) => r.json());
 console.log(regiones.features.length); // 16
@@ -173,7 +173,7 @@ const world = createClient({ version: "1.4.0" });
 | **Fuentes** | Natural Earth (todos los ADM0), geoBoundaries gbOpen solo con licencias permisivas (ADM1 y niveles municipales, fijado a un commit), IDE Chile / SUBDERE DPA 2023 (Chile) |
 | **Índice e ids** | `data/index.json` enumera cada territorio y dataset — rutas, tamaños, SHA-256, bbox, licencia, todos los manifiestos incrustados — en un único archivo de 1 MB. Cada feature tiene un `id` estable (`{ISO3}:{LEVEL}:{clave}`, p. ej. `CHL:ADM3:01402`) y, por debajo del contorno del país, el id de su padre en `parentID` |
 
-El [Catálogo](https://andresgmg.github.io/World-GeoJSON/es/catalog/) lista cada
+El [Catálogo](https://andresgmg.github.io/world-geojson/es/catalog/) lista cada
 dataset con número de features, bounding box, propiedades y enlaces de
 descarga.
 
@@ -195,7 +195,7 @@ existentes sigan funcionando.
 
 Los cuatro se mantienen sin cambios durante la serie 1.x y se eliminan en
 v2.0.0. Ver
-[Versionado](https://andresgmg.github.io/World-GeoJSON/es/about/versioning/).
+[Versionado](https://andresgmg.github.io/world-geojson/es/about/versioning/).
 
 ## Hacia dónde va
 
@@ -214,7 +214,7 @@ v2.0.0. Ver
    que leen `index.json` de una versión de datos fijada, descargan bajo
    demanda, cachean, verifican checksums y navegan por el `id` de cada
    feature. Ver
-   [Bibliotecas cliente](https://andresgmg.github.io/World-GeoJSON/es/libraries/).
+   [Bibliotecas cliente](https://andresgmg.github.io/world-geojson/es/libraries/).
 4. **Adaptadores** — hecho: `geoworld-maplibre`, `geoworld-leaflet` y
    `geoworld-react` (npm) ponen un nivel en un mapa o en un árbol de
    componentes con una llamada, con feature state y subcapas indexadas por el
@@ -223,14 +223,14 @@ v2.0.0. Ver
 
 Todas las regiones M49 de la ONU están cubiertas. No hay API alojada, servidor
 de teselas ni geocodificador, y no hay límites históricos. La
-[Hoja de ruta](https://andresgmg.github.io/World-GeoJSON/es/about/roadmap/)
+[Hoja de ruta](https://andresgmg.github.io/world-geojson/es/about/roadmap/)
 tiene el detalle.
 
 ## Contribuir
 
 **Verifica primero la licencia de tu fuente.** GADM, la fuente global más
 cómoda, no es utilizable aquí. Después sigue
-[Añadir un país](https://andresgmg.github.io/World-GeoJSON/es/contributing/add-a-country/).
+[Añadir un país](https://andresgmg.github.io/world-geojson/es/contributing/add-a-country/).
 
 Para ejecutar las comprobaciones en local:
 `pip install -r requirements-dev.txt && npm ci`, después

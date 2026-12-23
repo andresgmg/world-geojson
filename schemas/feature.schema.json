@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://andresgmg.github.io/World-GeoJSON/schemas/feature.schema.json",
+  "$id": "https://andresgmg.github.io/world-geojson/schemas/feature.schema.json",
   "title": "World GeoJSON feature",
   "description": "One RFC 7946 Feature as published in a full-resolution file under data/.",
   "type": "object",

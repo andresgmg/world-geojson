@@ -28,8 +28,8 @@ pipeline = ["ijson>=3.3", "jsonschema>=4.23"]
 wgj = "wgj.cli:main"
 
 [project.urls]
-Homepage = "https://andresgmg.github.io/World-GeoJSON/"
-Repository = "https://github.com/andresgmg/World-GeoJSON"
+Homepage = "https://andresgmg.github.io/world-geojson/"
+Repository = "https://github.com/andresgmg/world-geojson"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/wgj"]

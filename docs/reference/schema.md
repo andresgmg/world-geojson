@@ -215,8 +215,8 @@ The contract on this page is machine-readable. Two schemas, JSON Schema
 
 | Schema | Validates | Published at |
 |---|---|---|
-| `feature.schema.json` | One Feature: `type`, a required `id` matching `^[A-Z]{3}:(ADM[0-5]\|QUAD):\S+$`, `properties` (by reference to the next schema), a `Polygon` or `MultiPolygon` geometry | <https://andresgmg.github.io/World-GeoJSON/schemas/feature.schema.json> |
-| `feature-properties.schema.json` | The `properties` object: the four required keys, the three hierarchy keys, `src_*` by pattern, nothing else | <https://andresgmg.github.io/World-GeoJSON/schemas/feature-properties.schema.json> |
+| `feature.schema.json` | One Feature: `type`, a required `id` matching `^[A-Z]{3}:(ADM[0-5]\|QUAD):\S+$`, `properties` (by reference to the next schema), a `Polygon` or `MultiPolygon` geometry | <https://andresgmg.github.io/world-geojson/schemas/feature.schema.json> |
+| `feature-properties.schema.json` | The `properties` object: the four required keys, the three hierarchy keys, `src_*` by pattern, nothing else | <https://andresgmg.github.io/world-geojson/schemas/feature-properties.schema.json> |
 
 `wgj validate` applies them to every feature of every
 full-resolution file in CI. The manifest, index and registry schemas are on

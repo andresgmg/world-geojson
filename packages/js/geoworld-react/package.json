@@ -4,13 +4,13 @@
   "description": "React hooks for geoworld: a provider, useIndex, useCountry, useBoundaries, useFeature and useChildren over the World GeoJSON administrative boundaries.",
   "license": "MIT",
   "author": "Andres Marquez",
-  "homepage": "https://andresgmg.github.io/World-GeoJSON/libraries/react/",
+  "homepage": "https://andresgmg.github.io/world-geojson/libraries/react/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/andresgmg/World-GeoJSON.git",
+    "url": "git+https://github.com/andresgmg/world-geojson.git",
     "directory": "packages/js/geoworld-react"
   },
-  "bugs": "https://github.com/andresgmg/World-GeoJSON/issues",
+  "bugs": "https://github.com/andresgmg/world-geojson/issues",
   "keywords": [
     "geojson",
     "administrative-boundaries",

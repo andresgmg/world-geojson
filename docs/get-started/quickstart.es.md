@@ -23,7 +23,7 @@ en todos.
       }).addTo(map);
 
       const url =
-        "https://raw.githubusercontent.com/andresgmg/World-GeoJSON/main/data/earth/CHL/CHL_ADM1.geojson";
+        "https://raw.githubusercontent.com/andresgmg/world-geojson/main/data/earth/CHL/CHL_ADM1.geojson";
 
       fetch(url)
         .then((r) => r.json())
@@ -66,7 +66,7 @@ en todos.
     map.on("load", () => {
       map.addSource("regiones", {
         type: "geojson",
-        data: "https://raw.githubusercontent.com/andresgmg/World-GeoJSON/main/data/earth/CHL/CHL_ADM1.geojson",
+        data: "https://raw.githubusercontent.com/andresgmg/world-geojson/main/data/earth/CHL/CHL_ADM1.geojson",
       });
 
       map.addLayer({
@@ -102,7 +102,7 @@ en todos.
     import geopandas as gpd
 
     URL = (
-        "https://raw.githubusercontent.com/andresgmg/World-GeoJSON"
+        "https://raw.githubusercontent.com/andresgmg/world-geojson"
         "/main/data/earth/CHL/CHL_ADM1.geojson"
     )
 
@@ -147,7 +147,7 @@ en todos.
     1. **Capa → Añadir capa → Añadir capa vectorial**
     2. En **Tipo de origen** elige *Protocolo: HTTP(S), nube, etc.*
     3. Pega la URL raw:
-       `https://raw.githubusercontent.com/andresgmg/World-GeoJSON/main/data/earth/CHL/CHL_ADM1.geojson`
+       `https://raw.githubusercontent.com/andresgmg/world-geojson/main/data/earth/CHL/CHL_ADM1.geojson`
     4. Pulsa **Añadir**.
 
     QGIS detecta el CRS como EPSG:4326 automáticamente. Para medir áreas o
@@ -164,7 +164,7 @@ en todos.
     library(sf)
 
     url <- paste0(
-      "https://raw.githubusercontent.com/andresgmg/World-GeoJSON",
+      "https://raw.githubusercontent.com/andresgmg/world-geojson",
       "/main/data/earth/CHL/CHL_ADM1.geojson"
     )
 

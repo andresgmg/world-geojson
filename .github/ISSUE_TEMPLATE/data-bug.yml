@@ -9,7 +9,7 @@ body:
         Every published feature has a stable `id` (`{ISO3}:{LEVEL}:{key}`) and
         every dataset a path under `data/`. Naming them makes the problem
         reproducible. Known limitations are listed on the
-        [Roadmap](https://andresgmg.github.io/World-GeoJSON/about/roadmap/#known-data-problems).
+        [Roadmap](https://andresgmg.github.io/world-geojson/about/roadmap/#known-data-problems).
   - type: input
     id: dataset
     attributes:

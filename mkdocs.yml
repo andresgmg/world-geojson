@@ -10,7 +10,7 @@
 # ---------------------------------------------------------------------------
 
 site_name: World GeoJSON
-site_url: https://andresgmg.github.io/World-GeoJSON/
+site_url: https://andresgmg.github.io/world-geojson/
 site_description: >-
   Open, versioned GeoJSON administrative boundaries for every country on
   Earth — and, in time, for the Moon and Mars.
@@ -19,8 +19,8 @@ copyright: >-
   Copyright &copy; 2023–2026 Andres Marquez ·
   Code MIT · Data licensed per source
 
-repo_url: https://github.com/andresgmg/World-GeoJSON
-repo_name: andresgmg/World-GeoJSON
+repo_url: https://github.com/andresgmg/world-geojson
+repo_name: andresgmg/world-geojson
 edit_uri: edit/main/docs/
 
 docs_dir: docs
@@ -245,11 +245,11 @@ extra_javascript:
 # ---------------------------------------------------------------------------
 
 extra:
-  data_cdn: https://cdn.jsdelivr.net/gh/andresgmg/World-GeoJSON@main
-  data_raw: https://raw.githubusercontent.com/andresgmg/World-GeoJSON/main
+  data_cdn: https://cdn.jsdelivr.net/gh/andresgmg/world-geojson@main
+  data_raw: https://raw.githubusercontent.com/andresgmg/world-geojson/main
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/andresgmg/World-GeoJSON
+      link: https://github.com/andresgmg/world-geojson
       name: World GeoJSON on GitHub
 
 # literate-nav consumes catalog/SUMMARY.md to build the Catalog subtree, but

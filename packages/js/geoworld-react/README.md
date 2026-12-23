@@ -1,7 +1,7 @@
 # geoworld-react
 
 React hooks for [`geoworld`](https://www.npmjs.com/package/geoworld), the
-client for [World GeoJSON](https://github.com/andresgmg/World-GeoJSON)
+client for [World GeoJSON](https://github.com/andresgmg/world-geojson)
 administrative boundaries. Zero runtime dependencies: `react` (≥ 18) and
 `geoworld` are peers.
 
@@ -51,4 +51,4 @@ Pair it with [`geoworld-maplibre`](https://www.npmjs.com/package/geoworld-maplib
 or [`geoworld-leaflet`](https://www.npmjs.com/package/geoworld-leaflet) to
 put the data on a map.
 
-Full guide: <https://andresgmg.github.io/World-GeoJSON/libraries/react/>.
+Full guide: <https://andresgmg.github.io/world-geojson/libraries/react/>.

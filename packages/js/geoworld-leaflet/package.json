@@ -4,13 +4,13 @@
   "description": "Leaflet helpers for geoworld: add a World GeoJSON administrative level as a GeoJSON layer, fit the map to its bbox and find sub-layers by stable id.",
   "license": "MIT",
   "author": "Andres Marquez",
-  "homepage": "https://andresgmg.github.io/World-GeoJSON/libraries/leaflet/",
+  "homepage": "https://andresgmg.github.io/world-geojson/libraries/leaflet/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/andresgmg/World-GeoJSON.git",
+    "url": "git+https://github.com/andresgmg/world-geojson.git",
     "directory": "packages/js/geoworld-leaflet"
   },
-  "bugs": "https://github.com/andresgmg/World-GeoJSON/issues",
+  "bugs": "https://github.com/andresgmg/world-geojson/issues",
   "keywords": [
     "geojson",
     "administrative-boundaries",

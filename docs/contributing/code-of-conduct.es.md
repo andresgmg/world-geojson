@@ -67,7 +67,7 @@ corrección de datos se cerrarán a comentarios.
 
 Los casos de comportamiento abusivo, acosador o de otro modo inaceptable pueden
 reportarse a quienes mantienen el proyecto
-[abriendo un issue](https://github.com/andresgmg/World-GeoJSON/issues) o
+[abriendo un issue](https://github.com/andresgmg/world-geojson/issues) o
 contactando en privado. Todas las quejas se revisarán e investigarán con
 prontitud y justicia.
 

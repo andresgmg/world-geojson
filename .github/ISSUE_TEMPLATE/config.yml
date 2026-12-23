@@ -3,8 +3,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Approved sources and licensing
-    url: https://andresgmg.github.io/World-GeoJSON/contributing/sources/
+    url: https://andresgmg.github.io/world-geojson/contributing/sources/
     about: Read this before proposing a country. An incompatible upstream licence (GADM, ODbL, CC-BY-SA) ends a contribution before it starts.
   - name: Documentation
-    url: https://andresgmg.github.io/World-GeoJSON/
+    url: https://andresgmg.github.io/world-geojson/
     about: Data reference, client libraries, pipeline and contribution guides, in English and Spanish.

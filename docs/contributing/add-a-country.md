@@ -15,8 +15,8 @@ without downloading anything.
 ## 1. Set up
 
 ```bash
-git clone https://github.com/andresgmg/World-GeoJSON.git
-cd World-GeoJSON
+git clone https://github.com/andresgmg/world-geojson.git
+cd world-geojson
 python -m venv .venv && source .venv/bin/activate   # Windows: .\.venv\Scripts\activate
 pip install -r requirements-docs.txt -r requirements-dev.txt   # mkdocs; the wgj command
 npm ci                                               # mapshaper, pinned

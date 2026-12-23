@@ -8,8 +8,8 @@ body:
       value: |
         Thanks. Finding a legally usable source is the hardest part of adding a
         territory, so this form starts there. See
-        [Approved sources & licensing](https://andresgmg.github.io/World-GeoJSON/contributing/sources/)
-        and [Add a country](https://andresgmg.github.io/World-GeoJSON/contributing/add-a-country/).
+        [Approved sources & licensing](https://andresgmg.github.io/world-geojson/contributing/sources/)
+        and [Add a country](https://andresgmg.github.io/world-geojson/contributing/add-a-country/).
   - type: input
     id: territory
     attributes:

@@ -4,7 +4,7 @@
 helpers that put a level from the [JavaScript client](javascript.md) on a
 [MapLibre GL JS](https://maplibre.org/) map. Zero runtime dependencies;
 `maplibre-gl` (≥ 2) and `geoworld` are peers. The source lives in
-[`packages/js/geoworld-maplibre`](https://github.com/andresgmg/World-GeoJSON/tree/main/packages/js/geoworld-maplibre).
+[`packages/js/geoworld-maplibre`](https://github.com/andresgmg/world-geojson/tree/main/packages/js/geoworld-maplibre).
 
 ```bash
 npm install geoworld geoworld-maplibre maplibre-gl
@@ -101,7 +101,7 @@ combined file; `withIdProperty(fc)` is the promotion step on its own;
 
 ## Example
 
-[`examples/maplibre.html`](https://github.com/andresgmg/World-GeoJSON/blob/main/examples/maplibre.html)
+[`examples/maplibre.html`](https://github.com/andresgmg/world-geojson/blob/main/examples/maplibre.html)
 is a complete page: a territory and level picker, the layer with `fit`, and
 hover highlighting through feature state. `just examples` serves it.
 

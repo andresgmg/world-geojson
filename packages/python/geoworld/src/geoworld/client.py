@@ -49,7 +49,7 @@ SUPPORTED_SCHEMA_VERSION = 1
 DEFAULT_DATA_VERSION = "1.4.0"
 """The data release used when none is given."""
 
-DEFAULT_BASE_URL = "https://raw.githubusercontent.com/andresgmg/World-GeoJSON"
+DEFAULT_BASE_URL = "https://raw.githubusercontent.com/andresgmg/world-geojson"
 """Files are read from ``{DEFAULT_BASE_URL}/v{version}/{path}`` unless ``base_url`` is given."""
 
 INDEX_PATH = "data/index.json"
@@ -135,7 +135,7 @@ class GeoWorld:
         self.verify = verify
         self.timeout = timeout
         self.user_agent = user_agent or (
-            f"geoworld/{__version__} (+https://github.com/andresgmg/World-GeoJSON)"
+            f"geoworld/{__version__} (+https://github.com/andresgmg/world-geojson)"
         )
         if self.version == "main":
             warnings.warn(

@@ -4,7 +4,7 @@
 provider y hooks sobre el [cliente JavaScript](javascript.md). Cero
 dependencias en runtime; `react` (≥ 18) y `geoworld` son peers. El código
 vive en
-[`packages/js/geoworld-react`](https://github.com/andresgmg/World-GeoJSON/tree/main/packages/js/geoworld-react).
+[`packages/js/geoworld-react`](https://github.com/andresgmg/world-geojson/tree/main/packages/js/geoworld-react).
 
 ```bash
 npm install geoworld geoworld-react
@@ -94,7 +94,7 @@ misma unidad.
 
 ## Ejemplo
 
-[`examples/react.html`](https://github.com/andresgmg/World-GeoJSON/blob/main/examples/react.html)
+[`examples/react.html`](https://github.com/andresgmg/world-geojson/blob/main/examples/react.html)
 ejecuta los hooks con React desde un CDN y sin paso de build: selector de
 territorio y nivel, la lista de features y `useChildren` al hacer clic.
 `just examples` la sirve.

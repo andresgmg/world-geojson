@@ -1,6 +1,6 @@
 # geoworld
 
-A thin Python client for [World GeoJSON](https://github.com/andresgmg/World-GeoJSON):
+A thin Python client for [World GeoJSON](https://github.com/andresgmg/world-geojson):
 open, versioned administrative boundaries (countries, first-level divisions,
 municipalities) as GeoJSON.
 
@@ -46,7 +46,7 @@ string matching on names.
 
 ## Where the files come from
 
-By default `https://raw.githubusercontent.com/andresgmg/World-GeoJSON/v{version}/`.
+By default `https://raw.githubusercontent.com/andresgmg/world-geojson/v{version}/`.
 Pass `base_url` to read from any static host with the same layout, including a
 local checkout or an unzipped release asset:
 
@@ -68,9 +68,9 @@ the library declares the data schema it understands
 
 ## Documentation
 
-- [Library guide](https://andresgmg.github.io/World-GeoJSON/libraries/python/)
-- [Data reference](https://andresgmg.github.io/World-GeoJSON/reference/) — properties, levels, the index
-- [Licensing](https://andresgmg.github.io/World-GeoJSON/about/license/) — the code is MIT; each dataset carries its own permissive licence, listed in the index
+- [Library guide](https://andresgmg.github.io/world-geojson/libraries/python/)
+- [Data reference](https://andresgmg.github.io/world-geojson/reference/) — properties, levels, the index
+- [Licensing](https://andresgmg.github.io/world-geojson/about/license/) — the code is MIT; each dataset carries its own permissive licence, listed in the index
 
 The same API exists for JavaScript and TypeScript as
 [`geoworld` on npm](https://www.npmjs.com/package/geoworld).

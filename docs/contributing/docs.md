@@ -8,8 +8,8 @@ source file in its editor; commit to a branch and open a PR. No local setup.
 ## Running the site locally
 
 ```powershell
-git clone https://github.com/andresgmg/World-GeoJSON.git
-cd World-GeoJSON
+git clone https://github.com/andresgmg/world-geojson.git
+cd world-geojson
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-docs.txt
 .\.venv\Scripts\python.exe -m mkdocs serve

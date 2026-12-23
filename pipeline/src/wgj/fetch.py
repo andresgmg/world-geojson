@@ -50,7 +50,7 @@ def fetch(url: str, dest: Path, expect_json: bool = False) -> None:
     "the file is not empty" test.
     """
     dest.parent.mkdir(parents=True, exist_ok=True)
-    req = urllib.request.Request(url, headers={"User-Agent": "World-GeoJSON/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "world-geojson/1.0"})
     with urllib.request.urlopen(req, timeout=300) as resp:
         if resp.status != 200:
             raise RuntimeError(f"HTTP {resp.status}")

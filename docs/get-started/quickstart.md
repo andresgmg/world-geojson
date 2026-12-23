@@ -22,7 +22,7 @@ Every snippet below loads Chile's 16 regions from
       }).addTo(map);
 
       const url =
-        "https://raw.githubusercontent.com/andresgmg/World-GeoJSON/main/data/earth/CHL/CHL_ADM1.geojson";
+        "https://raw.githubusercontent.com/andresgmg/world-geojson/main/data/earth/CHL/CHL_ADM1.geojson";
 
       fetch(url)
         .then((r) => r.json())
@@ -65,7 +65,7 @@ Every snippet below loads Chile's 16 regions from
     map.on("load", () => {
       map.addSource("regions", {
         type: "geojson",
-        data: "https://raw.githubusercontent.com/andresgmg/World-GeoJSON/main/data/earth/CHL/CHL_ADM1.geojson",
+        data: "https://raw.githubusercontent.com/andresgmg/world-geojson/main/data/earth/CHL/CHL_ADM1.geojson",
       });
 
       map.addLayer({
@@ -101,7 +101,7 @@ Every snippet below loads Chile's 16 regions from
     import geopandas as gpd
 
     URL = (
-        "https://raw.githubusercontent.com/andresgmg/World-GeoJSON"
+        "https://raw.githubusercontent.com/andresgmg/world-geojson"
         "/main/data/earth/CHL/CHL_ADM1.geojson"
     )
 
@@ -145,7 +145,7 @@ Every snippet below loads Chile's 16 regions from
     1. **Layer → Add Layer → Add Vector Layer**
     2. Set **Source Type** to *Protocol: HTTP(S), cloud, etc.*
     3. Paste the raw URL:
-       `https://raw.githubusercontent.com/andresgmg/World-GeoJSON/main/data/earth/CHL/CHL_ADM1.geojson`
+       `https://raw.githubusercontent.com/andresgmg/world-geojson/main/data/earth/CHL/CHL_ADM1.geojson`
     4. Click **Add**.
 
     QGIS reads the CRS as EPSG:4326 automatically. To measure areas or
@@ -161,7 +161,7 @@ Every snippet below loads Chile's 16 regions from
     library(sf)
 
     url <- paste0(
-      "https://raw.githubusercontent.com/andresgmg/World-GeoJSON",
+      "https://raw.githubusercontent.com/andresgmg/world-geojson",
       "/main/data/earth/CHL/CHL_ADM1.geojson"
     )
 

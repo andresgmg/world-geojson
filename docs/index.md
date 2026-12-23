@@ -40,7 +40,7 @@ it: fetch a URL and you have boundaries.
 
 ```js
 const url =
-  "https://raw.githubusercontent.com/andresgmg/World-GeoJSON/main/data/earth/CHL/CHL_ADM1.geojson";
+  "https://raw.githubusercontent.com/andresgmg/world-geojson/main/data/earth/CHL/CHL_ADM1.geojson";
 
 const regions = await fetch(url).then((r) => r.json());
 console.log(regions.features.length); // 16
