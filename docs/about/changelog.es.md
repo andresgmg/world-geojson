@@ -6,6 +6,29 @@ datos según [Versionado y estabilidad](versioning.md).
 
 ## Sin publicar
 
+### Añadido
+
+- Cada página de país del catálogo tiene título, descripción e introducción
+  propios, con los nombres locales de sus niveles («GeoJSON de Chile:
+  regiones, provincias y comunas»), y una versión completa en español, notas
+  incluidas.
+- Un README nuevo: un mapa dibujado con los datos, enlaces de descarga de cada
+  país y nivel por continente, y el texto en español en su propio
+  `README.es.md`.
+- `wgj readme` escribe las tablas de países de los README a partir de
+  `data/index.json` (el CI las comprueba con `--check`), y `wgj hero` dibuja su
+  imagen de cabecera.
+
+### Corregido
+
+- Los mapas de las páginas del catálogo en español no cargaban: pedían unas
+  previews que solo se publican junto a las páginas en inglés.
+- La navegación del catálogo ignoraba el orden y las etiquetas generadas, así
+  que las regiones se leían «South eastern asia». Ahora los usa, en los dos
+  idiomas.
+- La documentación presentaba los paquetes de JavaScript como publicados en
+  npm. Aún no lo están, y las páginas ahora lo dicen.
+
 ### Cambiado
 
 - El repositorio es ahora `andresgmg/world-geojson`, todo en minúsculas.

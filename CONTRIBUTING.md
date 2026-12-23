@@ -46,8 +46,9 @@ the same sequence. Optional: `pip install pre-commit && pre-commit install`
 runs ruff on each commit.
 
 The pipeline itself is the `wgj` command (`wgj fetch` → `wgj build` →
-`wgj previews` → `wgj manifest` → `wgj index` → `wgj validate`), installed
-by `requirements-dev.txt` from `pipeline/`; it is documented in
+`wgj previews` → `wgj manifest` → `wgj index` → `wgj readme` →
+`wgj validate`), installed by `requirements-dev.txt` from `pipeline/`; it is
+documented in
 [Pipeline](https://andresgmg.github.io/world-geojson/contributing/pipeline/).
 The old `scripts/*.py` entry points are gone; `wgj` is the only one.
 

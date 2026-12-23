@@ -4,17 +4,18 @@ Work through this before opening a PR. Reviewers use the same list.
 
 Items marked **CI** are checked automatically on every pull request that
 touches `data/`, `schemas/` or `pipeline/` — by `wgj validate --checksums`,
-`wgj finalize --check` and `wgj index --check`, plus a `wgj manifest`
+`wgj finalize --check`, `wgj index --check` and `wgj readme --check`, plus a `wgj manifest`
 regeneration that must leave no diff. Run them locally first:
 
 ```bash
 wgj validate --checksums data/earth/XXX
 wgj finalize --check data/earth/XXX
 wgj index --check
+wgj readme --check
 wgj manifest data/earth/XXX && git diff --quiet -- data/earth/XXX/manifest.json
 ```
 
-`just check-data` runs the same four over the whole tree. Everything else
+`just check-data` runs the same five over the whole tree. Everything else
 needs a human.
 
 ## Licensing
@@ -99,6 +100,8 @@ needs a human.
       `parts[].features` sum to the level's `features`
 - [ ] **CI** — `bytes` and `sha256` of every file match (`--checksums`)
 - [ ] **CI** — `data/index.json` was regenerated (`wgj index --check`)
+- [ ] **CI** — the READMEs' country tables were regenerated
+      (`wgj readme --check`)
 - [ ] **CI** — `notes`, if present, is a single line
 - [ ] `iso_a3`, `iso_a2` and `m49_region` match the registry
 - [ ] `datasets` regenerated with `wgj manifest`, not hand-edited

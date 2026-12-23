@@ -39,6 +39,8 @@ Every snippet below loads Chile's 16 regions from
     Or with the [Leaflet adapter](../libraries/leaflet.md), pinned to a data
     release, verified and fitted from the index:
 
+    These packages are [not on npm yet](../libraries/index.md).
+
     ```js
     import { createClient } from "geoworld";
     import { withLeaflet } from "geoworld-leaflet";
@@ -86,6 +88,8 @@ Every snippet below loads Chile's 16 regions from
 
     Or with the [MapLibre adapter](../libraries/maplibre.md), which also
     makes the stable feature `id` usable for `feature-state`:
+
+    These packages are [not on npm yet](../libraries/index.md).
 
     ```js
     import { createClient } from "geoworld";

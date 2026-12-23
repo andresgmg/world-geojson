@@ -5,6 +5,8 @@ ESM and CommonJS, zero dependencies. Runs wherever `fetch` and Web Crypto
 exist: Node ≥ 20, browsers, Deno, Bun, edge runtimes. The source lives in
 [`packages/js/geoworld`](https://github.com/andresgmg/world-geojson/tree/main/packages/js/geoworld).
 
+--8<-- "npm-soon.md"
+
 ```bash
 npm install geoworld
 ```

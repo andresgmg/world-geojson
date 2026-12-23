@@ -8,6 +8,8 @@ recibe por parámetro, nunca se importa, así que el mismo paquete funciona con
 Leaflet 2. El código vive en
 [`packages/js/geoworld-leaflet`](https://github.com/andresgmg/world-geojson/tree/main/packages/js/geoworld-leaflet).
 
+--8<-- "npm-soon.es.md"
+
 ```bash
 npm install geoworld geoworld-leaflet leaflet
 ```

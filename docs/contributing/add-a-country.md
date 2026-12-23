@@ -147,10 +147,12 @@ alone.
 
 ```bash
 wgj index
+wgj readme
 ```
 
 `data/index.json` embeds every manifest, so it changes whenever one does. CI
-fails if the committed index is stale. Commit it with the rest.
+fails if the committed index is stale. `wgj readme` rewrites the country
+tables of both READMEs from it. Commit them with the rest.
 
 ## 8. Validate
 
@@ -158,6 +160,7 @@ fails if the committed index is stale. Commit it with the rest.
 wgj validate --checksums data/earth/NZL
 wgj finalize --check data/earth/NZL
 wgj index --check
+wgj readme --check
 ```
 
 Zero errors before you open the PR — these are the checks CI runs, alongside
@@ -166,7 +169,7 @@ without a preview, coordinates beyond 6 decimals — do not fail CI but do get
 review comments.
 
 Steps 4 to 8 are also one command: `wgj all NZL` runs build, previews,
-manifest, index and validate in that order and stops at the first failure.
+manifest, index, readme and validate in that order and stops at the first failure.
 Use it for a re-run once the registry entry and the fetched sources are in
 place.
 

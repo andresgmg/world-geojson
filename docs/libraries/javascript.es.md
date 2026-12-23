@@ -5,6 +5,8 @@ CommonJS, cero dependencias. Corre donde existan `fetch` y Web Crypto: Node
 ≥ 20, navegadores, Deno, Bun, runtimes de borde. El código vive en
 [`packages/js/geoworld`](https://github.com/andresgmg/world-geojson/tree/main/packages/js/geoworld).
 
+--8<-- "npm-soon.es.md"
+
 ```bash
 npm install geoworld
 ```

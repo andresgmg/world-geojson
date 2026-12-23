@@ -6,6 +6,8 @@ helpers that put a level from the [JavaScript client](javascript.md) on a
 `maplibre-gl` (≥ 2) and `geoworld` are peers. The source lives in
 [`packages/js/geoworld-maplibre`](https://github.com/andresgmg/world-geojson/tree/main/packages/js/geoworld-maplibre).
 
+--8<-- "npm-soon.md"
+
 ```bash
 npm install geoworld geoworld-maplibre maplibre-gl
 ```

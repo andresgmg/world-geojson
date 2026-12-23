@@ -8,6 +8,8 @@ handed in, never imported, so the same package works with `window.L` from a
 The source lives in
 [`packages/js/geoworld-leaflet`](https://github.com/andresgmg/world-geojson/tree/main/packages/js/geoworld-leaflet).
 
+--8<-- "npm-soon.md"
+
 ```bash
 npm install geoworld geoworld-leaflet leaflet
 ```

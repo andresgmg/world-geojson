@@ -40,6 +40,8 @@ en todos.
     O con el [adaptador Leaflet](../libraries/leaflet.md), fijado a una
     release de datos, verificado y encuadrado desde el índice:
 
+    Estos paquetes [aún no están en npm](../libraries/index.md).
+
     ```js
     import { createClient } from "geoworld";
     import { withLeaflet } from "geoworld-leaflet";
@@ -87,6 +89,8 @@ en todos.
 
     O con el [adaptador MapLibre](../libraries/maplibre.md), que además hace
     utilizable el `id` estable de cada feature en `feature-state`:
+
+    Estos paquetes [aún no están en npm](../libraries/index.md).
 
     ```js
     import { createClient } from "geoworld";

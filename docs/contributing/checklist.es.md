@@ -4,17 +4,18 @@ Repásalo antes de abrir un PR. Los revisores usan la misma lista.
 
 Los puntos marcados **CI** se comprueban automáticamente en cada pull request
 que toca `data/`, `schemas/` o `pipeline/` — con `wgj validate --checksums`,
-`wgj finalize --check` y `wgj index --check`, más una regeneración con
+`wgj finalize --check`, `wgj index --check` y `wgj readme --check`, más una regeneración con
 `wgj manifest` que no debe dejar diferencias. Ejecútalos antes en local:
 
 ```bash
 wgj validate --checksums data/earth/XXX
 wgj finalize --check data/earth/XXX
 wgj index --check
+wgj readme --check
 wgj manifest data/earth/XXX && git diff --quiet -- data/earth/XXX/manifest.json
 ```
 
-`just check-data` ejecuta esas mismas cuatro sobre todo el árbol. Todo lo
+`just check-data` ejecuta esas mismas cinco sobre todo el árbol. Todo lo
 demás necesita una persona.
 
 ## Licencias
@@ -103,6 +104,8 @@ demás necesita una persona.
 - [ ] **CI** — los `bytes` y el `sha256` de cada archivo coinciden
       (`--checksums`)
 - [ ] **CI** — `data/index.json` se regeneró (`wgj index --check`)
+- [ ] **CI** — las tablas de países de los README se regeneraron
+      (`wgj readme --check`)
 - [ ] **CI** — `notes`, si existe, es una sola línea
 - [ ] `iso_a3`, `iso_a2` y `m49_region` coinciden con el registro
 - [ ] `datasets` regenerado con `wgj manifest`, no editado a mano
