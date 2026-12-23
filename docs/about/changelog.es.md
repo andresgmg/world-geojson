@@ -6,6 +6,84 @@ datos según [Versionado y estabilidad](versioning.md).
 
 ## Sin publicar
 
+### Corregido — municipios de Brasil en el estado equivocado
+
+- **61 de los 5.570 municipios de Brasil cambian de estado**: 58 fronterizos
+  estaban archivados en un vecino (Rifaina, de São Paulo, estaba en Minas
+  Gerais), y Raposa, Bombinhas y Fernando de Noronha en ninguno. Los estados son
+  ahora los del registro oficial del IBGE.
+- En esos 61 cambian el archivo de parte, `adm1ISO`, `parentISO`, `parentID` y
+  el `id` de la feature; los nombres y la geometría, no. **Si guardas alguno de
+  estos ids, actualízalo** con la tabla de abajo, donde todos empiezan por
+  `BRA:ADM2:`. Ningún id pasa a designar otro lugar.
+- `BRA/ADM2/unassigned.geojson` desaparece: ya no le queda nada que contener.
+- `parent_fixes.json` registra las correcciones y `wgj finalize` las aplica, así
+  que una reconstrucción las conserva.
+
+| Municipio | Id antiguo | Id nuevo |
+|---|---|---|
+| Amparo | `BR-PE.amparo` | `BR-PB.amparo` |
+| Antônio Prado de Minas | `BR-RJ.antonio-prado-de-minas` | `BR-MG.antonio-prado-de-minas` |
+| Araruna | `BR-RN.araruna` | `BR-PB.araruna` |
+| Belém do Brejo do Cruz | `BR-RN.belem-do-brejo-do-cruz` | `BR-PB.belem-do-brejo-do-cruz` |
+| Bom Jesus | `BR-CE.bom-jesus` | `BR-PB.bom-jesus` |
+| Bom Jesus do Itabapoana | `BR-ES.bom-jesus-do-itabapoana` | `BR-RJ.bom-jesus-do-itabapoana` |
+| Bom Sucesso | `BR-RN.bom-sucesso` | `BR-PB.bom-sucesso` |
+| Bombinhas | `unassigned.bombinhas` | `BR-SC.bombinhas` |
+| Brejinho | `BR-PB.brejinho` | `BR-PE.brejinho` |
+| Brejo dos Santos | `BR-RN.brejo-dos-santos` | `BR-PB.brejo-dos-santos` |
+| Caaporã | `BR-PE.caapora` | `BR-PB.caapora` |
+| Cachoeira dos Índios | `BR-CE.cachoeira-dos-indios` | `BR-PB.cachoeira-dos-indios` |
+| Camutanga | `BR-PB.camutanga` | `BR-PE.camutanga` |
+| Casinhas | `BR-PB.casinhas` | `BR-PE.casinhas` |
+| Comendador Levy Gasparian | `BR-MG.comendador-levy-gasparian` | `BR-RJ.comendador-levy-gasparian` |
+| Cássia dos Coqueiros | `BR-MG.cassia-dos-coqueiros` | `BR-SP.cassia-dos-coqueiros` |
+| Doutor Severiano | `BR-CE.doutor-severiano` | `BR-RN.doutor-severiano` |
+| Encanto | `BR-CE.encanto` | `BR-RN.encanto` |
+| Fernando de Noronha | `unassigned.fernando-de-noronha` | `BR-PE.fernando-de-noronha` |
+| Frei Martinho | `BR-RN.frei-martinho` | `BR-PB.frei-martinho` |
+| Ilha Grande | `BR-MA.ilha-grande` | `BR-PI.ilha-grande` |
+| Itapoá | `BR-PR.itapoa` | `BR-SC.itapoa` |
+| Jardim de Piranhas | `BR-PB.jardim-de-piranhas` | `BR-RN.jardim-de-piranhas` |
+| Jaçanã | `BR-PB.jacana` | `BR-RN.jacana` |
+| Jupiá | `BR-PR.jupia` | `BR-SC.jupia` |
+| Lupionópolis | `BR-SP.lupionopolis` | `BR-PR.lupionopolis` |
+| Macaparana | `BR-PB.macaparana` | `BR-PE.macaparana` |
+| Madeiro | `BR-MA.madeiro` | `BR-PI.madeiro` |
+| Mampituba | `BR-SC.mampituba` | `BR-RS.mampituba` |
+| Marcelino Ramos | `BR-SC.marcelino-ramos` | `BR-RS.marcelino-ramos` |
+| Mataraca | `BR-RN.mataraca` | `BR-PB.mataraca` |
+| Minador do Negrão | `BR-PE.minador-do-negrao` | `BR-AL.minador-do-negrao` |
+| Orobó | `BR-PB.orobo` | `BR-PE.orobo` |
+| Ouro Velho | `BR-PE.ouro-velho` | `BR-PB.ouro-velho` |
+| Pedra Bela | `BR-MG.pedra-bela` | `BR-SP.pedra-bela` |
+| Poço Dantas | `BR-RN.poco-dantas` | `BR-PB.poco-dantas` |
+| Quixaba | `BR-PB.quixaba` | `BR-PE.quixaba` |
+| Raposa | `unassigned.raposa` | `BR-MA.raposa` |
+| Rifaina | `BR-MG.rifaina` | `BR-SP.rifaina` |
+| Rio dos Índios | `BR-SC.rio-dos-indios` | `BR-RS.rio-dos-indios` |
+| Rodolfo Fernandes | `BR-CE.rodolfo-fernandes` | `BR-RN.rodolfo-fernandes` |
+| Santa Cruz da Baixa Verde | `BR-PB.santa-cruz-da-baixa-verde` | `BR-PE.santa-cruz-da-baixa-verde` |
+| Santa Terezinha | `BR-PB.santa-terezinha` | `BR-PE.santa-terezinha` |
+| Santana do Mundaú | `BR-PE.santana-do-mundau` | `BR-AL.santana-do-mundau` |
+| Santo Antônio da Alegria | `BR-MG.santo-antonio-da-alegria` | `BR-SP.santo-antonio-da-alegria` |
+| Santo Antônio do Jardim | `BR-MG.santo-antonio-do-jardim` | `BR-SP.santo-antonio-do-jardim` |
+| Solidão | `BR-PB.solidao` | `BR-PE.solidao` |
+| São Brás | `BR-SE.sao-bras` | `BR-AL.sao-bras` |
+| São Francisco do Oeste | `BR-CE.sao-francisco-do-oeste` | `BR-RN.sao-francisco-do-oeste` |
+| São José da Laje | `BR-PE.sao-jose-da-laje` | `BR-AL.sao-jose-da-laje` |
+| São Miguel | `BR-CE.sao-miguel` | `BR-RN.sao-miguel` |
+| São Vicente Férrer | `BR-PB.sao-vicente-ferrer` | `BR-PE.sao-vicente-ferrer` |
+| Tenório | `BR-RN.tenorio` | `BR-PB.tenorio` |
+| Tibau | `BR-CE.tibau` | `BR-RN.tibau` |
+| Torres | `BR-SC.torres` | `BR-RS.torres` |
+| Venha-Ver | `BR-CE.venha-ver` | `BR-RN.venha-ver` |
+| Vertente do Lério | `BR-PB.vertente-do-lerio` | `BR-PE.vertente-do-lerio` |
+| Várzea | `BR-RN.varzea` | `BR-PB.varzea` |
+| Zabelê | `BR-PE.zabele` | `BR-PB.zabele` |
+| Águas da Prata | `BR-MG.aguas-da-prata` | `BR-SP.aguas-da-prata` |
+| Águas de Lindóia | `BR-MG.aguas-de-lindoia` | `BR-SP.aguas-de-lindoia` |
+
 ### Añadido
 
 - Cada página de país del catálogo tiene título, descripción e introducción

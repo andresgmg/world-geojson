@@ -93,7 +93,7 @@ things to know:
   `{LEVEL}/unassigned.geojson` rather than being dropped, with
   `adm1ISO: "unassigned"` and no `parentID`, and the manifest records the
   count in `unassigned`. Today: ARG ADM2 (8 — the comunas of Buenos Aires
-  city, which the upstream ADM1 omits), BRA ADM2 (3), USA ADM2 (1) and FRA
+  city, which the upstream ADM1 omits), USA ADM2 (1) and FRA
   ADM5 (129 — the communes of the five overseas departments).
 
 The pipeline falls back to a slug of the ADM1 name if the upstream code is

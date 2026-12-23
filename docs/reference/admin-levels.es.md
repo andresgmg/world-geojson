@@ -136,7 +136,8 @@ Cuando se aportan varios niveles de un país:
   cada feature que tiene un nivel padre en el catálogo, y `adm1ISO` en cada
   feature por debajo de un ADM1. En los datos de geoBoundaries el padre se
   deriva por unión espacial de mayor solapamiento, porque la fuente no entrega
-  referencia al padre; las 12 unidades que no solapan con ningún padre se
+  referencia al padre; donde el registro oficial del país contradice la unión,
+  manda el registro (`parent_fixes.json`). Las unidades que no solapan con ningún padre se
   conservan con `adm1ISO: "unassigned"` y sin `parentID`. El CI comprueba que
   cada `parentID` resuelve — ver [Esquema de propiedades](schema.md).
 

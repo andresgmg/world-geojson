@@ -155,7 +155,8 @@ que cada feature lleve:
   `pipeline/src/wgj/tables/shapeiso_fixes.json`, y vaciado a `""` donde la
   fuente entregó su id opaco en vez de un código;
 - `adm1ISO`, `parentISO` y `parentID` — la jerarquía, derivada de las partes
-  partidas y del nivel superior;
+  partidas y del nivel superior, después de mover las features listadas en
+  `pipeline/src/wgj/tables/parent_fixes.json` a la parte de su padre real;
 - un `bbox` recalculado desde las coordenadas;
 
 y escribe el archivo en el formato canónico — una feature por línea,
@@ -163,17 +164,18 @@ separadores compactos, como máximo 6 decimales — de modo que ejecutarlo dos
 veces no cambia nada. Se niega a ejecutarse mientras dos features fueran a
 recibir el mismo `id`, y las nombra.
 
-Lo alimentan dos registros. Viven en el directorio `tables/` del paquete,
-junto a `countries.json`, y son los dos archivos que un contribuidor puede
+Lo alimentan cuatro registros. Viven en el directorio `tables/` del paquete,
+junto a `countries.json`, y son los archivos que un contribuidor puede
 tener que editar a mano:
 
 | Registro | Qué contiene |
 |---|---|
 | `pipeline/src/wgj/tables/shapeiso_fixes.json` | Correcciones a valores de `shapeISO` de origen, indexadas por ISO3, nivel y el `src_shape_id` de la feature (`"*"` señala todas las features de un nivel; el valor `""` vacía el código). Solo errores documentados de la fuente: el valor corregido es el código ISO 3166-2 de la unidad que nombra `shapeName`. Cuatro entradas hoy — `SU-SD` → `US-SD`, `MX-MEX` → `MX-CMX`, `EC-H` → `EC-X`, y los códigos ADM2 de Belice vaciados |
 | `pipeline/src/wgj/tables/name_fixes.json` | Correcciones a valores de `shapeName` de origen, señaladas de la misma forma. Solo errores documentados de la fuente: un nombre ausente, o uno que no es el de la unidad (Guangdong de China, «Guangzhou Province» en origen) |
-| `pipeline/src/wgj/tables/id_overrides.json` | Claves de `id` manuales, señaladas de la misma forma, con la parte posterior a `{ISO3}:{LEVEL}:` como valor. Para cuando la regla automática colisionaría o induciría a error. Vacío hoy |
+| `pipeline/src/wgj/tables/parent_fixes.json` | Correcciones al padre ADM1, señaladas de la misma forma, con la clave del padre como valor. Para una unidad que la unión por mayor solapamiento dejó en el vecino, o sin padre. Solo lo que dice el registro oficial del país: 61 municipios de Brasil, según el del IBGE |
+| `pipeline/src/wgj/tables/id_overrides.json` | Claves de `id` manuales, señaladas de la misma forma, con la parte posterior a `{ISO3}:{LEVEL}:` como valor. Para cuando la regla automática colisionaría o induciría a error, o para que un `id` publicado no cambie de dueño |
 
-No uses ninguno de los dos para inventar un código: una unidad sin código
+No uses ninguno de ellos para inventar un código: una unidad sin código
 ISO 3166-2 se queda con `shapeISO: ""` y recibe un `id` basado en el nombre.
 
 El paso también se ejecuta por sí solo, sobre datos ya commiteados:

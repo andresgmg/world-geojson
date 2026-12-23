@@ -152,24 +152,26 @@ them so that every feature carries:
   and cleared to `""` where the upstream shipped its opaque id instead of a
   code;
 - `adm1ISO`, `parentISO` and `parentID` — the hierarchy, derived from the
-  split parts and the level above;
+  split parts and the level above, after moving the features listed in
+  `pipeline/src/wgj/tables/parent_fixes.json` to their real parent's part;
 - a `bbox` recomputed from the coordinates;
 
 and writes the file in the canonical layout — one feature per line, compact
 separators, at most 6 decimals — so running it twice is a no-op. It refuses
 to run while two features would get the same `id`, and names them.
 
-Two registries feed it. They live in the package's `tables/` directory next
-to `countries.json`, and are the two files a contributor may need to edit by
+Four registries feed it. They live in the package's `tables/` directory next
+to `countries.json`, and are the files a contributor may need to edit by
 hand:
 
 | Registry | What goes in it |
 |---|---|
 | `pipeline/src/wgj/tables/shapeiso_fixes.json` | Corrections to upstream `shapeISO` values, keyed by ISO3, level and the feature's `src_shape_id` (`"*"` addresses every feature of a level; a value of `""` clears the code). Only documented upstream errors: the corrected value is the ISO 3166-2 code of the unit named in `shapeName`. Four entries today — `SU-SD` → `US-SD`, `MX-MEX` → `MX-CMX`, `EC-H` → `EC-X`, and Belize's ADM2 codes cleared |
 | `pipeline/src/wgj/tables/name_fixes.json` | Corrections to upstream `shapeName` values, addressed the same way. Only documented upstream errors: a missing name, or a name that is not the unit's (China's Guangdong, upstream "Guangzhou Province") |
-| `pipeline/src/wgj/tables/id_overrides.json` | Manual `id` keys, addressed the same way, the value being the part after `{ISO3}:{LEVEL}:`. For when the automatic rule would collide or mislead. Empty today |
+| `pipeline/src/wgj/tables/parent_fixes.json` | Corrections to the ADM1 parent, addressed the same way, the value being the parent's key. For a unit the largest-overlap join filed under a neighbour, or under none. Only what the country's official register says: 61 Brazilian municipalities, by IBGE's |
+| `pipeline/src/wgj/tables/id_overrides.json` | Manual `id` keys, addressed the same way, the value being the part after `{ISO3}:{LEVEL}:`. For when the automatic rule would collide or mislead, or to keep a published `id` from changing hands |
 
-Do not use either to invent a code: a unit without an ISO 3166-2 code keeps
+Do not use any of them to invent a code: a unit without an ISO 3166-2 code keeps
 `shapeISO: ""` and gets a name-based `id`.
 
 The step also runs on its own, over already-committed data:

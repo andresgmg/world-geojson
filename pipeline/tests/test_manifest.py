@@ -42,3 +42,19 @@ def test_path_key_is_platform_independent() -> None:
     names = ["unassigned.geojson", "US-WY.geojson", "US-AK.geojson"]
     ordered = sorted((Path("ADM2") / n for n in names), key=manifest.path_key)
     assert [p.name for p in ordered] == ["US-AK.geojson", "US-WY.geojson", "unassigned.geojson"]
+
+
+def test_unassigned_is_recounted_from_the_parts(data_copy: Path) -> None:
+    """A stale count must not outlive the part `wgj finalize` emptied."""
+    dom = data_copy / "earth" / "DOM"
+    prev = {ds["level"]: ds for ds in _manifest(dom)["datasets"]}
+    prev["ADM2"]["unassigned"] = 3
+    adm2 = {ds["level"]: ds for ds in manifest.build_datasets(dom, prev)}["ADM2"]
+    assert "unassigned" not in adm2
+
+    part, *_ = sorted((dom / "ADM2").glob("*.geojson"))
+    part.rename(part.with_name("unassigned.geojson"))
+    adm2 = {ds["level"]: ds for ds in manifest.build_datasets(dom, prev)}["ADM2"]
+    assert adm2["unassigned"] == next(
+        p["features"] for p in adm2["parts"] if p["code"] == "unassigned"
+    )

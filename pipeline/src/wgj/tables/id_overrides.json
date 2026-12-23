@@ -11,8 +11,19 @@
     "",
     "EGY ADM2: geoBoundaries has two units named 'Suhag' and a third named",
     "'Suhag-2', so the automatic suffix would collide; the second 'Suhag' is",
-    "keyed 'suhag-3'."
+    "keyed 'suhag-3'.",
+    "",
+    "BRA ADM2: Quixaba (PB) and Várzea (RN) were published with a '-2' suffix while",
+    "a namesake from the next state was filed beside them. parent_fixes.json moved",
+    "the namesakes out; the suffix stays, so that an id already in use does not",
+    "come to mean another municipality."
   ],
+  "BRA": {
+    "ADM2": {
+      "56859067B6462044474109": "BR-PB.quixaba-2",
+      "56859067B38668332786629": "BR-RN.varzea-2"
+    }
+  },
   "EGY": {
     "ADM2": {
       "37247803B47370411243252": "suhag-3"
