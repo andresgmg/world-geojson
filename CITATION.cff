@@ -16,8 +16,8 @@ authors:
   - given-names: Andrés
     family-names: Márquez
     alias: andresgmg
-repository-code: https://github.com/andresgmg/World-GeoJSON
-url: https://andresgmg.github.io/World-GeoJSON/
+repository-code: https://github.com/andresgmg/world-geojson
+url: https://andresgmg.github.io/world-geojson/
 license: MIT
 version: 1.4.0
 date-released: 2026-12-02

@@ -7,6 +7,8 @@ Two thin clients, one API, one name: **`geoworld`** on
 downloads the files you ask for, caches them and verifies their `sha256`
 against the index.
 
+--8<-- "npm-soon.md"
+
 === "Python"
 
     ```bash

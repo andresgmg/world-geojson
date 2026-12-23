@@ -29,11 +29,11 @@ dependencies = []
 geopandas = ["geopandas>=0.14"]
 
 [project.urls]
-Homepage = "https://andresgmg.github.io/World-GeoJSON/libraries/python/"
-Documentation = "https://andresgmg.github.io/World-GeoJSON/libraries/python/"
-Repository = "https://github.com/andresgmg/World-GeoJSON"
-Changelog = "https://github.com/andresgmg/World-GeoJSON/blob/main/CHANGELOG.md"
-Data = "https://github.com/andresgmg/World-GeoJSON/releases"
+Homepage = "https://andresgmg.github.io/world-geojson/libraries/python/"
+Documentation = "https://andresgmg.github.io/world-geojson/libraries/python/"
+Repository = "https://github.com/andresgmg/world-geojson"
+Changelog = "https://github.com/andresgmg/world-geojson/blob/main/CHANGELOG.md"
+Data = "https://github.com/andresgmg/world-geojson/releases"
 
 [tool.hatch.version]
 path = "src/geoworld/client.py"

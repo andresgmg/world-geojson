@@ -18,7 +18,7 @@ construido ya lleva sus ids, su jerarquía y su formato canónico antes de que
 se recorten los previews — y los previews llevan esos mismos ids.
 
 Con las fuentes ya descargadas, `wgj all ARG` ejecuta los pasos 2 a 6 —
-build, previews, manifiesto, índice, validación — para los países que
+build, previews, manifiesto, índice, README, validación — para los países que
 indiques, y se detiene en el primer fallo. Cada subcomando tiene `--help`, y
 `python -m wgj …` es lo mismo que `wgj …`.
 
@@ -248,6 +248,15 @@ en un manifiesto debe ir seguido de esto, porque el índice los incrusta tal
 cual; el CI comprueba que el índice commiteado está al día. Ver
 [Índice global y esquemas](../reference/index-json.md).
 
+```bash
+wgj readme             # las tablas de países de README.md y README.es.md
+wgj readme --check     # CI: sale con 1 si alguno está desactualizado
+```
+
+Las tablas de países de los README salen del índice, así que van después de
+él. Su imagen de cabecera también, pero nada la comprueba: `wgj hero` vuelve a
+dibujar `docs/assets/images/hero-*.svg` cuando cambia el aspecto de los datos.
+
 ## 6. Valida
 
 ```bash
@@ -270,11 +279,12 @@ debajo de 50 MB, y con `--checksums` cada recuento de bytes y SHA-256
 coincidiendo con el manifiesto. Las coordenadas con más de 6 decimales son un
 aviso.
 
-El CI ejecuta tres comprobaciones más junto a esta —
-`wgj finalize --check data/earth/*/`, `wgj index --check`, y
+El CI ejecuta cuatro comprobaciones más junto a esta —
+`wgj finalize --check data/earth/*/`, `wgj index --check`,
+`wgj readme --check`, y
 `wgj manifest data/earth/*/` seguido de `git diff --quiet` para asegurarse de
 que los manifiestos commiteados coinciden con una regeneración limpia.
-`just check-data` ejecuta las cuatro. El
+`just check-data` ejecuta las cinco. El
 [Checklist de revisión](checklist.md) dice qué está automatizado y qué
 necesita ojos.
 

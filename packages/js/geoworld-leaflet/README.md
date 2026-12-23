@@ -2,7 +2,7 @@
 
 [Leaflet](https://leafletjs.com/) helpers for
 [`geoworld`](https://www.npmjs.com/package/geoworld), the client for
-[World GeoJSON](https://github.com/andresgmg/World-GeoJSON) administrative
+[World GeoJSON](https://github.com/andresgmg/world-geojson) administrative
 boundaries. Zero runtime dependencies: Leaflet is handed in, never imported,
 so it works with `window.L` from a `<script>` tag as well as with a bundler.
 
@@ -34,4 +34,4 @@ regions.remove();                                           // a plain L.GeoJSON
 - `collection(client, iso3, level, { part?, preview? })` fetches a level,
   concatenating the parts of a level that has no combined file.
 
-Full guide: <https://andresgmg.github.io/World-GeoJSON/libraries/leaflet/>.
+Full guide: <https://andresgmg.github.io/world-geojson/libraries/leaflet/>.

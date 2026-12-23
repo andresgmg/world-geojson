@@ -92,19 +92,19 @@ referencia de git desde la que lo descargaste.
 === "Última versión (`main`)"
 
     ```
-    https://raw.githubusercontent.com/andresgmg/World-GeoJSON/main/data/index.json
+    https://raw.githubusercontent.com/andresgmg/world-geojson/main/data/index.json
     ```
 
 === "Fijado"
 
     ```
-    https://raw.githubusercontent.com/andresgmg/World-GeoJSON/v1.4.0/data/index.json
+    https://raw.githubusercontent.com/andresgmg/world-geojson/v1.4.0/data/index.json
     ```
 
     `v1.4.0` es la release de datos más reciente. Cada release etiquetada
     adjunta además `index.json` como asset de la Release, junto a los zips por
     país y un `SHA256SUMS`:
-    <https://github.com/andresgmg/World-GeoJSON/releases/tag/v1.4.0>. Ver
+    <https://github.com/andresgmg/world-geojson/releases/tag/v1.4.0>. Ver
     [Descarga y CDN](../get-started/download.md#assets-de-la-release).
 
 El `path` de cada dataset es relativo al repositorio, así que `base + path` es
@@ -114,7 +114,7 @@ los territorios que publican divisiones de primer nivel:
 === "JavaScript"
 
     ```js
-    const base = "https://raw.githubusercontent.com/andresgmg/World-GeoJSON/main/";
+    const base = "https://raw.githubusercontent.com/andresgmg/world-geojson/main/";
     const index = await fetch(`${base}data/index.json`).then((r) => r.json());
 
     for (const c of index.countries) {
@@ -131,7 +131,7 @@ los territorios que publican divisiones de primer nivel:
     import json
     import urllib.request
 
-    BASE = "https://raw.githubusercontent.com/andresgmg/World-GeoJSON/main/"
+    BASE = "https://raw.githubusercontent.com/andresgmg/world-geojson/main/"
 
     with urllib.request.urlopen(BASE + "data/index.json") as fh:
         index = json.load(fh)
@@ -155,11 +155,11 @@ en línea:
 
 | Archivo | `$id` | Qué valida |
 |---|---|---|
-| `manifest.schema.json` | <https://andresgmg.github.io/World-GeoJSON/schemas/manifest.schema.json> | Cada `data/{body}/{ISO3}/manifest.json` — identidad, procedencia y una entrada por nivel. Su enum `license` **es** la lista blanca de licencias |
-| `index.schema.json` | <https://andresgmg.github.io/World-GeoJSON/schemas/index.schema.json> | `data/index.json`, esta página |
-| `feature.schema.json` | <https://andresgmg.github.io/World-GeoJSON/schemas/feature.schema.json> | Una Feature de un archivo a resolución completa: `type`, el `id` obligatorio, `properties`, una geometría poligonal |
-| `feature-properties.schema.json` | <https://andresgmg.github.io/World-GeoJSON/schemas/feature-properties.schema.json> | El objeto `properties` de una feature — el [contrato](properties.md); no se admite ninguna clave fuera de él |
-| `countries.schema.json` | <https://andresgmg.github.io/World-GeoJSON/schemas/countries.schema.json> | `pipeline/src/wgj/tables/countries.json`, el registro que lee el pipeline |
+| `manifest.schema.json` | <https://andresgmg.github.io/world-geojson/schemas/manifest.schema.json> | Cada `data/{body}/{ISO3}/manifest.json` — identidad, procedencia y una entrada por nivel. Su enum `license` **es** la lista blanca de licencias |
+| `index.schema.json` | <https://andresgmg.github.io/world-geojson/schemas/index.schema.json> | `data/index.json`, esta página |
+| `feature.schema.json` | <https://andresgmg.github.io/world-geojson/schemas/feature.schema.json> | Una Feature de un archivo a resolución completa: `type`, el `id` obligatorio, `properties`, una geometría poligonal |
+| `feature-properties.schema.json` | <https://andresgmg.github.io/world-geojson/schemas/feature-properties.schema.json> | El objeto `properties` de una feature — el [contrato](properties.md); no se admite ninguna clave fuera de él |
+| `countries.schema.json` | <https://andresgmg.github.io/world-geojson/schemas/countries.schema.json> | `pipeline/src/wgj/tables/countries.json`, el registro que lee el pipeline |
 
 `wgj validate` aplica los cinco en el CI: cada manifiesto, el
 índice, el registro y cada feature de cada archivo a resolución completa. Los

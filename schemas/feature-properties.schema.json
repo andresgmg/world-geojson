@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://andresgmg.github.io/World-GeoJSON/schemas/feature-properties.schema.json",
+  "$id": "https://andresgmg.github.io/world-geojson/schemas/feature-properties.schema.json",
   "title": "World GeoJSON feature properties",
   "description": "The `properties` object of every feature in a full-resolution file under data/. See docs/reference/properties.md. Previews carry a subset (shapeName, shapeISO, shapeType) and are not covered.",
   "type": "object",

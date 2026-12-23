@@ -413,7 +413,7 @@ Registrados, no escondidos.
 
 ## Contribuir a la hoja de ruta
 
-[Abre un issue.](https://github.com/andresgmg/World-GeoJSON/issues) Los países
+[Abre un issue.](https://github.com/andresgmg/world-geojson/issues) Los países
 donde tengas conocimiento local de cuál es la fuente abierta autoritativa son
 especialmente útiles — encontrar una fuente legalmente utilizable es de forma
 consistente la parte más difícil.

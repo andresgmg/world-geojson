@@ -12,8 +12,8 @@ and 343 communes, converted from the Biblioteca del Congreso Nacional's
 shapefile set. Its entire documentation was a two-line README.
 
 That was fine for two files. It does not survive contact with two hundred
-countries. The repository was renamed **World-GeoJSON** to reflect the wider
-goal, and the current work is putting the conventions, tooling and
+countries. The repository was renamed World-GeoJSON — today
+**world-geojson**, all lowercase — to reflect the wider goal, and the current work is putting the conventions, tooling and
 documentation in place *before* the data grows — so that everything added
 afterwards arrives in a consistent shape, rather than being retrofitted later.
 

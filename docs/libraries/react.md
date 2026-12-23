@@ -3,7 +3,9 @@
 `geoworld-react` on [npm](https://www.npmjs.com/package/geoworld-react): a
 provider and hooks over the [JavaScript client](javascript.md). Zero runtime
 dependencies; `react` (≥ 18) and `geoworld` are peers. The source lives in
-[`packages/js/geoworld-react`](https://github.com/andresgmg/World-GeoJSON/tree/main/packages/js/geoworld-react).
+[`packages/js/geoworld-react`](https://github.com/andresgmg/world-geojson/tree/main/packages/js/geoworld-react).
+
+--8<-- "npm-soon.md"
 
 ```bash
 npm install geoworld geoworld-react
@@ -89,7 +91,7 @@ is what lets a list in React and a layer on the map refer to the same unit.
 
 ## Example
 
-[`examples/react.html`](https://github.com/andresgmg/World-GeoJSON/blob/main/examples/react.html)
+[`examples/react.html`](https://github.com/andresgmg/world-geojson/blob/main/examples/react.html)
 runs the hooks with React from a CDN and no build step: a territory and level
 picker, the feature list, and `useChildren` on click. `just examples` serves
 it.

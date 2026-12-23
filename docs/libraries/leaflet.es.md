@@ -6,7 +6,9 @@ helpers que ponen un nivel del [cliente JavaScript](javascript.md) en un mapa
 recibe por parámetro, nunca se importa, así que el mismo paquete funciona con
 `window.L` de una etiqueta `<script>`, con un bundler y, cuando llegue, con
 Leaflet 2. El código vive en
-[`packages/js/geoworld-leaflet`](https://github.com/andresgmg/World-GeoJSON/tree/main/packages/js/geoworld-leaflet).
+[`packages/js/geoworld-leaflet`](https://github.com/andresgmg/world-geojson/tree/main/packages/js/geoworld-leaflet).
+
+--8<-- "npm-soon.es.md"
 
 ```bash
 npm install geoworld geoworld-leaflet leaflet
@@ -79,7 +81,7 @@ que el adaptador, para usarlo con tus propias opciones de `L.GeoJSON`.
 
 ## Ejemplo
 
-[`examples/leaflet.html`](https://github.com/andresgmg/World-GeoJSON/blob/main/examples/leaflet.html)
+[`examples/leaflet.html`](https://github.com/andresgmg/world-geojson/blob/main/examples/leaflet.html)
 es una página completa con Leaflet desde una etiqueta script, selector de
 territorio y nivel, tooltips y estilo al pasar el ratón. `just examples` la
 sirve.

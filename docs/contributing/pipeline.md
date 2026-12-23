@@ -17,7 +17,7 @@ already carries its ids, hierarchy and canonical layout before the previews
 are cut from it — and the previews carry those ids too.
 
 Once the sources are fetched, `wgj all ARG` runs steps 2 to 6 — build,
-previews, manifest, index, validate — for the countries you name, stopping at
+previews, manifest, index, readme, validate — for the countries you name, stopping at
 the first failure. Every subcommand has `--help`, and `python -m wgj …` is
 the same thing as `wgj …`.
 
@@ -242,6 +242,15 @@ be followed by this, because the index embeds them verbatim; CI checks that
 the committed index is current. See
 [Global index & schemas](../reference/index-json.md).
 
+```bash
+wgj readme             # the country tables of README.md and README.es.md
+wgj readme --check     # CI: exit 1 if either is stale
+```
+
+The READMEs' country tables come from the index, so they follow it. Their
+header image does too, but nothing checks it: `wgj hero` redraws
+`docs/assets/images/hero-*.svg` when the look of the data changes.
+
 ## 6. Validate
 
 ```bash
@@ -262,10 +271,10 @@ file, every `parentID` resolving to a feature in the country, the in-file
 50 MB, and with `--checksums` every byte count and SHA-256 matching the
 manifest. Coordinates beyond 6 decimals are a warning.
 
-CI runs three more checks beside it — `wgj finalize --check data/earth/*/`,
-`wgj index --check`, and `wgj manifest data/earth/*/` followed by
+CI runs four more checks beside it — `wgj finalize --check data/earth/*/`,
+`wgj index --check`, `wgj readme --check`, and `wgj manifest data/earth/*/` followed by
 `git diff --quiet` to make sure the committed manifests match a fresh
-regeneration. `just check-data` runs all four. The
+regeneration. `just check-data` runs all five. The
 [Review checklist](checklist.md) says which items are automated and which
 need eyes.
 

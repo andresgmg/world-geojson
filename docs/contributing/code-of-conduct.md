@@ -64,7 +64,7 @@ will be locked.
 
 Instances of abusive, harassing or otherwise unacceptable behaviour may be
 reported to the maintainers by
-[opening an issue](https://github.com/andresgmg/World-GeoJSON/issues) or
+[opening an issue](https://github.com/andresgmg/world-geojson/issues) or
 contacting them privately. All complaints will be reviewed and investigated
 promptly and fairly.
 

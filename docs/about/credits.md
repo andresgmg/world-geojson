@@ -67,7 +67,7 @@ them.
 Maintained by Andres Marquez ([@andresgmg](https://github.com/andresgmg)).
 
 See the
-[contributors list](https://github.com/andresgmg/World-GeoJSON/graphs/contributors)
+[contributors list](https://github.com/andresgmg/world-geojson/graphs/contributors)
 on GitHub. If you have contributed and are not listed correctly, please open an
 issue.
 

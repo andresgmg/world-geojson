@@ -7,6 +7,8 @@ on:
       - "data/**"
       - "schemas/**"
       - "pipeline/**"
+      - "README.md"
+      - "README.es.md"
       - "requirements-dev.txt"
       - ".github/workflows/validate-data.yml"
   pull_request:
@@ -51,6 +53,9 @@ jobs:
 
       - name: Check data/index.json is up to date
         run: wgj index --check
+
+      - name: Check the READMEs' country tables are up to date
+        run: wgj readme --check
 
       - name: Check manifests are up to date
         run: |

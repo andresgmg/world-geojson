@@ -9,7 +9,7 @@ from typing import Any
 from wgj.licensing import ALLOWED
 from wgj.paths import SCHEMAS
 
-BASE = "https://andresgmg.github.io/World-GeoJSON/schemas/"
+BASE = "https://andresgmg.github.io/world-geojson/schemas/"
 
 
 @cache

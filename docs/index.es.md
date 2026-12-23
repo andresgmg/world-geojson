@@ -41,7 +41,7 @@ en medio: pides una URL y tienes los límites.
 
 ```js
 const url =
-  "https://raw.githubusercontent.com/andresgmg/World-GeoJSON/main/data/earth/CHL/CHL_ADM1.geojson";
+  "https://raw.githubusercontent.com/andresgmg/world-geojson/main/data/earth/CHL/CHL_ADM1.geojson";
 
 const regiones = await fetch(url).then((r) => r.json());
 console.log(regiones.features.length); // 16

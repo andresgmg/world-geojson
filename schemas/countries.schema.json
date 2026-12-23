@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://andresgmg.github.io/World-GeoJSON/schemas/countries.schema.json",
+  "$id": "https://andresgmg.github.io/world-geojson/schemas/countries.schema.json",
   "title": "World GeoJSON country registry",
   "description": "pipeline/src/wgj/tables/countries.json — the curated table of territories the pipeline knows: identity, upstream source, which level is the municipal tier and which intermediate levels are built.",
   "type": "object",

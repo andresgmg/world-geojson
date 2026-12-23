@@ -2,7 +2,7 @@
 
 [MapLibre GL JS](https://maplibre.org/) helpers for
 [`geoworld`](https://www.npmjs.com/package/geoworld), the client for
-[World GeoJSON](https://github.com/andresgmg/World-GeoJSON) administrative
+[World GeoJSON](https://github.com/andresgmg/world-geojson) administrative
 boundaries. Zero runtime dependencies: `maplibre-gl` and `geoworld` are peers.
 
 ```bash
@@ -36,4 +36,4 @@ regions.remove();                             // layers, then the source
   (`client.bbox(iso3, level)`), no download needed.
 - `setFeatureState(map, source, id, state)` / `clearFeatureState(map, source, id?, key?)`.
 
-Full guide: <https://andresgmg.github.io/World-GeoJSON/libraries/maplibre/>.
+Full guide: <https://andresgmg.github.io/world-geojson/libraries/maplibre/>.

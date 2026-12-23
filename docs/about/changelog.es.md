@@ -6,8 +6,36 @@ datos según [Versionado y estabilidad](versioning.md).
 
 ## Sin publicar
 
+### Añadido
+
+- Cada página de país del catálogo tiene título, descripción e introducción
+  propios, con los nombres locales de sus niveles («GeoJSON de Chile:
+  regiones, provincias y comunas»), y una versión completa en español, notas
+  incluidas.
+- Un README nuevo: un mapa dibujado con los datos, enlaces de descarga de cada
+  país y nivel por continente, y el texto en español en su propio
+  `README.es.md`.
+- `wgj readme` escribe las tablas de países de los README a partir de
+  `data/index.json` (el CI las comprueba con `--check`), y `wgj hero` dibuja su
+  imagen de cabecera.
+
+### Corregido
+
+- Los mapas de las páginas del catálogo en español no cargaban: pedían unas
+  previews que solo se publican junto a las páginas en inglés.
+- La navegación del catálogo ignoraba el orden y las etiquetas generadas, así
+  que las regiones se leían «South eastern asia». Ahora los usa, en los dos
+  idiomas.
+- La documentación presentaba los paquetes de JavaScript como publicados en
+  npm. Aún no lo están, y las páginas ahora lo dicen.
+
 ### Cambiado
 
+- El repositorio es ahora `andresgmg/world-geojson`, todo en minúsculas.
+  GitHub y `raw.githubusercontent.com` no distinguen mayúsculas, así que los
+  enlaces existentes ahí siguen funcionando. El sitio de documentación pasó a
+  `https://andresgmg.github.io/world-geojson/`, y con él el `$id` de los JSON
+  Schemas: actualiza cualquier URL de esquema que uses.
 - Los clientes `geoworld` (Python y JavaScript) usan por defecto los datos
   `1.4.0`, y su tipo `Terms` incluye `adm3` y `adm4`. Llega con las próximas
   etiquetas `python-v*` y `js-v*`; hasta entonces, pasa `version="1.4.0"` /
@@ -365,7 +393,7 @@ de ingeniería, América, el pipeline y el sitio de documentación.
   `scripts/build_index.py`.
 - **JSON Schemas** en `schemas/` (borrador 2020-12) para el manifiesto, el
   índice, una feature, sus propiedades y el registro de países, publicados en
-  `https://andresgmg.github.io/World-GeoJSON/schemas/`. La lista blanca de
+  `https://andresgmg.github.io/world-geojson/schemas/`. La lista blanca de
   licencias es ahora el enum `license` del esquema del manifiesto, y
   `fetch_sources.py` mapea el texto de licencia de origen a los mismos ids.
 - **`scripts/finalize_geojson.py`**, el paso del pipeline que escribe los

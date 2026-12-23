@@ -3,7 +3,9 @@
 `geoworld` en [npm](https://www.npmjs.com/package/geoworld). TypeScript, ESM y
 CommonJS, cero dependencias. Corre donde existan `fetch` y Web Crypto: Node
 ≥ 20, navegadores, Deno, Bun, runtimes de borde. El código vive en
-[`packages/js/geoworld`](https://github.com/andresgmg/World-GeoJSON/tree/main/packages/js/geoworld).
+[`packages/js/geoworld`](https://github.com/andresgmg/world-geojson/tree/main/packages/js/geoworld).
+
+--8<-- "npm-soon.es.md"
 
 ```bash
 npm install geoworld
@@ -20,7 +22,7 @@ const world = createClient({ version: "1.4.0" });
 | Opción | Por defecto | Significado |
 |---|---|---|
 | `version` | `"1.4.0"` (`DEFAULT_DATA_VERSION`) | Una etiqueta de release de datos sin la `v`, o `"main"` |
-| `baseUrl` | `https://raw.githubusercontent.com/andresgmg/World-GeoJSON/v{version}` | Cualquier host estático con la disposición del repositorio |
+| `baseUrl` | `https://raw.githubusercontent.com/andresgmg/world-geojson/v{version}` | Cualquier host estático con la disposición del repositorio |
 | `fetch` | `globalThis.fetch` | Tu propio `fetch` (un proxy, un doble de pruebas, un limitador) |
 | `cache` | `"memory"` | `"memory"`, `"none"`, o un almacén `CacheLike` que persiste los bytes |
 | `verify` | `true` | Hashea cada descarga y cada lectura de caché contra el índice |
@@ -163,7 +165,7 @@ un directorio servido en local o un `world-geojson-v1.4.0-all.zip`
 descomprimido de los [assets de la release](../get-started/download.md).
 
 ```ts
-createClient({ version: "1.4.0", baseUrl: "https://cdn.jsdelivr.net/gh/andresgmg/World-GeoJSON@v1.4.0" });
+createClient({ version: "1.4.0", baseUrl: "https://cdn.jsdelivr.net/gh/andresgmg/world-geojson@v1.4.0" });
 createClient({ version: "1.4.0", baseUrl: "http://localhost:8080/world-geojson" });
 ```
 

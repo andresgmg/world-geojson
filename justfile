@@ -68,11 +68,20 @@ manifest +DIRS:
 index:
     wgj index
 
-# Everything CI checks about committed data: validation, finalize, index and manifest freshness.
+# Regenerate the country tables of README.md and README.es.md.
+readme:
+    wgj readme
+
+# Redraw the READMEs' header image from the data.
+hero:
+    wgj hero
+
+# Everything CI checks about committed data: validation, finalize, index, README and manifest freshness.
 check-data:
     wgj validate --checksums
     wgj finalize --check data/earth/*/
     wgj index --check
+    wgj readme --check
     wgj manifest data/earth/*/
     git diff --quiet -- 'data/**/manifest.json'
 

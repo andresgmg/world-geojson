@@ -10,6 +10,12 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
 
-from wgj.catalog import on_config, on_files, on_page_markdown
+from mkdocs.plugins import event_priority
+
+from wgj.catalog import on_config, on_page_markdown
+from wgj.catalog import on_files as _on_files
+
+# After literate-nav, which reads catalog/SUMMARY.md at priority -100.
+on_files = event_priority(-200)(_on_files)
 
 __all__ = ["on_config", "on_files", "on_page_markdown"]

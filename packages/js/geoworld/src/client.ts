@@ -36,7 +36,7 @@ export const SUPPORTED_SCHEMA_VERSION = 1;
 export const DEFAULT_DATA_VERSION = "1.4.0";
 
 /** Files are read from `${DEFAULT_BASE_URL}/v${version}/${path}` unless `baseUrl` is given. */
-export const DEFAULT_BASE_URL = "https://raw.githubusercontent.com/andresgmg/World-GeoJSON";
+export const DEFAULT_BASE_URL = "https://raw.githubusercontent.com/andresgmg/world-geojson";
 
 export const INDEX_PATH = "data/index.json";
 

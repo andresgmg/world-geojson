@@ -9,8 +9,8 @@ Sin configuración local.
 ## Levantar el sitio localmente
 
 ```powershell
-git clone https://github.com/andresgmg/World-GeoJSON.git
-cd World-GeoJSON
+git clone https://github.com/andresgmg/world-geojson.git
+cd world-geojson
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-docs.txt
 .\.venv\Scripts\python.exe -m mkdocs serve
@@ -106,8 +106,12 @@ traducir parcialmente está bien. Traducir una página significa añadir el
 archivo hermano `.es.md`; las etiquetas de navegación se traducen en
 `mkdocs.yml`, bajo `nav_translations`.
 
-Las páginas de catálogo generadas están solo en inglés por ahora — son
-mayormente tablas, números y URLs.
+Las páginas de catálogo generadas salen en los dos idiomas. Sus frases viven
+en `pipeline/src/wgj/l10n.py`, los nombres locales de los niveles en
+`pipeline/src/wgj/tables/countries.json` (plurales en `term_plurals.json`) y el
+texto en español de las `notes` de cada manifiesto en `notes_es.json`. Una nota
+sin traducción o con la traducción desactualizada se muestra en inglés, y
+falla un test.
 
 ## Estilo
 

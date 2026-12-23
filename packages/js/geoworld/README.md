@@ -1,7 +1,7 @@
 # geoworld
 
 A thin JavaScript/TypeScript client for
-[World GeoJSON](https://github.com/andresgmg/World-GeoJSON): open, versioned
+[World GeoJSON](https://github.com/andresgmg/world-geojson): open, versioned
 administrative boundaries (countries, first-level divisions, municipalities)
 as GeoJSON.
 
@@ -49,12 +49,12 @@ state by it.
 
 ## Where the files come from
 
-By default `https://raw.githubusercontent.com/andresgmg/World-GeoJSON/v{version}/`.
+By default `https://raw.githubusercontent.com/andresgmg/world-geojson/v{version}/`.
 Pass `baseUrl` to read from any static host with the same layout, and `fetch`
 to supply your own implementation:
 
 ```ts
-createClient({ version: "1.4.0", baseUrl: "https://cdn.jsdelivr.net/gh/andresgmg/World-GeoJSON@v1.4.0" });
+createClient({ version: "1.4.0", baseUrl: "https://cdn.jsdelivr.net/gh/andresgmg/world-geojson@v1.4.0" });
 ```
 
 ## Caching
@@ -79,9 +79,9 @@ the library declares the data schema it understands
 
 ## Documentation
 
-- [Library guide](https://andresgmg.github.io/World-GeoJSON/libraries/javascript/)
-- [Data reference](https://andresgmg.github.io/World-GeoJSON/reference/) — properties, levels, the index
-- [Licensing](https://andresgmg.github.io/World-GeoJSON/about/license/) — the code is MIT; each dataset carries its own permissive licence, listed in the index
+- [Library guide](https://andresgmg.github.io/world-geojson/libraries/javascript/)
+- [Data reference](https://andresgmg.github.io/world-geojson/reference/) — properties, levels, the index
+- [Licensing](https://andresgmg.github.io/world-geojson/about/license/) — the code is MIT; each dataset carries its own permissive licence, listed in the index
 
 On a map or in React, [`geoworld-maplibre`](https://www.npmjs.com/package/geoworld-maplibre),
 [`geoworld-leaflet`](https://www.npmjs.com/package/geoworld-leaflet) and

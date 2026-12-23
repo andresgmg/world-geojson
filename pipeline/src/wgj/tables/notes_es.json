@@ -1,0 +1,695 @@
+{
+  "$comment": [
+    "Spanish text of each manifest's `notes`, for the Spanish catalog pages.",
+    "`en` repeats the note it translates: when the manifest's note changes, the",
+    "page falls back to English and a test fails until `es` is updated too."
+  ],
+  "AGO": {
+    "en": "Provinces (18) and municipalities predate the 2024 reform, which created 21 provinces and 326 municipalities.",
+    "es": "Las provincias (18) y los municipios son anteriores a la reforma de 2024, que creó 21 provincias y 326 municipios."
+  },
+  "ALA": {
+    "en": "Autonomous region of Finland. Natural Earth draws it as its own unit; geoBoundaries has no Åland dataset.",
+    "es": "Región autónoma de Finlandia. Natural Earth la dibuja como unidad propia; geoBoundaries no tiene un dataset de Åland."
+  },
+  "ALB": {
+    "en": "The 61 municipalities of the 2015 reform are not in geoBoundaries; only the counties are published.",
+    "es": "Los 61 municipios de la reforma de 2015 no están en geoBoundaries; solo se publican los condados."
+  },
+  "ARE": {
+    "en": "geoBoundaries' emirates are copyleft (ODbL); only the Natural Earth outline is published.",
+    "es": "Los emiratos de geoBoundaries son copyleft (ODbL); solo se publica el contorno de Natural Earth."
+  },
+  "ARM": {
+    "en": "Unit count of the communities (39) not yet checked against the post-2016 consolidation.",
+    "es": "El número de comunidades (39) aún no se ha contrastado con la consolidación posterior a 2016."
+  },
+  "ASM": {
+    "en": "An unincorporated territory of the United States. geoBoundaries has its counties (ADM3) only, published without an ADM1 above them.",
+    "es": "Territorio no incorporado de los Estados Unidos. geoBoundaries solo tiene sus condados (ADM3), publicados sin un ADM1 por encima."
+  },
+  "ATF": {
+    "en": "Natural Earth's outline includes the Scattered Islands in the Indian Ocean (Glorioso, Juan de Nova, Bassas da India, Europa, Tromelin), claimed variously by Madagascar, Comoros and Mauritius. geoBoundaries has no dataset for it.",
+    "es": "El contorno de Natural Earth incluye las Islas Dispersas del océano Índico (Gloriosas, Juan de Nova, Bassas da India, Europa, Tromelin), reclamadas según el caso por Madagascar, Comoras y Mauricio. geoBoundaries no tiene un dataset para este territorio."
+  },
+  "AUS": {
+    "en": "Christmas Island, the Cocos (Keeling) Islands, Norfolk Island and Heard Island and McDonald Islands are territories of their own (CXR, CCK, NFK, HMD). Natural Earth draws the Coral Sea Islands and Ashmore and Cartier Islands as units of their own; they are not published.",
+    "es": "La Isla de Navidad, las Islas Cocos (Keeling), la Isla Norfolk y las Islas Heard y McDonald son territorios aparte (CXR, CCK, NFK, HMD). Natural Earth dibuja las Islas del Mar del Coral y las Islas Ashmore y Cartier como unidades propias; no se publican."
+  },
+  "AUT": {
+    "en": "geoBoundaries' subdivisions for Austria are copyleft (ODbL or CC-BY-SA, from OpenStreetMap); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Austria son copyleft (ODbL o CC-BY-SA, de OpenStreetMap); solo se publica el contorno de Natural Earth."
+  },
+  "AZE": {
+    "en": "geoBoundaries' subdivisions for Azerbaijan are copyleft (ODbL and CC-BY-SA); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Azerbaiyán son copyleft (ODbL y CC-BY-SA); solo se publica el contorno de Natural Earth."
+  },
+  "BDI": {
+    "en": "Provinces (18) and communes (119) predate the 2025 reform, which left 5 provinces and 42 communes.",
+    "es": "Las provincias (18) y las comunas (119) son anteriores a la reforma de 2025, que dejó 5 provincias y 42 comunas."
+  },
+  "BEL": {
+    "en": "Municipalities are a 2018 vintage (589, before the 2019 mergers that left 581).",
+    "es": "Los municipios son de 2018 (589, antes de las fusiones de 2019 que dejaron 581)."
+  },
+  "BFA": {
+    "en": "Regions (13) predate the 2025 reform, which created 17.",
+    "es": "Las regiones (13) son anteriores a la reforma de 2025, que creó 17."
+  },
+  "BGD": {
+    "en": "The 64 districts (ADM2) are an intermediate level; the unions (ADM4) are below the municipal tier.",
+    "es": "Los 64 distritos (ADM2) son un nivel intermedio; las uniones (ADM4) están por debajo del nivel municipal."
+  },
+  "BHR": {
+    "en": "geoBoundaries' governorates are copyleft (ODbL); only the Natural Earth outline is published.",
+    "es": "Las gobernaciones de geoBoundaries son copyleft (ODbL); solo se publica el contorno de Natural Earth."
+  },
+  "BHS": {
+    "en": "geoBoundaries ADM1 (32) and ADM2 (34) are near-identical; likely a duplicated tier.",
+    "es": "El ADM1 (32) y el ADM2 (34) de geoBoundaries son casi idénticos; probablemente un nivel duplicado."
+  },
+  "BWA": {
+    "en": "Districts (ADM1) are copyleft (CC-BY-SA) and not published, so the sub-districts have no ADM1 above them.",
+    "es": "Los distritos (ADM1) son copyleft (CC-BY-SA) y no se publican, así que los subdistritos no tienen un ADM1 por encima."
+  },
+  "CAF": {
+    "en": "Prefectures predate the 2020 reform that brought them to 20.",
+    "es": "Las prefecturas son anteriores a la reforma de 2020, que las llevó a 20."
+  },
+  "CHE": {
+    "en": "geoBoundaries' Swiss subdivisions come from swisstopo under its own licence, which is not on the allow-list; only the Natural Earth outline is published.",
+    "es": "Las subdivisiones suizas de geoBoundaries vienen de swisstopo con su propia licencia, que no está en la lista de licencias aceptadas; solo se publica el contorno de Natural Earth."
+  },
+  "CHN": {
+    "en": "geoBoundaries' ADM2 has 2,391 units, fewer than the roughly 2,850 county-level divisions; its vintage is unverified. Taiwan, Hong Kong and Macao are published as territories of their own (TWN, HKG, MAC). Natural Earth's default view draws Aksai Chin and the Paracel Islands inside China's outline. See Disputed boundaries.",
+    "es": "El ADM2 de geoBoundaries tiene 2.391 unidades, menos que las cerca de 2.850 divisiones de nivel de condado; su año no está verificado. Taiwán, Hong Kong y Macao se publican como territorios aparte (TWN, HKG, MAC). La vista por defecto de Natural Earth dibuja Aksai Chin y las Islas Paracel dentro del contorno de China. Ver Fronteras disputadas."
+  },
+  "CMR": {
+    "en": "Communes are copyleft (ODbL) and not published; the regions are.",
+    "es": "Las comunas son copyleft (ODbL) y no se publican; las regiones sí."
+  },
+  "COD": {
+    "en": "Provinces (ADM1) are copyleft (ODbL) and not published, so the territories have no ADM1 above them.",
+    "es": "Las provincias (ADM1) son copyleft (ODbL) y no se publican, así que los territorios no tienen un ADM1 por encima."
+  },
+  "COG": {
+    "en": "Departments (ADM1) are copyleft (ODbL) and not published, so the districts have no ADM1 above them.",
+    "es": "Los departamentos (ADM1) son copyleft (ODbL) y no se publican, así que los distritos no tienen un ADM1 por encima."
+  },
+  "COK": {
+    "en": "Self-governing in free association with New Zealand; geoBoundaries publishes ADM0 only.",
+    "es": "Territorio autónomo en libre asociación con Nueva Zelanda; geoBoundaries solo publica el ADM0."
+  },
+  "COM": {
+    "en": "The islands (ADM1) are copyleft (ODbL) and not published, so the communes have no ADM1 above them. Comoros claims Mayotte (MYT).",
+    "es": "Las islas (ADM1) son copyleft (ODbL) y no se publican, así que las comunas no tienen un ADM1 por encima. Comoras reclama Mayotte (MYT)."
+  },
+  "CPV": {
+    "en": "geoBoundaries' municipalities are copyleft (ODbL); only the Natural Earth outline is published.",
+    "es": "Los municipios de geoBoundaries son copyleft (ODbL); solo se publica el contorno de Natural Earth."
+  },
+  "CYP": {
+    "en": "geoBoundaries' subdivisions for Cyprus are copyleft (ODbL and CC-BY-SA); only the Natural Earth outline is published. The outline is Natural Earth's Cyprus, Northern Cyprus and the UN buffer zone dissolved into one, matching ISO 3166's single entry; the British Sovereign Base Areas of Akrotiri and Dhekelia are not included. See Disputed boundaries.",
+    "es": "Las subdivisiones de geoBoundaries para Chipre son copyleft (ODbL y CC-BY-SA); solo se publica el contorno de Natural Earth. El contorno une Chipre, el Norte de Chipre y la zona de amortiguamiento de la ONU de Natural Earth en uno solo, conforme a la entrada única de ISO 3166; no incluye las bases británicas soberanas de Acrotiri y Dekelia. Ver Fronteras disputadas."
+  },
+  "CZE": {
+    "en": "Municipalities are ODbL (OpenStreetMap) and not published; regions are.",
+    "es": "Los municipios son ODbL (OpenStreetMap) y no se publican; las regiones sí."
+  },
+  "DEU": {
+    "en": "Municipalities (Gemeinden) are not in geoBoundaries; the published tier is the districts (Kreise and kreisfreie Städte). Coastal and lakeside districts come upstream as a land and a water polygon; they are merged into one feature.",
+    "es": "Los municipios (Gemeinden) no están en geoBoundaries; el nivel publicado son los distritos (Kreise y kreisfreie Städte). En la fuente, los distritos costeros y lacustres vienen como un polígono de tierra y otro de agua; aquí se unen en una sola feature."
+  },
+  "DZA": {
+    "en": "geoBoundaries' subdivisions for Algeria are copyleft (CC-BY-SA and ODbL); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Argelia son copyleft (CC-BY-SA y ODbL); solo se publica el contorno de Natural Earth."
+  },
+  "EGY": {
+    "en": "Governorates (ADM1) are copyleft (ODbL) and not published, so the districts have no ADM1 above them. Natural Earth draws the Halaib Triangle, claimed by Sudan, inside Egypt's outline.",
+    "es": "Las gobernaciones (ADM1) son copyleft (ODbL) y no se publican, así que los distritos no tienen un ADM1 por encima. Natural Earth dibuja el Triángulo de Halaib, reclamado por Sudán, dentro del contorno de Egipto."
+  },
+  "ERI": {
+    "en": "Regions (ADM1) are copyleft (ODbL) and not published, so the subregions have no ADM1 above them. Natural Earth draws Badme, awarded to Eritrea in 2002, inside Eritrea's outline.",
+    "es": "Las regiones (ADM1) son copyleft (ODbL) y no se publican, así que las subregiones no tienen un ADM1 por encima. Natural Earth dibuja Badme, adjudicada a Eritrea en 2002, dentro del contorno de Eritrea."
+  },
+  "ESH": {
+    "en": "A non-self-governing territory on the UN list; sovereignty is disputed between Morocco and the Sahrawi Arab Democratic Republic. The outline follows Natural Earth's default view, which covers only the area east of the Moroccan berm; the area west of it is inside Morocco's outline. geoBoundaries has no Western Sahara dataset.",
+    "es": "Territorio no autónomo según la lista de la ONU; su soberanía se la disputan Marruecos y la República Árabe Saharaui Democrática. El contorno sigue la vista por defecto de Natural Earth, que solo cubre la zona al este del muro marroquí; la zona al oeste está dentro del contorno de Marruecos. geoBoundaries no tiene un dataset del Sáhara Occidental."
+  },
+  "ESP": {
+    "en": "Provinces (ADM2) come under INE's own licence, not on the allow-list, so municipalities sit directly under the autonomous communities, Ceuta and Melilla.",
+    "es": "Las provincias (ADM2) tienen la licencia propia del INE, que no está en la lista de licencias aceptadas, así que los municipios cuelgan directamente de las comunidades autónomas, Ceuta y Melilla."
+  },
+  "EST": {
+    "en": "geoBoundaries' subdivisions for Estonia are copyleft (ODbL or CC-BY-SA, from OpenStreetMap); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Estonia son copyleft (ODbL o CC-BY-SA, de OpenStreetMap); solo se publica el contorno de Natural Earth."
+  },
+  "ETH": {
+    "en": "Zones and woredas are copyleft (ODbL) and not published; the regions are, in a vintage that predates the 2020–2023 creation of new regions.",
+    "es": "Las zonas y las woredas son copyleft (ODbL) y no se publican; las regiones sí, en una versión anterior a la creación de nuevas regiones entre 2020 y 2023."
+  },
+  "FIN": {
+    "en": "geoBoundaries' subdivisions for Finland are copyleft (ODbL or CC-BY-SA, from OpenStreetMap); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Finlandia son copyleft (ODbL o CC-BY-SA, de OpenStreetMap); solo se publica el contorno de Natural Earth."
+  },
+  "FJI": {
+    "en": "The fourteen provinces and the dependency of Rotuma. The tikina (ADM3) are copyleft (ODbL). The outline crosses the antimeridian and is cut at 180°.",
+    "es": "Las catorce provincias y la dependencia de Rotuma. Los tikina (ADM3) son copyleft (ODbL). El contorno cruza el antimeridiano y se corta en 180°."
+  },
+  "FLK": {
+    "en": "Sovereignty disputed between the United Kingdom and Argentina. Geometry follows the named source; see about/disputed-boundaries.md.",
+    "es": "Soberanía disputada entre el Reino Unido y Argentina. La geometría sigue la fuente citada; ver Fronteras disputadas."
+  },
+  "FRA": {
+    "en": "Communes (2020) are ODC-By. The 129 communes of the five overseas departments have no parent among the 13 metropolitan regions and are in ADM5/unassigned.geojson; Guadeloupe, Martinique, French Guiana, Réunion and Mayotte also publish theirs as territories of their own. Natural Earth's outline includes the overseas regions.",
+    "es": "Las comunas (2020) son ODC-By. Las 129 comunas de los cinco departamentos de ultramar no tienen padre entre las 13 regiones metropolitanas y están en ADM5/unassigned.geojson; Guadalupe, Martinica, la Guayana Francesa, Reunión y Mayotte también publican las suyas como territorios aparte. El contorno de Natural Earth incluye las regiones de ultramar."
+  },
+  "FRO": {
+    "en": "Self-governing territory of Denmark; geoBoundaries publishes ADM0 only.",
+    "es": "Territorio autónomo de Dinamarca; geoBoundaries solo publica el ADM0."
+  },
+  "GAB": {
+    "en": "Provinces (ADM1) are copyleft (CC-BY-SA) and not published, so the departments have no ADM1 above them.",
+    "es": "Las provincias (ADM1) son copyleft (CC-BY-SA) y no se publican, así que los departamentos no tienen un ADM1 por encima."
+  },
+  "GBR": {
+    "en": "ADM2 has 216 units from the Office for National Statistics (2019), the upper-tier counties and unitary authorities.",
+    "es": "El ADM2 tiene 216 unidades de la Office for National Statistics (2019): los condados de nivel superior y las autoridades unitarias."
+  },
+  "GEO": {
+    "en": "Natural Earth's default view draws Abkhazia and South Ossetia inside Georgia. See Disputed boundaries.",
+    "es": "La vista por defecto de Natural Earth dibuja Abjasia y Osetia del Sur dentro de Georgia. Ver Fronteras disputadas."
+  },
+  "GGY": {
+    "en": "British Crown dependency; geoBoundaries publishes ADM0 only.",
+    "es": "Dependencia de la Corona británica; geoBoundaries solo publica el ADM0."
+  },
+  "GHA": {
+    "en": "Regions (ADM1) are copyleft (CC-BY-SA) and not published, so the districts have no ADM1 above them.",
+    "es": "Las regiones (ADM1) son copyleft (CC-BY-SA) y no se publican, así que los distritos no tienen un ADM1 por encima."
+  },
+  "GIB": {
+    "en": "British Overseas Territory claimed by Spain; the outline follows Natural Earth.",
+    "es": "Territorio británico de ultramar reclamado por España; el contorno sigue a Natural Earth."
+  },
+  "GLP": {
+    "en": "geoBoundaries publishes ADM4 only — no ADM1/2/3. Level skip.",
+    "es": "geoBoundaries solo publica el ADM4, sin ADM1/2/3. Hay un salto de niveles."
+  },
+  "GNB": {
+    "en": "geoBoundaries' subdivisions for Guinea-Bissau are copyleft (ODbL); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Guinea-Bisáu son copyleft (ODbL); solo se publica el contorno de Natural Earth."
+  },
+  "GNQ": {
+    "en": "Provinces (ADM1) are copyleft (ODbL) and not published, so the ADM2 units have no ADM1 above them.",
+    "es": "Las provincias (ADM1) son copyleft (ODbL) y no se publican, así que las unidades ADM2 no tienen un ADM1 por encima."
+  },
+  "GRC": {
+    "en": "Mount Athos, autonomous, appears at every level.",
+    "es": "El Monte Athos, autónomo, aparece en todos los niveles."
+  },
+  "GUF": {
+    "en": "geoBoundaries ADM3 reports 2 units against 22 communes. Level skip and likely incomplete.",
+    "es": "El ADM3 de geoBoundaries tiene 2 unidades frente a 22 comunas. Hay un salto de niveles y probablemente está incompleto."
+  },
+  "GUM": {
+    "en": "An unincorporated territory of the United States, with no first level: geoBoundaries' ADM2 holds its 19 villages.",
+    "es": "Territorio no incorporado de los Estados Unidos, sin primer nivel: el ADM2 de geoBoundaries contiene sus 19 aldeas."
+  },
+  "HKG": {
+    "en": "A special administrative region of China. geoBoundaries has no dataset for it; only the Natural Earth outline is published.",
+    "es": "Región administrativa especial de China. geoBoundaries no tiene un dataset para este territorio; solo se publica el contorno de Natural Earth."
+  },
+  "HMD": {
+    "en": "An uninhabited Australian external territory; geoBoundaries has no dataset for it.",
+    "es": "Territorio externo australiano deshabitado; geoBoundaries no tiene un dataset para él."
+  },
+  "HRV": {
+    "en": "geoBoundaries' subdivisions for Croatia are copyleft (ODbL or CC-BY-SA, from OpenStreetMap); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Croacia son copyleft (ODbL o CC-BY-SA, de OpenStreetMap); solo se publica el contorno de Natural Earth."
+  },
+  "HUN": {
+    "en": "Settlements are ODbL (OpenStreetMap) and not published. The first level is the 19 counties: geoBoundaries draws Budapest inside Pest county rather than as a unit of its own, although its metadata counts 20.",
+    "es": "Las localidades son ODbL (OpenStreetMap) y no se publican. El primer nivel son los 19 condados: geoBoundaries dibuja Budapest dentro del condado de Pest y no como unidad propia, aunque sus metadatos cuentan 20."
+  },
+  "IDN": {
+    "en": "Provinces (ADM1) are copyleft (ODbL) and not published, so the regencies have no ADM1 above them. The 34 provinces predate the 2022 creation of four provinces in Papua.",
+    "es": "Las provincias (ADM1) son copyleft (ODbL) y no se publican, así que las regencias no tienen un ADM1 por encima. Las 34 provincias son anteriores a la creación de cuatro provincias en Papúa en 2022."
+  },
+  "IMN": {
+    "en": "British Crown dependency; geoBoundaries publishes ADM0 only.",
+    "es": "Dependencia de la Corona británica; geoBoundaries solo publica el ADM0."
+  },
+  "IND": {
+    "en": "Districts and below are copyleft (ODbL) and not published; the states and union territories are. Natural Earth's default view draws the line of control in Kashmir and the Siachen Glacier apart from both India and Pakistan, and Arunachal Pradesh inside India. See Disputed boundaries.",
+    "es": "Los distritos y los niveles inferiores son copyleft (ODbL) y no se publican; los estados y territorios de la unión sí. La vista por defecto de Natural Earth dibuja la línea de control de Cachemira y el glaciar de Siachen aparte de la India y de Pakistán, y Arunachal Pradesh dentro de la India. Ver Fronteras disputadas."
+  },
+  "IOT": {
+    "en": "The Chagos Archipelago, administered by the United Kingdom and claimed by Mauritius; the two signed a treaty in 2025 to transfer sovereignty. The outline follows Natural Earth. geoBoundaries has no dataset for it.",
+    "es": "El archipiélago de Chagos, administrado por el Reino Unido y reclamado por Mauricio; ambos firmaron en 2025 un tratado para transferir la soberanía. El contorno sigue a Natural Earth. geoBoundaries no tiene un dataset para este territorio."
+  },
+  "IRL": {
+    "en": "geoBoundaries' ADM2 has 166 units, matching the 2019 local electoral areas rather than the 31 local authorities.",
+    "es": "El ADM2 de geoBoundaries tiene 166 unidades, que corresponden a las áreas electorales locales de 2019 y no a las 31 autoridades locales."
+  },
+  "IRN": {
+    "en": "geoBoundaries' subdivisions for Iran are copyleft (ODbL and CC-BY-SA); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Irán son copyleft (ODbL y CC-BY-SA); solo se publica el contorno de Natural Earth."
+  },
+  "ISL": {
+    "en": "ADM1 is ODbL and not published, so the municipalities (74, a 2016 vintage; 64 today) have no ADM1 above them.",
+    "es": "El ADM1 es ODbL y no se publica, así que los municipios (74, de 2016; hoy 64) no tienen un ADM1 por encima."
+  },
+  "ISR": {
+    "en": "Natural Earth's default view draws the Golan Heights and East Jerusalem inside Israel's outline. See PSE, SYR and Disputed boundaries.",
+    "es": "La vista por defecto de Natural Earth dibuja los Altos del Golán y Jerusalén Este dentro del contorno de Israel. Ver PSE, SYR y Fronteras disputadas."
+  },
+  "ITA": {
+    "en": "geoBoundaries' ADM1 is the five NUTS 1 macro-regions; the 20 regions (ADM2) and 107 provinces (ADM3) are intermediate levels.",
+    "es": "El ADM1 de geoBoundaries son las cinco macrorregiones NUTS 1; las 20 regiones (ADM2) y las 107 provincias (ADM3) son niveles intermedios."
+  },
+  "JAM": {
+    "en": "geoBoundaries ADM2 reports 827 units against 14 parishes; almost certainly mis-tiered electoral divisions.",
+    "es": "El ADM2 de geoBoundaries tiene 827 unidades frente a 14 parroquias; casi con certeza son divisiones electorales mal ubicadas de nivel."
+  },
+  "JEY": {
+    "en": "British Crown dependency; geoBoundaries has no Jersey dataset.",
+    "es": "Dependencia de la Corona británica; geoBoundaries no tiene un dataset de Jersey."
+  },
+  "JPN": {
+    "en": "geoBoundaries' subdivisions for Japan are copyleft (ODbL and CC-BY-SA); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Japón son copyleft (ODbL y CC-BY-SA); solo se publica el contorno de Natural Earth."
+  },
+  "KAZ": {
+    "en": "geoBoundaries' subdivisions for Kazakhstan are copyleft (ODbL); only the Natural Earth outline is published. The outline is Natural Earth's Kazakhstan and the Baikonur lease area dissolved into one: Baikonur is Kazakh territory leased to Russia, and ISO 3166 has no entry for it.",
+    "es": "Las subdivisiones de geoBoundaries para Kazajistán son copyleft (ODbL); solo se publica el contorno de Natural Earth. El contorno une el Kazajistán de Natural Earth y la zona arrendada de Baikonur en uno solo: Baikonur es territorio kazajo arrendado a Rusia e ISO 3166 no tiene una entrada para él."
+  },
+  "KEN": {
+    "en": "The 47 counties are the devolved local governments. Natural Earth draws the Ilemi Triangle, claimed by South Sudan, inside Kenya's outline.",
+    "es": "Los 47 condados son los gobiernos locales descentralizados. Natural Earth dibuja el Triángulo de Ilemi, reclamado por Sudán del Sur, dentro del contorno de Kenia."
+  },
+  "KGZ": {
+    "en": "geoBoundaries' subdivisions for Kyrgyzstan are copyleft (ODbL and CC-BY-SA); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Kirguistán son copyleft (ODbL y CC-BY-SA); solo se publica el contorno de Natural Earth."
+  },
+  "KHM": {
+    "en": "Provinces (ADM1) are copyleft (ODbL) and not published, so the communes and districts have no ADM1 above them.",
+    "es": "Las provincias (ADM1) son copyleft (ODbL) y no se publican, así que las comunas y los distritos no tienen un ADM1 por encima."
+  },
+  "KIR": {
+    "en": "geoBoundaries' subdivisions for Kiribati are copyleft (ODbL); only the Natural Earth outline is published. The outline crosses the antimeridian and is cut at 180°.",
+    "es": "Las subdivisiones de geoBoundaries para Kiribati son copyleft (ODbL); solo se publica el contorno de Natural Earth. El contorno cruza el antimeridiano y se corta en 180°."
+  },
+  "KOR": {
+    "en": "Municipal-level divisions are the si, gun and gu. Natural Earth does not draw Dokdo (Liancourt Rocks) at all.",
+    "es": "Las divisiones de nivel municipal son los si, gun y gu. Natural Earth no dibuja Dokdo (rocas de Liancourt)."
+  },
+  "KWT": {
+    "en": "geoBoundaries' subdivisions for Kuwait are copyleft (ODbL); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Kuwait son copyleft (ODbL); solo se publica el contorno de Natural Earth."
+  },
+  "LAO": {
+    "en": "Provinces (ADM1) are copyleft (ODbL) and not published, so the districts have no ADM1 above them.",
+    "es": "Las provincias (ADM1) son copyleft (ODbL) y no se publican, así que los distritos no tienen un ADM1 por encima."
+  },
+  "LBY": {
+    "en": "The 22 districts (shabiyat) are the first level; municipalities are not in geoBoundaries.",
+    "es": "Los 22 distritos (shabiyat) son el primer nivel; los municipios no están en geoBoundaries."
+  },
+  "LCA": {
+    "en": "geoBoundaries ADM2 reports 547 units against 10 quarters; likely mis-tiered.",
+    "es": "El ADM2 de geoBoundaries tiene 547 unidades frente a 10 distritos; probablemente mal ubicado de nivel."
+  },
+  "LIE": {
+    "en": "geoBoundaries' subdivisions for Liechtenstein are copyleft (ODbL or CC-BY-SA, from OpenStreetMap); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Liechtenstein son copyleft (ODbL o CC-BY-SA, de OpenStreetMap); solo se publica el contorno de Natural Earth."
+  },
+  "LKA": {
+    "en": "Provinces and districts are copyleft (ODbL) and not published, so the divisional secretariats have no ADM1 above them.",
+    "es": "Las provincias y los distritos son copyleft (ODbL) y no se publican, así que las secretarías divisionales no tienen un ADM1 por encima."
+  },
+  "LSO": {
+    "en": "Districts (ADM1) are copyleft (ODbL) and not published, so the ADM2 units have no ADM1 above them.",
+    "es": "Los distritos (ADM1) son copyleft (ODbL) y no se publican, así que las unidades ADM2 no tienen un ADM1 por encima."
+  },
+  "LTU": {
+    "en": "geoBoundaries' counties and municipalities are copyleft (ODbL or CC-BY-SA, from OpenStreetMap); only the Natural Earth outline is published.",
+    "es": "Los condados y municipios de geoBoundaries son copyleft (ODbL o CC-BY-SA, de OpenStreetMap); solo se publica el contorno de Natural Earth."
+  },
+  "LUX": {
+    "en": "Cantons (ADM1) are ODbL and not published; the communes are geoBoundaries' ADM3 (102, 2018).",
+    "es": "Los cantones (ADM1) son ODbL y no se publican; las comunas son el ADM3 de geoBoundaries (102, de 2018)."
+  },
+  "LVA": {
+    "en": "The 43 municipalities (36 districts and 7 state cities) of the 2021 reform are the first-level units.",
+    "es": "Los 43 municipios (36 distritos y 7 ciudades estatales) de la reforma de 2021 son las unidades de primer nivel."
+  },
+  "MAC": {
+    "en": "A special administrative region of China. geoBoundaries has no dataset for it; only the Natural Earth outline is published.",
+    "es": "Región administrativa especial de China. geoBoundaries no tiene un dataset para este territorio; solo se publica el contorno de Natural Earth."
+  },
+  "MAR": {
+    "en": "geoBoundaries' subdivisions for Morocco are copyleft (ODbL); only the Natural Earth outline is published. Natural Earth's default view draws the part of Western Sahara west of the Moroccan berm inside Morocco's outline; the UN lists Western Sahara as a non-self-governing territory, and its sovereignty is disputed between Morocco and the Sahrawi Arab Democratic Republic. See ESH.",
+    "es": "Las subdivisiones de geoBoundaries para Marruecos son copyleft (ODbL); solo se publica el contorno de Natural Earth. La vista por defecto de Natural Earth dibuja la parte del Sáhara Occidental al oeste del muro marroquí dentro del contorno de Marruecos; la ONU incluye el Sáhara Occidental entre los territorios no autónomos, y su soberanía se la disputan Marruecos y la República Árabe Saharaui Democrática. Ver ESH."
+  },
+  "MCO": {
+    "en": "geoBoundaries' subdivisions for Monaco are copyleft (ODbL or CC-BY-SA, from OpenStreetMap); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Mónaco son copyleft (ODbL o CC-BY-SA, de OpenStreetMap); solo se publica el contorno de Natural Earth."
+  },
+  "MDA": {
+    "en": "The first level mixes districts, municipalities and the autonomous territorial units; communes are not in geoBoundaries.",
+    "es": "El primer nivel mezcla distritos, municipios y las unidades territoriales autónomas; las comunas no están en geoBoundaries."
+  },
+  "MDG": {
+    "en": "Regions (ADM1) are copyleft (ODbL) and not published, so the communes have no ADM1 above them. Madagascar claims the Scattered Islands (see ATF).",
+    "es": "Las regiones (ADM1) son copyleft (ODbL) y no se publican, así que las comunas no tienen un ADM1 por encima. Madagascar reclama las Islas Dispersas (ver ATF)."
+  },
+  "MDV": {
+    "en": "geoBoundaries' ADM1 (copyleft, ODbL) and ADM2 have the same 21 units; the ADM2 is published, without an ADM1 above it.",
+    "es": "El ADM1 (copyleft, ODbL) y el ADM2 de geoBoundaries tienen las mismas 21 unidades; se publica el ADM2, sin un ADM1 por encima."
+  },
+  "MHL": {
+    "en": "geoBoundaries' municipalities are copyleft (ODbL); only the Natural Earth outline is published.",
+    "es": "Los municipios de geoBoundaries son copyleft (ODbL); solo se publica el contorno de Natural Earth."
+  },
+  "MLI": {
+    "en": "Regions (9) predate the 2023 reform that created 19.",
+    "es": "Las regiones (9) son anteriores a la reforma de 2023, que creó 19."
+  },
+  "MMR": {
+    "en": "Upstream is the Myanmar Information Management Unit.",
+    "es": "La fuente original es la Myanmar Information Management Unit."
+  },
+  "MNE": {
+    "en": "geoBoundaries' subdivisions for Montenegro are copyleft (ODbL or CC-BY-SA, from OpenStreetMap); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Montenegro son copyleft (ODbL o CC-BY-SA, de OpenStreetMap); solo se publica el contorno de Natural Earth."
+  },
+  "MNG": {
+    "en": "Provinces (aimags) are copyleft (ODbL) and not published, so the sums have no ADM1 above them.",
+    "es": "Las provincias (aimags) son copyleft (ODbL) y no se publican, así que los sums no tienen un ADM1 por encima."
+  },
+  "MNP": {
+    "en": "A commonwealth of the United States, with no first level: geoBoundaries' ADM2 holds its four municipalities.",
+    "es": "Estado libre asociado a los Estados Unidos, sin primer nivel: el ADM2 de geoBoundaries contiene sus cuatro municipios."
+  },
+  "MOZ": {
+    "en": "Provinces (ADM1) are copyleft (ODbL) and not published, so the districts have no ADM1 above them.",
+    "es": "Las provincias (ADM1) son copyleft (ODbL) y no se publican, así que los distritos no tienen un ADM1 por encima."
+  },
+  "MRT": {
+    "en": "Regions (ADM1) are copyleft (CC-BY-SA) and not published, so the departments have no ADM1 above them.",
+    "es": "Las regiones (ADM1) son copyleft (CC-BY-SA) y no se publican, así que los departamentos no tienen un ADM1 por encima."
+  },
+  "MTQ": {
+    "en": "geoBoundaries publishes ADM3 and ADM4 only. Level skip.",
+    "es": "geoBoundaries solo publica el ADM3 y el ADM4. Hay un salto de niveles."
+  },
+  "MUS": {
+    "en": "geoBoundaries' districts are copyleft (ODbL); only the Natural Earth outline is published. Mauritius claims the Chagos Archipelago (see IOT) and Tromelin (see ATF).",
+    "es": "Los distritos de geoBoundaries son copyleft (ODbL); solo se publica el contorno de Natural Earth. Mauricio reclama el archipiélago de Chagos (ver IOT) y Tromelin (ver ATF)."
+  },
+  "MWI": {
+    "en": "Regions (ADM1) are copyleft (ODbL) and not published, so the districts have no ADM1 above them.",
+    "es": "Las regiones (ADM1) son copyleft (ODbL) y no se publican, así que los distritos no tienen un ADM1 por encima."
+  },
+  "MYS": {
+    "en": "States (ADM1) are copyleft (ODbL) and not published, so the districts have no ADM1 above them.",
+    "es": "Los estados (ADM1) son copyleft (ODbL) y no se publican, así que los distritos no tienen un ADM1 por encima."
+  },
+  "MYT": {
+    "en": "A French overseas department, claimed by Comoros. Natural Earth draws it inside France's outline, so no ADM0 is published; geoBoundaries publishes the communes (ADM4) only. The same communes are in FRA ADM5.",
+    "es": "Departamento francés de ultramar, reclamado por Comoras. Natural Earth lo dibuja dentro del contorno de Francia, así que no se publica ADM0; geoBoundaries solo publica las comunas (ADM4). Las mismas comunas están en FRA ADM5."
+  },
+  "NAM": {
+    "en": "The regions are a pre-2013 vintage: 13 units, with Kavango not yet split into Kavango East and West, and Caprivi under its former name (Zambezi since 2013). geoBoundaries' constituencies (ADM2, 2007) are left out: seven carry the name 'Luderitz' although only one is in Lüderitz, and six overlap no region.",
+    "es": "Las regiones son anteriores a 2013: 13 unidades, con Kavango aún sin dividir en Kavango Oriental y Occidental, y Caprivi con su nombre anterior (Zambezi desde 2013). Las circunscripciones de geoBoundaries (ADM2, 2007) quedan fuera: siete llevan el nombre «Luderitz» aunque solo una está en Lüderitz, y seis no se solapan con ninguna región."
+  },
+  "NCL": {
+    "en": "A French sui generis collectivity; geoBoundaries publishes ADM0 only.",
+    "es": "Colectividad francesa sui generis; geoBoundaries solo publica el ADM0."
+  },
+  "NER": {
+    "en": "Regions (ADM1) are copyleft (ODbL) and not published, so the communes have no ADM1 above them.",
+    "es": "Las regiones (ADM1) son copyleft (ODbL) y no se publican, así que las comunas no tienen un ADM1 por encima."
+  },
+  "NFK": {
+    "en": "An Australian external territory; geoBoundaries has no dataset for it.",
+    "es": "Territorio externo australiano; geoBoundaries no tiene un dataset para él."
+  },
+  "NIU": {
+    "en": "Self-governing in free association with New Zealand; its first level is its 14 villages.",
+    "es": "Territorio autónomo en libre asociación con Nueva Zelanda; su primer nivel son sus 14 aldeas."
+  },
+  "NLD": {
+    "en": "Natural Earth's outline includes the Caribbean Netherlands (Bonaire, Sint Eustatius and Saba).",
+    "es": "El contorno de Natural Earth incluye el Caribe Neerlandés (Bonaire, San Eustaquio y Saba)."
+  },
+  "NOR": {
+    "en": "Municipalities are a 2013 vintage (431, before the 2020 reform) and counties 2022 (11). Natural Earth's outline includes Svalbard, Jan Mayen and Bouvet Island.",
+    "es": "Los municipios son de 2013 (431, antes de la reforma de 2020) y los condados de 2022 (11). El contorno de Natural Earth incluye Svalbard, Jan Mayen y la Isla Bouvet."
+  },
+  "NPL": {
+    "en": "The 75 districts predate the 2015 constitution's 77; the local levels (ADM3) are copyleft (CC-BY-SA).",
+    "es": "Los 75 distritos son anteriores a los 77 de la constitución de 2015; los niveles locales (ADM3) son copyleft (CC-BY-SA)."
+  },
+  "NZL": {
+    "en": "geoBoundaries' ADM2 has 88 units: the territorial authorities, with Auckland split into its 21 local board areas, plus the area outside any territorial authority. Ten names with macrons arrive double-encoded upstream and are corrected in name_fixes.json. The Chatham Islands lie east of 180°; the outline crosses the antimeridian.",
+    "es": "El ADM2 de geoBoundaries tiene 88 unidades: las autoridades territoriales, con Auckland dividida en sus 21 áreas de junta local, más el área fuera de toda autoridad territorial. Diez nombres con macrones vienen con doble codificación en la fuente y se corrigen en name_fixes.json. Las Islas Chatham están al este de 180°; el contorno cruza el antimeridiano."
+  },
+  "OMN": {
+    "en": "Governorates are copyleft (ODbL) and the wilayats are redistributed by direct permission, which is not a licence on the allow-list; only the Natural Earth outline is published.",
+    "es": "Las gobernaciones son copyleft (ODbL) y los wilayats se redistribuyen con permiso directo, que no es una licencia de la lista de licencias aceptadas; solo se publica el contorno de Natural Earth."
+  },
+  "PAK": {
+    "en": "The first level includes Azad Jammu and Kashmir and Gilgit-Baltistan. See IND and Disputed boundaries.",
+    "es": "El primer nivel incluye Azad Cachemira y Gilgit-Baltistán. Ver IND y Fronteras disputadas."
+  },
+  "PCN": {
+    "en": "British Overseas Territory; geoBoundaries publishes ADM0 only.",
+    "es": "Territorio británico de ultramar; geoBoundaries solo publica el ADM0."
+  },
+  "PER": {
+    "en": "geoBoundaries publishes ADM2 (196 provinces) but no ADM3; Peru's municipal tier is the district and is unavailable.",
+    "es": "geoBoundaries publica el ADM2 (196 provincias) pero no el ADM3; el nivel municipal de Perú es el distrito y no está disponible."
+  },
+  "PHL": {
+    "en": "The first level is the 17 regions; the provinces (ADM2) are an intermediate level.",
+    "es": "El primer nivel son las 17 regiones; las provincias (ADM2) son un nivel intermedio."
+  },
+  "PLW": {
+    "en": "The states, Palau's local governments, are copyleft (ODbL); only the Natural Earth outline is published. geoBoundaries' ADM2 (77 units) is below them.",
+    "es": "Los estados, que son los gobiernos locales de Palaos, son copyleft (ODbL); solo se publica el contorno de Natural Earth. El ADM2 de geoBoundaries (77 unidades) está por debajo de ellos."
+  },
+  "POL": {
+    "en": "geoBoundaries' subdivisions for Poland are copyleft (ODbL or CC-BY-SA, from OpenStreetMap); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Polonia son copyleft (ODbL o CC-BY-SA, de OpenStreetMap); solo se publica el contorno de Natural Earth."
+  },
+  "PRI": {
+    "en": "geoBoundaries has no ADM0 or ADM1 for Puerto Rico; ADM0 comes from Natural Earth.",
+    "es": "geoBoundaries no tiene ADM0 ni ADM1 de Puerto Rico; el ADM0 viene de Natural Earth."
+  },
+  "PRK": {
+    "en": "Vintage unverified; upstream is OCHA's.",
+    "es": "Año sin verificar; la fuente original es la OCHA."
+  },
+  "PRT": {
+    "en": "Districts (ADM1) are ODbL and not published, so the municipalities (311 units against 308 concelhos) have no ADM1 above them.",
+    "es": "Los distritos (ADM1) son ODbL y no se publican, así que los municipios (311 unidades frente a 308 concelhos) no tienen un ADM1 por encima."
+  },
+  "PSE": {
+    "en": "The first level is the West Bank and the Gaza Strip. Natural Earth's default view draws East Jerusalem inside Israel's outline. See Disputed boundaries.",
+    "es": "El primer nivel son Cisjordania y la Franja de Gaza. La vista por defecto de Natural Earth dibuja Jerusalén Este dentro del contorno de Israel. Ver Fronteras disputadas."
+  },
+  "PYF": {
+    "en": "A French overseas collectivity; geoBoundaries publishes ADM0 only.",
+    "es": "Colectividad francesa de ultramar; geoBoundaries solo publica el ADM0."
+  },
+  "QAT": {
+    "en": "The municipalities are the first level; the zones (ADM2) are an intermediate level this pipeline does not build yet.",
+    "es": "Los municipios son el primer nivel; las zonas (ADM2) son un nivel intermedio que este pipeline aún no construye."
+  },
+  "REU": {
+    "en": "A French overseas department. Natural Earth draws it inside France's outline, so no ADM0 is published; geoBoundaries has its arrondissements (ADM3) and communes (ADM4), and the communes are published. The same communes are in FRA ADM5.",
+    "es": "Departamento francés de ultramar. Natural Earth lo dibuja dentro del contorno de Francia, así que no se publica ADM0; geoBoundaries tiene sus arrondissements (ADM3) y comunas (ADM4), y las comunas se publican. Las mismas comunas están en FRA ADM5."
+  },
+  "ROU": {
+    "en": "ADM2 has 3,235 units against 3,181 administrative-territorial units.",
+    "es": "El ADM2 tiene 3.235 unidades frente a 3.181 unidades administrativo-territoriales."
+  },
+  "RUS": {
+    "en": "geoBoundaries' subdivisions are copyleft (ODbL or CC-BY-SA, from OpenStreetMap); only the Natural Earth outline is published. Natural Earth draws Crimea inside Russia's outline; Ukraine and most states consider it Ukrainian territory. The outline crosses the antimeridian.",
+    "es": "Las subdivisiones de geoBoundaries son copyleft (ODbL o CC-BY-SA, de OpenStreetMap); solo se publica el contorno de Natural Earth. Natural Earth dibuja Crimea dentro del contorno de Rusia; Ucrania y la mayoría de los Estados la consideran territorio ucraniano. El contorno cruza el antimeridiano."
+  },
+  "RWA": {
+    "en": "Sectors, cells and villages (ADM3–ADM5) are below the municipal tier and not built.",
+    "es": "Los sectores, células y aldeas (ADM3–ADM5) están por debajo del nivel municipal y no se construyen."
+  },
+  "SAU": {
+    "en": "geoBoundaries' subdivisions for Saudi Arabia are copyleft (ODbL and CC-BY-SA); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Arabia Saudita son copyleft (ODbL y CC-BY-SA); solo se publica el contorno de Natural Earth."
+  },
+  "SDN": {
+    "en": "The first level is the 18 states plus the Abyei Area, which has no ISO 3166-2 code. Natural Earth draws Abyei and Kafia Kingi, both claimed by South Sudan, inside Sudan's outline, and the Halaib Triangle inside Egypt's.",
+    "es": "El primer nivel son los 18 estados más el Área de Abyei, que no tiene código ISO 3166-2. Natural Earth dibuja Abyei y Kafia Kingi, ambos reclamados por Sudán del Sur, dentro del contorno de Sudán, y el Triángulo de Halaib dentro del de Egipto."
+  },
+  "SGP": {
+    "en": "Regions (ADM1) are copyleft (ODbL) and not published. The planning areas (Master Plan 2014) are under the Singapore Open Data Licence.",
+    "es": "Las regiones (ADM1) son copyleft (ODbL) y no se publican. Las áreas de planificación (Master Plan 2014) tienen la Singapore Open Data Licence."
+  },
+  "SGS": {
+    "en": "Sovereignty disputed between the United Kingdom and Argentina.",
+    "es": "Soberanía disputada entre el Reino Unido y Argentina."
+  },
+  "SHN": {
+    "en": "British Overseas Territory; geoBoundaries publishes ADM0 only.",
+    "es": "Territorio británico de ultramar; geoBoundaries solo publica el ADM0."
+  },
+  "SLB": {
+    "en": "The wards (ADM3) are redistributed by direct permission, which is not a licence on the allow-list; the constituencies are published as the municipal tier.",
+    "es": "Los wards (ADM3) se redistribuyen con permiso directo, que no es una licencia de la lista de licencias aceptadas; las circunscripciones se publican como nivel municipal."
+  },
+  "SLE": {
+    "en": "Provinces (4) and districts (14) predate the 2017 reform that created a fifth province and 16 districts.",
+    "es": "Las provincias (4) y los distritos (14) son anteriores a la reforma de 2017, que creó una quinta provincia y 16 distritos."
+  },
+  "SMR": {
+    "en": "geoBoundaries' subdivisions for San Marino are copyleft (ODbL or CC-BY-SA, from OpenStreetMap); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para San Marino son copyleft (ODbL o CC-BY-SA, de OpenStreetMap); solo se publica el contorno de Natural Earth."
+  },
+  "SOM": {
+    "en": "The outline is Natural Earth's Somalia and Somaliland dissolved into one, matching ISO 3166's single entry and geoBoundaries' districts. Somaliland declared independence in 1991 and functions de facto as a separate state, recognised by few or no others. Regions (ADM1) are copyleft and not published.",
+    "es": "El contorno une Somalia y Somalilandia de Natural Earth en uno solo, conforme a la entrada única de ISO 3166 y a los distritos de geoBoundaries. Somalilandia declaró su independencia en 1991 y funciona de facto como un Estado separado, reconocido por pocos o ningún otro. Las regiones (ADM1) son copyleft y no se publican."
+  },
+  "SRB": {
+    "en": "geoBoundaries' subdivisions for Serbia are copyleft (ODbL or CC-BY-SA, from OpenStreetMap); only the Natural Earth outline is published. Natural Earth draws Kosovo separately; see XKX.",
+    "es": "Las subdivisiones de geoBoundaries para Serbia son copyleft (ODbL o CC-BY-SA, de OpenStreetMap); solo se publica el contorno de Natural Earth. Natural Earth dibuja Kosovo por separado; ver XKX."
+  },
+  "SSD": {
+    "en": "South Sudan claims Abyei, Kafia Kingi and the Ilemi Triangle, which Natural Earth draws inside Sudan and Kenya.",
+    "es": "Sudán del Sur reclama Abyei, Kafia Kingi y el Triángulo de Ilemi, que Natural Earth dibuja dentro de Sudán y Kenia."
+  },
+  "STP": {
+    "en": "geoBoundaries' subdivisions for São Tomé and Príncipe are copyleft (ODbL); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Santo Tomé y Príncipe son copyleft (ODbL); solo se publica el contorno de Natural Earth."
+  },
+  "SVK": {
+    "en": "geoBoundaries' subdivisions for Slovakia are copyleft (ODbL or CC-BY-SA, from OpenStreetMap); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Eslovaquia son copyleft (ODbL o CC-BY-SA, de OpenStreetMap); solo se publica el contorno de Natural Earth."
+  },
+  "SVN": {
+    "en": "Municipalities are ODbL and not published; the two cohesion regions are.",
+    "es": "Los municipios son ODbL y no se publican; las dos regiones de cohesión sí."
+  },
+  "SWZ": {
+    "en": "geoBoundaries' subdivisions for Eswatini are copyleft (ODbL); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Esuatini son copyleft (ODbL); solo se publica el contorno de Natural Earth."
+  },
+  "SYC": {
+    "en": "geoBoundaries' ADM1 is copyleft (CC-BY-SA); its ADM3 holds the districts and is published without an ADM1 above it.",
+    "es": "El ADM1 de geoBoundaries es copyleft (CC-BY-SA); su ADM3 contiene los distritos y se publica sin un ADM1 por encima."
+  },
+  "SYR": {
+    "en": "The subdistricts (ADM3) are below the municipal tier. Natural Earth's default view draws the Golan Heights inside Israel's outline. See Disputed boundaries.",
+    "es": "Los subdistritos (ADM3) están por debajo del nivel municipal. La vista por defecto de Natural Earth dibuja los Altos del Golán dentro del contorno de Israel. Ver Fronteras disputadas."
+  },
+  "TCD": {
+    "en": "Provinces (ADM1) are copyleft (ODbL) and not published, so the departments have no ADM1 above them.",
+    "es": "Las provincias (ADM1) son copyleft (ODbL) y no se publican, así que los departamentos no tienen un ADM1 por encima."
+  },
+  "TGO": {
+    "en": "geoBoundaries' subdivisions for Togo are copyleft (CC-BY-SA and ODbL); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Togo son copyleft (CC-BY-SA y ODbL); solo se publica el contorno de Natural Earth."
+  },
+  "THA": {
+    "en": "Provinces (ADM1) are copyleft (ODbL) and not published, so the districts (amphoe) have no ADM1 above them.",
+    "es": "Las provincias (ADM1) son copyleft (ODbL) y no se publican, así que los distritos (amphoe) no tienen un ADM1 por encima."
+  },
+  "TJK": {
+    "en": "geoBoundaries' subdivisions for Tajikistan are copyleft (ODbL); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Tayikistán son copyleft (ODbL); solo se publica el contorno de Natural Earth."
+  },
+  "TKM": {
+    "en": "Districts are copyleft (CC-BY-SA) and not published; the provinces are.",
+    "es": "Los distritos son copyleft (CC-BY-SA) y no se publican; las provincias sí."
+  },
+  "TLS": {
+    "en": "Municipalities (ADM1) are copyleft (ODbL) and not published, so the administrative posts have no ADM1 above them.",
+    "es": "Los municipios (ADM1) son copyleft (ODbL) y no se publican, así que los puestos administrativos no tienen un ADM1 por encima."
+  },
+  "TON": {
+    "en": "Divisions (ADM1) are copyleft (ODbL) and not published, so the districts have no ADM1 above them.",
+    "es": "Las divisiones (ADM1) son copyleft (ODbL) y no se publican, así que los distritos no tienen un ADM1 por encima."
+  },
+  "TUN": {
+    "en": "geoBoundaries' subdivisions for Tunisia are copyleft (ODbL); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Túnez son copyleft (ODbL); solo se publica el contorno de Natural Earth."
+  },
+  "TUR": {
+    "en": "geoBoundaries' subdivisions for Türkiye are copyleft (CC-BY-SA and ODbL); only the Natural Earth outline is published.",
+    "es": "Las subdivisiones de geoBoundaries para Turquía son copyleft (CC-BY-SA y ODbL); solo se publica el contorno de Natural Earth."
+  },
+  "TUV": {
+    "en": "The islands, each with its local council (kaupule), are copyleft (ODbL); only the Natural Earth outline is published. geoBoundaries' ADM2 is below them, and its ADM3 is redistributed by direct permission, which is not a licence.",
+    "es": "Las islas, cada una con su consejo local (kaupule), son copyleft (ODbL); solo se publica el contorno de Natural Earth. El ADM2 de geoBoundaries está por debajo de ellas, y su ADM3 se redistribuye con permiso directo, que no es una licencia."
+  },
+  "TWN": {
+    "en": "geoBoundaries' subdivisions for Taiwan are copyleft (ODbL and CC-BY-SA); only the Natural Earth outline is published. Published under its ISO 3166 code without a position on its status; see Disputed boundaries.",
+    "es": "Las subdivisiones de geoBoundaries para Taiwán son copyleft (ODbL y CC-BY-SA); solo se publica el contorno de Natural Earth. Se publica con su código ISO 3166 sin tomar posición sobre su estatus; ver Fronteras disputadas."
+  },
+  "TZA": {
+    "en": "Regions (ADM1) are copyleft (ODbL) and not published, so the districts have no ADM1 above them.",
+    "es": "Las regiones (ADM1) son copyleft (ODbL) y no se publican, así que los distritos no tienen un ADM1 por encima."
+  },
+  "UGA": {
+    "en": "Regions (ADM1) are copyleft (ODbL) and not published, so the districts have no ADM1 above them.",
+    "es": "Las regiones (ADM1) son copyleft (ODbL) y no se publican, así que los distritos no tienen un ADM1 por encima."
+  },
+  "UKR": {
+    "en": "Oblasts are ODbL and not published; the raions are a 2006 vintage, before the 2020 reform. Natural Earth draws Crimea inside Russia's outline, not Ukraine's; geoBoundaries' raions include Crimea.",
+    "es": "Las óblasts son ODbL y no se publican; los raiones son de 2006, anteriores a la reforma de 2020. Natural Earth dibuja Crimea dentro del contorno de Rusia, no del de Ucrania; los raiones de geoBoundaries incluyen Crimea."
+  },
+  "UMI": {
+    "en": "Nine island areas of the United States spread across the Pacific (and Navassa in the Caribbean); geoBoundaries has no dataset for them.",
+    "es": "Nueve áreas insulares de los Estados Unidos repartidas por el Pacífico (y Navaza en el Caribe); geoBoundaries no tiene un dataset para ellas."
+  },
+  "USA": {
+    "en": "geoBoundaries codes South Dakota as 'SU-SD'; corrected to the ISO 3166-2 'US-SD' by the shapeISO fixes table (pipeline/src/wgj/tables/shapeiso_fixes.json), so its 66 counties are under ADM2/US-SD.geojson. Reported upstream as a data error.",
+    "es": "geoBoundaries codifica Dakota del Sur como «SU-SD»; se corrige al «US-SD» de ISO 3166-2 con la tabla de correcciones de shapeISO (pipeline/src/wgj/tables/shapeiso_fixes.json), así que sus 66 condados están en ADM2/US-SD.geojson. Se informó a la fuente como error de datos."
+  },
+  "UZB": {
+    "en": "Regions (ADM1) are copyleft (ODbL) and not published, so the districts have no ADM1 above them.",
+    "es": "Las regiones (ADM1) son copyleft (ODbL) y no se publican, así que los distritos no tienen un ADM1 por encima."
+  },
+  "VIR": {
+    "en": "geoBoundaries publishes ADM3 only. Level skip.",
+    "es": "geoBoundaries solo publica el ADM3. Hay un salto de niveles."
+  },
+  "VNM": {
+    "en": "Provinces and districts predate the 2025 reform, which merged the 63 provinces into 34 and abolished the district level. Côn Đảo, a district of Bà Rịa–Vũng Tàu, comes upstream as a 64th first-level unit sharing that province's code (VN-43); its code is cleared and it is keyed by name.",
+    "es": "Las provincias y los distritos son anteriores a la reforma de 2025, que fusionó las 63 provincias en 34 y suprimió el nivel de distrito. Côn Đảo, un distrito de Bà Rịa–Vũng Tàu, viene en la fuente como una 64.ª unidad de primer nivel con el código de esa provincia (VN-43); aquí se le quita el código y se identifica por su nombre."
+  },
+  "VUT": {
+    "en": "Provinces (ADM1) are copyleft (ODbL) and not published, so the area councils have no ADM1 above them.",
+    "es": "Las provincias (ADM1) son copyleft (ODbL) y no se publican, así que los consejos de área no tienen un ADM1 por encima."
+  },
+  "WLF": {
+    "en": "A French overseas collectivity; geoBoundaries publishes ADM0 only.",
+    "es": "Colectividad francesa de ultramar; geoBoundaries solo publica el ADM0."
+  },
+  "WSM": {
+    "en": "Districts (ADM1) are copyleft (CC-BY-SA) and not published, so the electoral districts have no ADM1 above them.",
+    "es": "Los distritos (ADM1) son copyleft (CC-BY-SA) y no se publican, así que los distritos electorales no tienen un ADM1 por encima."
+  },
+  "XKX": {
+    "en": "XKX is a user-assigned code, not ISO 3166-1. Kosovo declared independence from Serbia in 2008; Serbia and a number of states do not recognise it. The outline follows Natural Earth, which draws Kosovo separately. geoBoundaries' subdivisions are copyleft (CC-BY-SA, from OpenStreetMap) and not published.",
+    "es": "XKX es un código asignado por usuarios, no ISO 3166-1. Kosovo declaró su independencia de Serbia en 2008; Serbia y varios Estados no la reconocen. El contorno sigue a Natural Earth, que dibuja Kosovo por separado. Las subdivisiones de geoBoundaries son copyleft (CC-BY-SA, de OpenStreetMap) y no se publican."
+  },
+  "YEM": {
+    "en": "Governorates (ADM1) are copyleft (ODbL) and not published, so the districts have no ADM1 above them.",
+    "es": "Las gobernaciones (ADM1) son copyleft (ODbL) y no se publican, así que los distritos no tienen un ADM1 por encima."
+  },
+  "ZAF": {
+    "en": "ADM2 holds the 52 district and metropolitan municipalities; ADM3 the local and metropolitan municipalities. Wards (ADM4) are not built.",
+    "es": "El ADM2 contiene los 52 municipios de distrito y metropolitanos; el ADM3, los municipios locales y metropolitanos. Los wards (ADM4) no se construyen."
+  }
+}

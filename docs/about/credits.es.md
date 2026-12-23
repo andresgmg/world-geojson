@@ -69,7 +69,7 @@ ellos.
 Mantenido por Andres Marquez ([@andresgmg](https://github.com/andresgmg)).
 
 Ver la
-[lista de contribuyentes](https://github.com/andresgmg/World-GeoJSON/graphs/contributors)
+[lista de contribuyentes](https://github.com/andresgmg/world-geojson/graphs/contributors)
 en GitHub. Si has contribuido y no apareces correctamente, abre un issue.
 
 --8<-- "abbreviations.md"

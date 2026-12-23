@@ -6,8 +6,10 @@
     wgj previews data/earth/CHL         catalog map previews
     wgj manifest data/earth/*/          manifest.json datasets[]
     wgj index                           data/index.json
+    wgj readme                          the country tables of README.md and README.es.md
+    wgj hero                            the READMEs' header image
     wgj validate --checksums            every check CI runs
-    wgj all CHL                         build → previews → manifest → index → validate
+    wgj all CHL                         build → previews → manifest → index → readme → validate
 
 Each subcommand has its own --help.
 """
@@ -59,6 +61,18 @@ def _index(argv: list[str]) -> int:
     return main(argv)
 
 
+def _readme(argv: list[str]) -> int:
+    from wgj.readme import main
+
+    return main(argv)
+
+
+def _hero(argv: list[str]) -> int:
+    from wgj.hero import main
+
+    return main(argv)
+
+
 def _validate(argv: list[str]) -> int:
     from wgj.validate import main
 
@@ -66,7 +80,7 @@ def _validate(argv: list[str]) -> int:
 
 
 def _all(argv: list[str]) -> int:
-    """build, previews, manifest and index for the given countries, then validate."""
+    """build, previews, manifest, index and readme for the given countries, then validate."""
     from wgj.paths import country_dir
 
     ap = argparse.ArgumentParser(prog="wgj all")
@@ -78,6 +92,7 @@ def _all(argv: list[str]) -> int:
         (_previews, dirs),
         (_manifest, dirs),
         (_index, []),
+        (_readme, []),
         (_validate, dirs),
     ):
         rc = step(cmd_argv)
@@ -93,8 +108,10 @@ COMMANDS: dict[str, tuple[Command, str]] = {
     "previews": (_previews, "write the catalog map previews"),
     "manifest": (_manifest, "write manifest.json datasets[]"),
     "index": (_index, "write data/index.json"),
+    "readme": (_readme, "write the country tables of the READMEs"),
+    "hero": (_hero, "draw the READMEs' header image"),
     "validate": (_validate, "validate everything against the conventions and schemas"),
-    "all": (_all, "build → previews → manifest → index → validate"),
+    "all": (_all, "build → previews → manifest → index → readme → validate"),
 }
 
 

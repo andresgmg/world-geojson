@@ -403,7 +403,7 @@ Tracked, not hidden.
 
 ## Contributing to the roadmap
 
-[Open an issue.](https://github.com/andresgmg/World-GeoJSON/issues) Countries
+[Open an issue.](https://github.com/andresgmg/world-geojson/issues) Countries
 where you have local knowledge of the authoritative open source are especially
 useful — finding a legally usable source is consistently the hardest part.
 

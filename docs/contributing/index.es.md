@@ -46,7 +46,7 @@ Siendo directos, porque la alternativa es hacerte perder el tiempo:
 
 ## Reportar un problema, proponer un país
 
-[Abre un issue](https://github.com/andresgmg/World-GeoJSON/issues/new/choose).
+[Abre un issue](https://github.com/andresgmg/world-geojson/issues/new/choose).
 Tres formularios piden lo que una revisión necesita:
 
 - **País o territorio nuevo** — la fuente, su licencia SPDX y dónde consta

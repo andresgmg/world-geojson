@@ -4,13 +4,13 @@
   "description": "MapLibre GL JS helpers for geoworld: add a World GeoJSON administrative level as a source and layers, fit the map to its bbox and set feature state by stable id.",
   "license": "MIT",
   "author": "Andres Marquez",
-  "homepage": "https://andresgmg.github.io/World-GeoJSON/libraries/maplibre/",
+  "homepage": "https://andresgmg.github.io/world-geojson/libraries/maplibre/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/andresgmg/World-GeoJSON.git",
+    "url": "git+https://github.com/andresgmg/world-geojson.git",
     "directory": "packages/js/geoworld-maplibre"
   },
-  "bugs": "https://github.com/andresgmg/World-GeoJSON/issues",
+  "bugs": "https://github.com/andresgmg/world-geojson/issues",
   "keywords": [
     "geojson",
     "administrative-boundaries",

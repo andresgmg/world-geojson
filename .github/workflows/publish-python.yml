@@ -3,7 +3,7 @@ name: Publish geoworld (PyPI)
 # Tagging `python-vX.Y.Z` publishes packages/python/geoworld to PyPI through
 # trusted publishing (OIDC): no token to store. One-time setup on pypi.org:
 # project `geoworld` → Publishing → add a GitHub publisher with owner
-# `andresgmg`, repository `World-GeoJSON`, workflow `publish-python.yml`,
+# `andresgmg`, repository `world-geojson`, workflow `publish-python.yml`,
 # environment `pypi` (register it as a "pending publisher" before the first
 # release). The tag must match the version in src/geoworld/client.py.
 # A manual run (workflow_dispatch) builds and tests but does not publish.

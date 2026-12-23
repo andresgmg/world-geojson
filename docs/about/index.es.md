@@ -13,8 +13,8 @@ Biblioteca del Congreso Nacional. Toda su documentación era un README de dos
 líneas.
 
 Eso servía para dos archivos. No sobrevive al contacto con doscientos países.
-El repositorio se renombró a **World-GeoJSON** para reflejar el objetivo más
-amplio, y el trabajo actual consiste en poner las convenciones, el tooling y la
+El repositorio se renombró a World-GeoJSON — hoy **world-geojson**, todo en
+minúsculas — para reflejar el objetivo más amplio, y el trabajo actual consiste en poner las convenciones, el tooling y la
 documentación en su sitio *antes* de que crezcan los datos — para que todo lo
 que se añada después llegue con una forma consistente, en vez de tener que
 adaptarlo a posteriori.

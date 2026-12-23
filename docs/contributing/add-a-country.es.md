@@ -15,8 +15,8 @@ nada.
 ## 1. Preparación
 
 ```bash
-git clone https://github.com/andresgmg/World-GeoJSON.git
-cd World-GeoJSON
+git clone https://github.com/andresgmg/world-geojson.git
+cd world-geojson
 python -m venv .venv && source .venv/bin/activate   # Windows: .\.venv\Scripts\activate
 pip install -r requirements-docs.txt -r requirements-dev.txt   # mkdocs; el comando wgj
 npm ci                                               # mapshaper, fijado
@@ -149,11 +149,13 @@ se dejan intactos.
 
 ```bash
 wgj index
+wgj readme
 ```
 
 `data/index.json` incrusta todos los manifiestos, así que cambia cada vez que
 cambia uno. El CI falla si el índice commiteado está desactualizado.
-Commitéalo con el resto.
+`wgj readme` reescribe con él las tablas de países de los dos README.
+Commitéalos con el resto.
 
 ## 8. Valida
 
@@ -161,6 +163,7 @@ Commitéalo con el resto.
 wgj validate --checksums data/earth/NZL
 wgj finalize --check data/earth/NZL
 wgj index --check
+wgj readme --check
 ```
 
 Cero errores antes de abrir el PR — son las comprobaciones que ejecuta el CI,
@@ -169,7 +172,7 @@ Los avisos — un dataset sin preview, coordenadas con más de 6 decimales — n
 hacen fallar el CI, pero sí reciben comentarios de revisión.
 
 Los pasos 4 a 8 también son un solo comando: `wgj all NZL` ejecuta build,
-previews, manifiesto, índice y validación en ese orden y se detiene en el
+previews, manifiesto, índice, README y validación en ese orden y se detiene en el
 primer fallo. Úsalo para repetir la secuencia una vez que la entrada del
 registro y las fuentes descargadas están en su sitio.
 
