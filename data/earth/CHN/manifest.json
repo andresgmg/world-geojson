@@ -20,7 +20,7 @@
     "retrieved": "2026-12-02",
     "license": "public-domain"
   },
-  "notes": "geoBoundaries' ADM2 has 2,391 units, fewer than the roughly 2,850 county-level divisions; its vintage is unverified. Taiwan, Hong Kong and Macao are published as territories of their own (TWN, HKG, MAC). Natural Earth's default view draws Aksai Chin and the Paracel Islands inside China's outline. See Disputed boundaries.",
+  "notes": "geoBoundaries' ADM2 has 2,391 units, fewer than the roughly 2,850 county-level divisions; its vintage is unverified. Taiwan, Hong Kong and Macao are published as territories of their own (TWN, HKG, MAC). Natural Earth's default view draws Aksai Chin and the Paracel Islands inside China's outline. The 34 first-level outlines are drawn from the county-level divisions: upstream's own layer has them displaced. See Disputed boundaries.",
   "datasets": [
     {
       "level": "ADM0",
@@ -55,18 +55,18 @@
     {
       "level": "ADM1",
       "path": "data/earth/CHN/CHN_ADM1.geojson",
-      "bytes": 142387,
-      "sha256": "e27fddeb9c2485026bcc8a6489cc26e261a3b4bb2969d91d5b692d60e4ac183b",
+      "bytes": 652623,
+      "sha256": "ba169096ac5321e80e8a95f43e346beb057cdfa06315853427c2c28c878af462",
       "features": 34,
       "bbox": [
-        73.606083,
-        18.172076,
-        134.740416,
-        53.570963
+        73.451005,
+        18.163247,
+        134.976798,
+        53.531943
       ],
       "geometry_types": {
-        "MultiPolygon": 6,
-        "Polygon": 28
+        "MultiPolygon": 8,
+        "Polygon": 26
       },
       "properties": [
         "parentID",
@@ -74,24 +74,23 @@
         "shapeGroup",
         "shapeISO",
         "shapeName",
-        "shapeType",
-        "src_shape_id"
+        "shapeType"
       ],
       "preview": "data/earth/CHN/preview/CHN_ADM1.preview.geojson",
-      "preview_bytes": 14602,
+      "preview_bytes": 38878,
       "simplification": {
         "method": "visvalingam",
         "tolerance_m": 100
       },
       "license": "public-domain",
-      "src_provider": "geoBoundaries, Wikimedia Commons",
-      "src_year": "2019"
+      "src_provider": "National Administration of Surveying, Mapping and Geoinformation of China, Revolutionary GIS",
+      "src_year": "2017"
     },
     {
       "level": "ADM2",
       "path": "data/earth/CHN/CHN_ADM2.geojson",
-      "bytes": 4291430,
-      "sha256": "c0cca5c4525d4c09bf2393fa710b2bd3f0f531cc0d285bd99e2461b872993a0c",
+      "bytes": 4291432,
+      "sha256": "de4005cd46a2e44cb3d8afba11bd3024173d1405dc4365638f7bfe4be785fcc2",
       "features": 2391,
       "bbox": [
         73.451005,
@@ -114,7 +113,7 @@
         "src_shape_id"
       ],
       "preview": "data/earth/CHN/preview/CHN_ADM2.preview.geojson",
-      "preview_bytes": 790980,
+      "preview_bytes": 790982,
       "split_by": "ADM1",
       "parts": [
         {
@@ -327,17 +326,17 @@
         },
         {
           "path": "data/earth/CHN/ADM2/CN-HA.geojson",
-          "bytes": 152781,
-          "sha256": "0c6455cd7adc5253181becd987305426b39bc7c4825920f50e5a6c3fc1cca8f4",
-          "features": 129,
+          "bytes": 151999,
+          "sha256": "3f3bd8fab9934c5bdb552251a0b22024cd1363a9cc075f0c874fe343162612e8",
+          "features": 128,
           "bbox": [
             110.332061,
             31.377428,
             116.61924,
-            36.362183
+            36.343501
           ],
           "geometry_types": {
-            "Polygon": 129
+            "Polygon": 128
           },
           "properties": [
             "adm1ISO",
@@ -379,9 +378,9 @@
         },
         {
           "path": "data/earth/CHN/ADM2/CN-HE.geojson",
-          "bytes": 174382,
-          "sha256": "7e32ea56d7ece0cd0590a82c2a1fa1b4eac15f5696debfaf48f98712b7df8e63",
-          "features": 149,
+          "bytes": 175166,
+          "sha256": "409764f4e6f333d41bdec6cf99f144af5e91226cc38f9ebde8272c300d81c290",
+          "features": 150,
           "bbox": [
             113.440393,
             36.038785,
@@ -390,7 +389,7 @@
           ],
           "geometry_types": {
             "MultiPolygon": 1,
-            "Polygon": 148
+            "Polygon": 149
           },
           "properties": [
             "adm1ISO",

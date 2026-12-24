@@ -15,7 +15,7 @@
     "IBGE's register (servicodados.ibge.gov.br/api/v1/localidades/municipios),",
     "read on 2026-12-23.",
     "",
-    "CHN ADM2: 43 border counties fell in a neighbouring province and five island",
+    "CHN ADM2: 44 border counties fell in a neighbouring province and five island",
     "units overlapped none. The provinces are those of the Ministry of Civil",
     "Affairs' county codes, 1981-2025, as compiled in github.com/yescallop/areacodes",
     "(CC0). Each match was confirmed by position: names alone mislead, and upstream's",
@@ -232,7 +232,8 @@
       "17275852B59649283070943": "CN-SX",
       "17275852B9474953962086": "CN-TJ",
       "17275852B91399175623236": "CN-ZJ",
-      "17275852B98852550499473": "CN-ZJ"
+      "17275852B98852550499473": "CN-ZJ",
+      "17275852B63554143431725": "CN-HE"
     }
   },
   "CMR": {

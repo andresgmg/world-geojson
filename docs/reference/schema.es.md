@@ -32,7 +32,7 @@ de su nivel.
 | `adm1ISO` | cadena | Clave del ADM1 al que pertenece la feature | Cada feature por debajo de ADM1 cuando el país publica ADM1, archivos combinados incluidos; `"unassigned"` donde no se pudo determinar el padre |
 | `parentISO` | cadena | Clave del padre en el nivel publicado anterior | Cada feature que tiene un nivel padre en el catálogo — ADM1 (el ISO3) e inferiores |
 | `parentID` | cadena | El `id` de la feature padre | Las mismas, salvo las features `"unassigned"` |
-| `src_shape_id` | cadena | Identificador opaco de origen de geoBoundaries | Cada feature de geoBoundaries (ADM1 e inferiores) salvo el ADM1 de Argentina, Bután, Corea del Sur e Irak |
+| `src_shape_id` | cadena | Identificador opaco de origen de geoBoundaries | Cada feature de geoBoundaries (ADM1 e inferiores) salvo el ADM1 de [16 países](../contributing/pipeline.md#el-paso-de-finalizacion) |
 | `src_*` | cadena o número | Otros atributos de origen, con prefijo | Chile: códigos CUT, nombres de región y provincia, superficie oficial |
 
 No se permite ninguna otra propiedad: el esquema fija

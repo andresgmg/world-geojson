@@ -20,6 +20,7 @@
     "retrieved": "2026-12-02",
     "license": "public-domain"
   },
+  "notes": "The 34 first-level outlines are drawn from the districts: upstream's own layer has them displaced.",
   "datasets": [
     {
       "level": "ADM0",
@@ -54,14 +55,14 @@
     {
       "level": "ADM1",
       "path": "data/earth/AFG/AFG_ADM1.geojson",
-      "bytes": 98283,
-      "sha256": "a22de4f725d4aab84d5b8151842e7e7267c445bee5112cb103fd96b0b4a5c8ba",
+      "bytes": 905387,
+      "sha256": "48a02eca11dd988bd74cd6368da2be21ed2badb84057a956290d776aeee8e31f",
       "features": 34,
       "bbox": [
-        60.567605,
-        29.351278,
-        74.891782,
-        38.497534
+        60.472083,
+        29.377065,
+        74.889451,
+        38.490252
       ],
       "geometry_types": {
         "Polygon": 34
@@ -72,18 +73,17 @@
         "shapeGroup",
         "shapeISO",
         "shapeName",
-        "shapeType",
-        "src_shape_id"
+        "shapeType"
       ],
       "preview": "data/earth/AFG/preview/AFG_ADM1.preview.geojson",
-      "preview_bytes": 12765,
+      "preview_bytes": 46952,
       "simplification": {
         "method": "visvalingam",
         "tolerance_m": 100
       },
       "license": "public-domain",
-      "src_provider": "Wikimedia, geoBoundaries",
-      "src_year": "2007"
+      "src_provider": "Afghanistan Information Management Services, Esri Disaster Response Program",
+      "src_year": "2014"
     },
     {
       "level": "ADM2",

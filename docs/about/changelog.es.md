@@ -33,6 +33,29 @@ datos según [Versionado y estabilidad](versioning.md).
   exigen atribución**; el de Bután pasa de CC BY 3.0 a CC BY 3.0 IGO. Sus
   features ya no llevan `src_shape_id`.
 
+### Corregido — el primer nivel de otros 12 países
+
+- **279 contornos de primer nivel se dibujan ahora a partir del nivel
+  inferior**, como los de Argentina: Afganistán, Bangladés, Bélgica, Benín,
+  Brasil, China, Dinamarca, Ecuador, las Islas Salomón, Perú, la República
+  Dominicana y Vietnam. La fuente los tenía desplazados, hasta varios
+  kilómetros, o demasiado simplificados: ninguna de las tres regiones de
+  Bélgica llegaba a 70 puntos. Medido con los límites de OCHA, todos los
+  países mejoran. Los ids no cambian y la mayoría de los archivos crece (el de
+  Brasil, de 1,6 a 2,9 MB).
+- **La licencia de estos archivos ADM1 cambia con su fuente.** Seis eran de
+  dominio público y **ahora exigen atribución**: Bangladés, Ecuador, las Islas
+  Salomón, Perú y Vietnam (CC BY 3.0 IGO), y la República Dominicana
+  (CC BY 4.0). El de Brasil pasa de CC BY 2.5 a CC BY 3.0 IGO, y el de Dinamarca
+  de CC BY 4.0 a dominio público. Sus features ya no llevan `src_shape_id`.
+- Đà Nẵng y Khánh Hòa, en Vietnam, ya no incluyen islotes de las Paracel y las
+  Spratly, cuyos distritos no tienen provincia. El lago Junín, en Perú, no está
+  en ningún departamento, como tampoco en ninguna provincia.
+- **Nombres de primer nivel con erratas, corregidos** sin cambio de id: Rio de
+  Janeiro (Jeneiro), Rio Grande do Norte (Granda), Rajshahi (Rajshani), Ghazni
+  (Ghanzi), Atlantique (Atlanique), Thimphu (Thimpu), Hermanas Mirabal
+  (Hermanas) y Hà Nội, que acababa en un tabulador.
+
 ### Corregido — unidades bajo el padre equivocado en otros 11 países
 
 - **52 unidades cambian de padre**, por la misma razón que los municipios de
@@ -168,10 +191,11 @@ datos según [Versionado y estabilidad](versioning.md).
 
 ### Corregido — distritos de China y Vietnam en la provincia equivocada
 
-- **48 de los 2.391 condados de China y 23 de los 708 distritos de Vietnam
+- **49 de los 2.391 condados de China y 23 de los 708 distritos de Vietnam
   cambian de provincia**, por la misma causa que los municipios de Brasil de más
-  abajo: 63 fronterizos estaban archivados en una vecina (Vu Thu, de Thái Bình,
-  estaba en Nam Định), y ocho insulares en ninguna.
+  abajo: 64 fronterizos estaban archivados en una vecina (Vu Thu, de Thái Bình,
+  estaba en Nam Định), y ocho insulares en ninguna. Linzhang, de Hebei, estaba
+  en Henan y además llevaba el nombre de su vecino de allí, Anyangxian.
 - Las provincias son las de los códigos oficiales de cada país, leídos de
   recopilaciones públicas: los del Ministerio de Asuntos Civiles para China
   ([areacodes](https://github.com/yescallop/areacodes)) y los de la Oficina
@@ -212,6 +236,7 @@ China; todos los ids empiezan por `CHN:ADM2:`.
 | Junlianxian | `CN-YN.junlianxian` | `CN-SC.junlianxian` |
 | Lingtaixian | `CN-SN.lingtaixian` | `CN-GS.lingtaixian` |
 | Linquanxian | `CN-HA.linquanxian` | `CN-AH.linquanxian` |
+| Linzhangxian | `CN-HA.anyangxian-2` | `CN-HE.linzhangxian` |
 | Maquxian | `CN-QH.maquxian` | `CN-GS.maquxian` |
 | Ninggangxian | `CN-HN.ninggangxian` | `CN-JX.ninggangxian` |
 | Pingluxian | `CN-HA.pingluxian` | `CN-SX.pingluxian` |

@@ -15,7 +15,6 @@ from wgj.mapshaper import js_expr, run_mapshaper
 from wgj.paths import CACHE, earth
 from wgj.registry import (
     adm1_from_units,
-    countries,
     intermediate_levels,
     merge_units,
     parent_fixes,
@@ -528,30 +527,37 @@ def merge_pieces(path: Path, iso3: str, level: str) -> int:
 
 
 def redraw_adm1(iso3: str, entry: dict) -> int:
-    """Draw a country's ADM1 by dissolving its municipal tier (adm1_from_units.json).
+    """Draw a country's ADM1 by dissolving its finest tier (adm1_from_units.json).
 
-    For an ADM1 layer that upstream got wrong while its municipal tier is
-    right: Argentina's has no Entre Ríos (it is part of Buenos Aires) and puts
-    the Autonomous City over its suburbs. The whole layer is redrawn, not only
-    the wrong units, so that neighbours share one border. The units carry no
+    For an ADM1 layer that upstream got wrong while the tier below is right:
+    Argentina's has no Entre Ríos (it is part of Buenos Aires) and puts the
+    Autonomous City over its suburbs. The whole layer is redrawn, not only the
+    wrong units, so that neighbours share one border. The units carry no
     `src_shape_id`: their outline is not an upstream shape. Returns how many
     were drawn.
 
     It works on the files in data/, after the municipal split: the parents are
-    the parts', corrected by parent_fixes.json as `wgj finalize` will do.
+    the parts', corrected by parent_fixes.json as `wgj finalize` will do. A
+    country with no municipal tier (Peru) has an intermediate one, a single file
+    whose features carry their parent. Units with no parent are left out.
     """
     names = adm1_from_units().get(iso3, {})
     if not names:
         return 0
-    level = entry["municipal_level"]
     out_dir = earth() / iso3
+    level = entry["municipal_level"]
+    parts = sorted((out_dir / level).glob("*.geojson"), key=lambda p: p.name)
+    if not parts:
+        level = max(intermediate_levels(entry))
     parents = parent_fixes().get(iso3, {}).get(level, {})
-    units = [
-        (parents.get(f["properties"].get("src_shape_id", ""), part.stem), f["geometry"])
-        for part in sorted((out_dir / level).glob("*.geojson"), key=lambda p: p.name)
-        for f in json.loads(part.read_text("utf-8"))["features"]
-    ]
-    drawn = dissolve(units)
+    units = []
+    for path in parts or [out_dir / f"{iso3}_{level}.geojson"]:
+        for f in json.loads(path.read_text("utf-8"))["features"]:
+            p = f["properties"]
+            parent = path.stem if parts else p["adm1ISO"]
+            units.append((parents.get(p.get("src_shape_id", ""), parent), f["geometry"]))
+    placed = [u for u in units if u[0] != "unassigned"]
+    drawn = dissolve(placed)
     if set(drawn) != set(names):
         raise SystemExit(
             f"{iso3}: {level} and wgj/tables/adm1_from_units.json disagree about "
@@ -564,7 +570,8 @@ def redraw_adm1(iso3: str, entry: dict) -> int:
                 "type": "Feature",
                 "properties": {
                     "shapeName": name,
-                    "shapeISO": key,
+                    # A lower-case key is a slug of the name, not an ISO code.
+                    "shapeISO": "" if key.islower() else key,
                     "shapeGroup": iso3,
                     "shapeType": "ADM1",
                 },
@@ -574,15 +581,19 @@ def redraw_adm1(iso3: str, entry: dict) -> int:
         ],
     }
     (out_dir / f"{iso3}_ADM1.geojson").write_text(json.dumps(data, ensure_ascii=False), "utf-8")
-    print(f"      {len(names)} ADM1 units drawn from {level}")
+    left_out = len(units) - len(placed)
+    print(
+        f"      {len(names)} ADM1 units drawn from {level}"
+        + (f", {left_out} unit(s) with no parent left out" if left_out else "")
+    )
     return len(names)
 
 
 def inherit_provenance(iso3: str, datasets: dict[str, dict]) -> None:
-    """An ADM1 drawn from the municipal tier has that tier's source and licence."""
+    """An ADM1 drawn from the finest tier has that tier's source and licence."""
     if iso3 not in adm1_from_units():
         return
-    parent = datasets[countries()[iso3]["municipal_level"]]
+    parent = datasets[max(datasets)]
     for key in ("simplification", "license", "src_provider", "src_year"):
         if key in parent:
             datasets["ADM1"][key] = parent[key]
@@ -642,10 +653,10 @@ def build_geoboundaries(iso3: str, entry: dict) -> list[dict]:
         muni = build_gb_municipal(iso3, entry, out_dir, adm1_path)
         if muni:
             results.append(muni)
-            redraw_adm1(iso3, entry)
         else:
             print("      not available under a permissive licence")
 
+    redraw_adm1(iso3, entry)
     return results
 
 

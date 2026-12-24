@@ -24,7 +24,7 @@
       "public-domain"
     ]
   },
-  "notes": "Provinces and districts predate the 2025 reform, which merged the 63 provinces into 34 and abolished the district level. Côn Đảo, a district of Bà Rịa–Vũng Tàu, comes upstream as a 64th first-level unit sharing that province's code (VN-43); its code is cleared and it is keyed by name. Hoang Sa (the Paracel Islands) and Truong Sa (the Spratly Islands) are claimed by several countries and are published without a province. See Disputed boundaries.",
+  "notes": "Provinces and districts predate the 2025 reform, which merged the 63 provinces into 34 and abolished the district level. Côn Đảo, a district of Bà Rịa–Vũng Tàu, comes upstream as a 64th first-level unit sharing that province's code (VN-43); its code is cleared and it is keyed by name. Hoang Sa (the Paracel Islands) and Truong Sa (the Spratly Islands) are claimed by several countries and are published without a province. The 64 first-level outlines are drawn from the districts: upstream's own layer has them displaced, and puts islets of both groups in Đà Nẵng and Khánh Hòa. See Disputed boundaries.",
   "datasets": [
     {
       "level": "ADM0",
@@ -59,18 +59,18 @@
     {
       "level": "ADM1",
       "path": "data/earth/VNM/VNM_ADM1.geojson",
-      "bytes": 359722,
-      "sha256": "3d112348e88cfc29527954bfaabcb4eb5c8f903f695f498699e230577097c0c0",
+      "bytes": 1384915,
+      "sha256": "9acf75481f999a50ef34870787adc3c73522b7def2f123a543b4ea1260c57ea3",
       "features": 64,
       "bbox": [
-        102.145883,
-        8.439958,
-        114.996965,
-        23.390974
+        102.144078,
+        8.408631,
+        109.469058,
+        23.391995
       ],
       "geometry_types": {
-        "MultiPolygon": 11,
-        "Polygon": 53
+        "MultiPolygon": 17,
+        "Polygon": 47
       },
       "properties": [
         "parentID",
@@ -78,18 +78,17 @@
         "shapeGroup",
         "shapeISO",
         "shapeName",
-        "shapeType",
-        "src_shape_id"
+        "shapeType"
       ],
       "preview": "data/earth/VNM/preview/VNM_ADM1.preview.geojson",
-      "preview_bytes": 31894,
+      "preview_bytes": 75589,
       "simplification": {
         "method": "visvalingam",
         "tolerance_m": 100
       },
-      "license": "public-domain",
-      "src_provider": "geoBoundaries, Wikipedia",
-      "src_year": "2008"
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "OCHA ROAP, Government of Viet Nam",
+      "src_year": "2020"
     },
     {
       "level": "ADM2",

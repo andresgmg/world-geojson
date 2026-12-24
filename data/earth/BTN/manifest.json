@@ -59,8 +59,8 @@
     {
       "level": "ADM1",
       "path": "data/earth/BTN/BTN_ADM1.geojson",
-      "bytes": 219234,
-      "sha256": "cc22f2e383fb47131409b2e3b166543fc28869ae96d086abaa22bd9b61abf520",
+      "bytes": 219235,
+      "sha256": "c21e25474d4898ef6445cee461999f757231196eb67433310940910e8cf22607",
       "features": 20,
       "bbox": [
         88.746041,
@@ -80,7 +80,7 @@
         "shapeType"
       ],
       "preview": "data/earth/BTN/preview/BTN_ADM1.preview.geojson",
-      "preview_bytes": 13702,
+      "preview_bytes": 13703,
       "simplification": {
         "method": "visvalingam",
         "tolerance_m": 100

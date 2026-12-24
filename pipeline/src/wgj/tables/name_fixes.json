@@ -6,7 +6,8 @@
     "that is not the unit's.",
     "",
     "CHN ADM1: geoBoundaries names Guangdong 'Guangzhou Province' (its capital)",
-    "and doubles Ningxia's name. CHN ADM2: Macao comes with no name at all.",
+    "and doubles Ningxia's name. CHN ADM2: Macao comes with no name at all,",
+    "and Linzhang, in Hebei, as a second 'Anyangxian', its neighbour in Henan.",
     "",
     "NZL ADM2: ten names with macrons arrive double-encoded (UTF-8 read as",
     "Latin-1): 'Å\\u008ctorohanga' for 'Ōtorohanga'.",
@@ -23,7 +24,8 @@
       "43563684B38891657012300": "Guangdong Province"
     },
     "ADM2": {
-      "17275852B34966799109471": "Macao"
+      "17275852B34966799109471": "Macao",
+      "17275852B63554143431725": "Linzhangxian"
     }
   },
   "NPL": {

@@ -24,6 +24,7 @@
       "public-domain"
     ]
   },
+  "notes": "The 32 first-level outlines are drawn from the municipalities: upstream's own layer has them displaced.",
   "datasets": [
     {
       "level": "ADM0",
@@ -58,18 +59,18 @@
     {
       "level": "ADM1",
       "path": "data/earth/DOM/DOM_ADM1.geojson",
-      "bytes": 51863,
-      "sha256": "b533f27af991a007adfc827b3684f3b29c23843fb4f2cba45042ed189de6dfa1",
+      "bytes": 336811,
+      "sha256": "1411ee504295a42260d726650cf8ea2d593af34c5607b5ea2fad66102a9d5d31",
       "features": 32,
       "bbox": [
-        -72.009838,
-        17.545559,
-        -68.328603,
-        19.93769
+        -72.003883,
+        17.470417,
+        -68.323196,
+        19.932083
       ],
       "geometry_types": {
-        "MultiPolygon": 2,
-        "Polygon": 30
+        "MultiPolygon": 10,
+        "Polygon": 22
       },
       "properties": [
         "parentID",
@@ -77,18 +78,17 @@
         "shapeGroup",
         "shapeISO",
         "shapeName",
-        "shapeType",
-        "src_shape_id"
+        "shapeType"
       ],
       "preview": "data/earth/DOM/preview/DOM_ADM1.preview.geojson",
-      "preview_bytes": 10808,
+      "preview_bytes": 23400,
       "simplification": {
         "method": "visvalingam",
         "tolerance_m": 100
       },
-      "license": "public-domain",
-      "src_provider": "Natural Earth",
-      "src_year": "2022"
+      "license": "CC-BY-4.0",
+      "src_provider": "Caribbean GeoPortal, N/A",
+      "src_year": "2020"
     },
     {
       "level": "ADM2",

@@ -24,7 +24,7 @@
       "public-domain"
     ]
   },
-  "notes": "geoBoundaries publishes ADM2 (196 provinces) but no ADM3; Peru's municipal tier is the district and is unavailable.",
+  "notes": "geoBoundaries publishes ADM2 (196 provinces) but no ADM3; Peru's municipal tier is the district and is unavailable. The 26 first-level outlines are drawn from the provinces: upstream's own layer has them displaced. Lake Junín is in none of them.",
   "datasets": [
     {
       "level": "ADM0",
@@ -59,18 +59,18 @@
     {
       "level": "ADM1",
       "path": "data/earth/PER/PER_ADM1.geojson",
-      "bytes": 191246,
-      "sha256": "0588fa4a947eef03b9bf4733f3e064a3d9c8009d28000ddfc1ad5bbb80a4dded",
+      "bytes": 1669752,
+      "sha256": "11d591642018b9723fa7999e5b7687ceab8f257f09445ac31d37047f15ae0a03",
       "features": 26,
       "bbox": [
-        -81.327698,
-        -18.35944,
-        -68.642818,
-        -0.01409
+        -81.328103,
+        -18.350928,
+        -68.652279,
+        -0.038606
       ],
       "geometry_types": {
-        "MultiPolygon": 2,
-        "Polygon": 24
+        "MultiPolygon": 1,
+        "Polygon": 25
       },
       "properties": [
         "parentID",
@@ -78,18 +78,17 @@
         "shapeGroup",
         "shapeISO",
         "shapeName",
-        "shapeType",
-        "src_shape_id"
+        "shapeType"
       ],
       "preview": "data/earth/PER/preview/PER_ADM1.preview.geojson",
-      "preview_bytes": 14757,
+      "preview_bytes": 78021,
       "simplification": {
         "method": "visvalingam",
         "tolerance_m": 100
       },
-      "license": "public-domain",
-      "src_provider": "Wikimedia Commons",
-      "src_year": "2008"
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Instituto Geográfico Nacional - IGN, OCHA ROLAC",
+      "src_year": "2020"
     },
     {
       "level": "ADM2",
