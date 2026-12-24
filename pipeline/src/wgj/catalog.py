@@ -37,7 +37,7 @@ import logging
 import shutil
 from pathlib import Path
 
-from wgj import l10n
+from wgj import l10n, licensing
 from wgj.paths import SCHEMAS, data_base, data_dir
 from wgj.paths import rel as rel_path
 from wgj.text import group_slug as slug
@@ -162,6 +162,70 @@ def render_dataset(
         out.append(f'!!! note "{t["no_whole"]}"\n\n' + t["no_whole_why"])
     else:
         out.append(f'!!! failure "{t["incomplete"]}"\n\n' + t["incomplete_how"])
+
+
+def structured_data(manifest: dict, page: str, site: str, raw: str, lang: str = "en") -> str:
+    """schema.org `Dataset` markup, which Google Dataset Search indexes.
+
+    `page` is the page's path under catalog/, without its suffix. The files are
+    linked by their raw URL, which serves every one of them; jsDelivr may
+    refuse the repository for its size.
+    """
+    t = l10n.TEXT[lang]
+    name = l10n.name(manifest, lang)
+    datasets = manifest.get("datasets", [])
+    src = manifest.get("source") or {}
+    codes = [manifest.get("iso_a2"), manifest.get("iso_a3") or manifest.get("code")]
+    place: dict = {"@type": "Place", "name": name}
+    bbox = (datasets[0].get("bbox") if datasets else None) or []
+    # A box that spans the globe is a country cut by the antimeridian (Fiji),
+    # not its extent.
+    if len(bbox) == 4 and bbox[2] - bbox[0] < 180:
+        west, south, east, north = bbox
+        place["geo"] = {"@type": "GeoShape", "box": f"{south} {west} {north} {east}"}
+    files = [
+        (ds, f)
+        for ds in datasets
+        for f in ([ds] if ds.get("path") else ds.get("parts") or [])
+        if f.get("path")
+    ]
+    data = {
+        "@context": "https://schema.org/",
+        "@type": "Dataset",
+        "name": l10n.title(manifest, lang),
+        "description": t["description"].format(
+            name=name, levels=l10n.levels_summary(manifest, lang)
+        ),
+        "url": f"{site}{'' if lang == 'en' else lang + '/'}catalog/{page}/",
+        **({} if lang == "en" else {"sameAs": f"{site}catalog/{page}/"}),
+        "keywords": [name, *(c for c in codes if c), "GeoJSON", t["keyword"]],
+        "isAccessibleForFree": True,
+        "license": [
+            licensing.URLS[v]
+            for v in sorted({ds["license"] for ds in datasets if ds.get("license")})
+        ],
+        "creator": {"@type": "Organization", "name": src.get("name"), "url": src.get("url")},
+        "publisher": {"@type": "Organization", "name": "World GeoJSON", "url": site},
+        "includedInDataCatalog": {
+            "@type": "DataCatalog",
+            "name": "World GeoJSON",
+            "url": f"{site}catalog/",
+        },
+        "spatialCoverage": place,
+        "distribution": [
+            {
+                "@type": "DataDownload",
+                "name": f["path"].rsplit("/", 1)[-1],
+                "encodingFormat": "application/geo+json",
+                "contentUrl": f"{raw}/{f['path']}",
+                **({"license": licensing.URLS[ds["license"]]} if ds.get("license") else {}),
+            }
+            for ds, f in files
+        ],
+    }
+    # One line, so Markdown takes it as one raw block; `</` would end the tag.
+    text = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{text}</script>\n'
 
 
 def render_country(manifest: dict, up: str, cdn: str, raw: str, lang: str = "en") -> str:
@@ -297,7 +361,7 @@ def suffix(lang: str) -> str:
     return ".md" if lang == "en" else f".{lang}.md"
 
 
-def generate(docs_dir: Path, cdn: str, raw: str) -> int:
+def generate(docs_dir: Path, cdn: str, raw: str, site: str = "") -> int:
     catalog = docs_dir / "catalog"
     wanted: dict[Path, str] = {}
     assets: dict[Path, Path] = {}
@@ -339,7 +403,12 @@ def generate(docs_dir: Path, cdn: str, raw: str) -> int:
         # docs root, so links back out need three levels of `../`.
         for lang in l10n.LANGS:
             page = folder / f"{code}{suffix(lang)}"
-            wanted[catalog / page] = render_country(manifest, "../../../", cdn, raw, lang)
+            url = (folder / code).as_posix()
+            wanted[catalog / page] = (
+                render_country(manifest, "../../../", cdn, raw, lang)
+                + "\n"
+                + structured_data(manifest, url, site, raw, lang)
+            )
             _EDIT_TARGETS[(Path("catalog") / page).as_posix()] = rel_path(manifest_path)
 
         coverage.append(
@@ -435,6 +504,7 @@ def on_config(config):
         Path(config["docs_dir"]),
         extra.get("data_cdn", ""),
         extra.get("data_raw", ""),
+        config.get("site_url") or "",
     )
     changed += publish_schemas(Path(config["docs_dir"]))
     log.info("gen_catalog: %d catalog file(s) written", changed)

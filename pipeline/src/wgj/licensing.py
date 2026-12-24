@@ -46,6 +46,22 @@ COPYLEFT = re.compile(r"ODbL|open database licen[cs]e|share.?alike|CC[ -]BY[ -]S
 # as the `license` enum; wgj.schema checks the two agree.
 ALLOWED: frozenset[str] = frozenset(ident for _, ident in PERMISSIVE)
 
+# Where each licence's text lives, for the catalog's schema.org markup.
+URLS: dict[str, str] = {
+    "public-domain": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/",
+    "CC-BY-3.0-IGO": "https://creativecommons.org/licenses/by/3.0/igo/",
+    "CC-BY-3.0": "https://creativecommons.org/licenses/by/3.0/",
+    "CC-BY-2.5": "https://creativecommons.org/licenses/by/2.5/",
+    "Etalab-2.0": "https://spdx.org/licenses/etalab-2.0.html",
+    "OGL-Canada-2.0": "https://open.canada.ca/en/open-government-licence-canada",
+    "OGL-UK-3.0": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "DL-DE-BY-2.0": "https://www.govdata.de/dl-de/by-2-0",
+    "ODC-By-1.0": "https://opendatacommons.org/licenses/by/1.0/",
+    "SG-ODL-1.0": "https://data.gov.sg/open-data-licence",
+}
+
 
 def spdx(license_text: str) -> str | None:
     """Map geoBoundaries' free-text licence onto an SPDX id, or None."""

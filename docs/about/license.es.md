@@ -24,8 +24,8 @@ CC BY 4.0 sigue siendo CC BY 4.0 diga lo que diga esta página, y su requisito
 de atribución te alcanza a ti.
 
 La licencia se registra **por dataset**, porque los niveles de un mismo país
-vienen habitualmente de proveedores distintos: el contorno de Brasil es dominio
-público, sus estados CC BY 2.5 y sus municipios CC BY 3.0 IGO. Cada
+vienen habitualmente de proveedores distintos: el contorno de Camerún es
+dominio público, sus regiones CC BY 3.0 y sus comunas CC BY 4.0. Cada
 `manifest.json` lleva `datasets[].license`, y consolida los valores distintos
 en `source.license` — `"mixed"` más una lista `licenses` cuando difieren.
 Chile, abreviado:
