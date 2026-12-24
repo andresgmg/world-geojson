@@ -71,8 +71,8 @@ your application unannounced.
 
 !!! note "jsDelivr may refuse this repository"
 
-    jsDelivr documents limits of 150 MB per repository and 20 MB per file for
-    its GitHub endpoint, and this repository is over 150 MB. Raw URLs, or a git
+    jsDelivr documents limits of 50 MB per repository and 20 MB per file for
+    its GitHub endpoint, and this repository is far over 50 MB. Raw URLs, or a git
     sparse checkout of the country directories you need, are the reliable
     path today.
 
@@ -88,7 +88,8 @@ Write the version's Changelog section before pushing its tag, so the release
 notes find it. A release that failed, or was tagged before its section
 existed, is published again by running the Release workflow on `main` by hand
 (Actions → Release → Run workflow) with the tag: the data comes from the tag,
-the workflow and the notes from `main`.
+the workflow and the notes from `main`. The highest version tagged is the one
+GitHub shows as the latest release, whatever order the runs finish in.
 
 ## The legacy root files
 

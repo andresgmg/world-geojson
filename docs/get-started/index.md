@@ -32,9 +32,9 @@ That has consequences worth knowing up front:
 - **Do not clone the whole repository** just to get one country. Use a sparse
   checkout; [Download & CDN](download.md#git) shows how.
 - **The CDN is not guaranteed.** jsDelivr caps files at 20 MB — every file in
-  `data/` is under that — but it also documents a 150 MB limit per repository,
-  which this one currently exceeds, so it may refuse to serve it. Raw GitHub
-  URLs always work.
+  `data/` is under that — but it also documents a 50 MB limit per repository,
+  which this one is far over, so it refuses some files. Raw GitHub URLs always
+  work.
 
 !!! note "The legacy root files are the exception"
 

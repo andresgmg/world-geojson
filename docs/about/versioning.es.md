@@ -75,10 +75,10 @@ arriba llega a tu aplicación sin previo aviso.
 
 !!! note "jsDelivr puede rechazar este repositorio"
 
-    jsDelivr documenta límites de 150 MB por repositorio y 20 MB por archivo
-    para su endpoint de GitHub, y este repositorio supera los 150 MB. Las URLs
-    crudas, o un sparse checkout de git de los directorios de país que
-    necesites, son la vía fiable hoy.
+    jsDelivr documenta límites de 50 MB por repositorio y 20 MB por archivo
+    para su endpoint de GitHub, y este repositorio supera con mucho los 50 MB.
+    Las URLs crudas, o un sparse checkout de git de los directorios de país
+    que necesites, son la vía fiable hoy.
 
 Subir una etiqueta `vX.Y.Z` publica además una **GitHub Release con los datos
 como assets**: `world-geojson-vX.Y.Z-{ISO3}.zip` por territorio (la carpeta
@@ -93,7 +93,8 @@ etiqueta, para que las notas de la release la encuentren. Una release que falló
 o que se etiquetó antes de que existiera su sección, se vuelve a publicar
 lanzando a mano el workflow Release sobre `main` (Actions → Release → Run
 workflow) con la etiqueta: los datos salen de la etiqueta; el workflow y las
-notas, de `main`.
+notas, de `main`. La versión más alta etiquetada es la que GitHub muestra como
+release más reciente, sea cual sea el orden en que terminen las publicaciones.
 
 ## Los archivos heredados de la raíz
 

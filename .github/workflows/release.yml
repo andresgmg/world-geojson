@@ -98,7 +98,19 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          set -euo pipefail
+          # "Latest" goes to the highest version tagged, not to the run that
+          # ends last: v1.4.0 and v1.5.0, pushed together, finished a second
+          # apart and the older one took it. Read the tags here rather than at
+          # the start, so one pushed while the assets were built counts too.
+          newest=$(git ls-remote --tags --refs origin 'refs/tags/v*' \
+            | sed 's|.*refs/tags/||' \
+            | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' \
+            | sort -V | tail -n 1)
+          if [ "${TAG}" = "${newest}" ]; then latest=true; else latest=false; fi
+          echo "newest tag: ${newest}; ${TAG} marked as latest: ${latest}"
           gh release create "${TAG}" \
+            --latest="${latest}" \
             --title "World GeoJSON ${TAG}" \
             --notes-file dist/NOTES.md \
             dist/world-geojson-*.zip dist/index.json dist/SHA256SUMS

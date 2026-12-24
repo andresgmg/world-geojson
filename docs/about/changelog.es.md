@@ -6,6 +6,13 @@ datos según [Versionado y estabilidad](versioning.md).
 
 ## Sin publicar
 
+### Corregido
+
+- La documentación daba como límite por repositorio de jsDelivr 150 MB, que es
+  el de los paquetes de npm. Para los repositorios de GitHub son 50 MB.
+- Publicar varias releases de datos a la vez ya no deja que una más antigua se
+  quede con la marca «Latest» de GitHub.
+
 ### Cambiado
 
 - Los clientes `geoworld` (Python y JavaScript) usan por defecto los datos

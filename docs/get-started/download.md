@@ -13,11 +13,12 @@ https://cdn.jsdelivr.net/gh/andresgmg/world-geojson@main/<path>
 !!! danger "jsDelivr may refuse this repository"
 
     jsDelivr documents two limits for its GitHub endpoint: **20 MB per file**
-    and **150 MB per repository**. Every file under `data/` is under the first
+    and **50 MB per repository**. Every file under `data/` is under the first
     — the largest is 14.9 MB, and levels that would exceed it are split by
-    ADM1. The repository as a whole currently exceeds the second, so jsDelivr
-    may refuse it. Treat the CDN as an optimisation to try, not a dependency:
-    raw GitHub URLs are the reliable path today, and the
+    ADM1. The repository as a whole is far over the second, so jsDelivr serves
+    some files and refuses others with a 403 or a 429. Treat the CDN as an
+    optimisation to try, not a dependency: raw GitHub URLs are the reliable
+    path today, and the
     [Release assets](#release-assets) are the pinned download.
 
     The legacy 72 MB `comunas.geojson` in the repository root is above the
