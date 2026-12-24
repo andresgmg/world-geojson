@@ -6,6 +6,22 @@ data in [Versioning & stability](versioning.md).
 
 ## Unreleased
 
+### Changed
+
+- The `geoworld` clients (Python and JavaScript) default to data `1.5.0`,
+  and their `Terms` type lists `adm3` and `adm4`. This ships with the next
+  `python-v*` and `js-v*` tags; until then, pass `version="1.5.0"` /
+  `{ version: "1.5.0" }` to read Asia, Oceania, the intermediate levels and
+  the corrections of 1.5.0.
+
+## [1.5.0] — 2026-12-24
+
+Corrections to 21 countries: units filed under the wrong parent, first-level
+outlines redrawn and names fixed. **224 units change parent and `id`, ten
+districts of Nepal change name and `id`, and the first level of eight countries
+goes from public domain to requiring attribution.** The files of the other 222
+territories are identical to 1.4.0's.
+
 ### Fixed — Argentina's provinces
 
 - **ADM1 now has Entre Ríos (`ARG:ADM1:AR-E`), and with it the 24
@@ -370,6 +386,8 @@ Vietnam; every id starts with `VNM:ADM2:`.
 - Every country page of the catalog has its own title, description and intro,
   with the local names of its levels ("Chile GeoJSON: regions, provinces and
   communes"), and a full Spanish version, notes included.
+- Every country page of the catalog describes its files with schema.org
+  `Dataset` markup, which Google Dataset Search reads.
 - A new README: a map drawn from the data, download links for every country
   and level by continent, and the Spanish text in its own `README.es.md`.
 - `wgj readme` writes the READMEs' country tables from `data/index.json` (CI
@@ -391,10 +409,6 @@ Vietnam; every id starts with `VNM:ADM2:`.
   working. The documentation site moved to
   `https://andresgmg.github.io/world-geojson/`, and the JSON Schemas' `$id`
   moved with it: update any schema URL you reference.
-- The `geoworld` clients (Python and JavaScript) default to data `1.4.0`,
-  and their `Terms` type lists `adm3` and `adm4`. This ships with the next
-  `python-v*` and `js-v*` tags; until then, pass `version="1.4.0"` /
-  `{ version: "1.4.0" }` to read Asia, Oceania and the intermediate levels.
 
 ## [1.4.0] — 2026-12-02
 

@@ -71,5 +71,5 @@ def test_summarise_licences_follows_the_datasets() -> None:
 
 def test_allow_list_matches_the_schema() -> None:
     """One list, two homes: the fetch-time mapping and the manifest schema's enum."""
-    assert schema.allowed_licenses() == licensing.ALLOWED
+    assert schema.allowed_licenses() == licensing.ALLOWED == set(licensing.URLS)
     assert "ODbL-1.0" not in licensing.ALLOWED

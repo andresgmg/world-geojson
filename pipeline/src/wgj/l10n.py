@@ -149,6 +149,7 @@ TEXT = {
             "dataset licences relate to this project's own licence."
         ),
         "no_source": "Not recorded. This dataset is incomplete.",
+        "keyword": "administrative boundaries",
         "unknown": "unknown",
         "catalog": "Catalog",
         "catalog_title": "GeoJSON catalog: every country and territory",
@@ -245,6 +246,7 @@ TEXT = {
             "relacionan las licencias de los datos con la de este proyecto."
         ),
         "no_source": "Sin registrar. Este dataset está incompleto.",
+        "keyword": "límites administrativos",
         "unknown": "desconocida",
         "catalog": "Catálogo",
         "catalog_title": "Catálogo GeoJSON: todos los países y territorios",

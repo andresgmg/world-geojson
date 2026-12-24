@@ -44,7 +44,7 @@ fija de los datos:
 ```python
 from geoworld import GeoWorld  # pip install geoworld
 
-world = GeoWorld("1.4.0")
+world = GeoWorld("1.5.0")
 world.get("CHL", "ADM1")["features"][0]["id"]  # "CHL:ADM1:CL-CO"
 world.children("CHL:ADM1:CL-TA")  # las provincias de Tarapacá
 ```

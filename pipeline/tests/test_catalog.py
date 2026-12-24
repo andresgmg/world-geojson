@@ -87,6 +87,48 @@ def test_country_pages_have_their_own_title_and_working_maps(tmp_path: Path) -> 
     assert Path(os.path.normpath(page / src)).is_file()
 
 
+def _ld(page: Path) -> dict:
+    text = page.read_text("utf-8").split('<script type="application/ld+json">')[1]
+    return json.loads(text.split("</script>")[0])
+
+
+def test_country_pages_carry_dataset_markup(tmp_path: Path) -> None:
+    docs = tmp_path / "docs"
+    docs.mkdir()
+    catalog.generate(docs, "", "https://raw.example", "https://site.example/")
+    folder = docs / "catalog" / "earth" / "caribbean"
+    en, es = _ld(folder / "dom.md"), _ld(folder / "dom.es.md")
+    assert en["@type"] == "Dataset"
+    assert en["name"] == "Dominican Republic GeoJSON: provinces and municipalities"
+    assert en["url"] == es["sameAs"] == "https://site.example/catalog/earth/caribbean/dom/"
+    assert es["url"] == "https://site.example/es/catalog/earth/caribbean/dom/"
+    assert es["name"] == "GeoJSON de República Dominicana: provincias y municipios"
+    # Google asks for 50 to 5,000 characters, even for a territory with one level.
+    for page in folder.glob("*.md"):
+        assert 50 <= len(_ld(page)["description"]) <= 5000
+    south, west, north, east = map(float, en["spatialCoverage"]["geo"]["box"].split())
+    assert 17 < south < north < 20 and -73 < west < east < -68
+    files = [d["contentUrl"].rsplit("/", 1)[1] for d in en["distribution"]]
+    assert files == ["DOM_ADM0.geojson", "DOM_ADM1.geojson", "DO-01.geojson", "DO-02.geojson"]
+    assert all(d["license"] in en["license"] for d in en["distribution"])
+
+
+def test_dataset_markup_leaves_out_a_box_across_the_antimeridian() -> None:
+    manifest = {
+        "body": "earth",
+        "iso_a3": "FJI",
+        "name": {"en": "Fiji", "es": "Fiyi"},
+        "datasets": [
+            {"level": "ADM0", "path": "x</y.geojson", "bbox": [-180.0, -21.7, 180.0, -12]}
+        ],
+    }
+    text = catalog.structured_data(manifest, "earth/melanesia/fji", "https://site.example/", "r")
+    assert text.count("</") == 1 and text.count("\n") == 1
+    data = json.loads(text.split(">", 1)[1].rsplit("</", 1)[0])
+    assert data["spatialCoverage"] == {"@type": "Place", "name": "Fiji"}
+    assert data["distribution"][0]["contentUrl"] == "r/x</y.geojson"
+
+
 def test_nav_lists_countries_under_their_region(tmp_path: Path) -> None:
     docs = tmp_path / "docs"
     docs.mkdir()

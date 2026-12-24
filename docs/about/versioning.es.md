@@ -51,22 +51,23 @@ su `id`, los campos de jerarquía, los valores de `shapeISO` corregidos, el
 estuvo nunca fijado a los archivos 0.x; sus cambios de `shapeISO` y de
 archivos de parte se listan en el [Registro de cambios](changelog.md) como
 rompedores respecto al `main` sin publicar. **`v1.1.0`** añadió Europa y
-el nivel ADM5, **`v1.2.0`** África, **`v1.3.0`** Asia y Oceanía, y
-**`v1.4.0`**, la más reciente, añade los niveles intermedios — todas releases
-menores. Todos los archivos de datos
+el nivel ADM5, **`v1.2.0`** África, **`v1.3.0`** Asia y Oceanía,
+**`v1.4.0`** los niveles intermedios, y **`v1.5.0`**, la más reciente, corrige
+21 países — todas releases menores. Todos los archivos de datos
 publicados en 1.0.0 son idénticos byte a byte en 1.1.0 (solo los previews se
 reserializaron con la reescritura del pipeline); todos los publicados en 1.1.0
 lo son en 1.2.0, salvo el manifiesto de Francia, cuya nota cambió, y el
-índice; todos los publicados en 1.2.0 lo son en 1.3.0, salvo el índice; y
+índice; todos los publicados en 1.2.0 lo son en 1.3.0, salvo el índice;
 todos los publicados en 1.3.0 lo son en 1.4.0, salvo el índice y los
-manifiestos de los 28 territorios que ganaron un nivel.
+manifiestos de los 28 territorios que ganaron un nivel; y todos los publicados
+en 1.4.0 lo son en 1.5.0, salvo el índice y los 21 países corregidos.
 
 **Fija una etiqueta en producción** — la URL cruda con la etiqueta en lugar de
 `main`, o la forma `@etiqueta` de jsDelivr:
 
 ```
-https://raw.githubusercontent.com/andresgmg/world-geojson/v1.4.0/<ruta>
-https://cdn.jsdelivr.net/gh/andresgmg/world-geojson@v1.4.0/<ruta>
+https://raw.githubusercontent.com/andresgmg/world-geojson/v1.5.0/<ruta>
+https://cdn.jsdelivr.net/gh/andresgmg/world-geojson@v1.5.0/<ruta>
 ```
 
 `main` sigue la rama por defecto, así que una corrección de límites aguas

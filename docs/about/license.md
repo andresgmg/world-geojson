@@ -23,8 +23,8 @@ BY 4.0 stays CC BY 4.0 no matter what this page says, and its attribution
 requirement passes through to you.
 
 The licence is recorded **per dataset**, because the levels of one country
-routinely come from different providers: Brazil's outline is public domain,
-its states CC BY 2.5 and its municipalities CC BY 3.0 IGO. Every
+routinely come from different providers: Cameroon's outline is public
+domain, its regions CC BY 3.0 and its communes CC BY 4.0. Every
 `manifest.json` carries `datasets[].license`, and rolls the distinct values up
 into `source.license` — `"mixed"` plus a `licenses` list when they differ.
 Chile, abridged:
