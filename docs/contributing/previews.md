@@ -13,7 +13,7 @@ and a blocked main thread while it parses. On a phone that is a crashed tab,
 not a slow map.
 
 Separately, **jsDelivr refuses files over 20 MB** and may refuse a repository
-over 150 MB, so the CDN path is not something a catalog map can depend on.
+over 50 MB, so the CDN path is not something a catalog map can depend on.
 
 And a 420-pixel-tall map cannot render 11-centimetre precision anyway. The
 detail is not being lost — it was never visible.

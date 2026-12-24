@@ -34,9 +34,9 @@ Eso tiene consecuencias que conviene saber de entrada:
 - **No clones el repositorio entero** solo para obtener un país. Usa un sparse
   checkout; [Descarga y CDN](download.md#git) muestra cómo.
 - **El CDN no está garantizado.** jsDelivr limita los archivos a 20 MB — todos
-  los de `data/` están por debajo — pero también documenta un límite de 150 MB
-  por repositorio, que este supera actualmente, así que puede negarse a
-  servirlo. Las URLs raw de GitHub siempre funcionan.
+  los de `data/` están por debajo — pero también documenta un límite de 50 MB
+  por repositorio, que este supera con mucho, así que rechaza algunos
+  archivos. Las URLs raw de GitHub siempre funcionan.
 
 !!! note "Los archivos heredados de la raíz son la excepción"
 

@@ -13,7 +13,7 @@ en heap de JavaScript tras `JSON.parse`, y el hilo principal bloqueado mientras
 parsea. En un móvil es una pestaña que revienta, no un mapa lento.
 
 Aparte, **jsDelivr rechaza archivos de más de 20 MB** y puede rechazar un
-repositorio de más de 150 MB, así que la ruta CDN no es algo de lo que un mapa
+repositorio de más de 50 MB, así que la ruta CDN no es algo de lo que un mapa
 del catálogo pueda depender.
 
 Y un mapa de 420 píxeles de alto no puede dibujar precisión de 11 centímetros

@@ -6,6 +6,13 @@ data in [Versioning & stability](versioning.md).
 
 ## Unreleased
 
+### Fixed
+
+- The documentation gave jsDelivr's limit per repository as 150 MB, which is
+  the one for npm packages. For GitHub repositories it is 50 MB.
+- Publishing several data releases at once no longer lets an older one take
+  the "Latest" mark on GitHub.
+
 ### Changed
 
 - The `geoworld` clients (Python and JavaScript) default to data `1.5.0`,
