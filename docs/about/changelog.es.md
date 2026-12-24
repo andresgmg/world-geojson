@@ -6,6 +6,22 @@ datos según [Versionado y estabilidad](versioning.md).
 
 ## Sin publicar
 
+### Cambiado
+
+- Los clientes `geoworld` (Python y JavaScript) usan por defecto los datos
+  `1.5.0`, y su tipo `Terms` incluye `adm3` y `adm4`. Llega con las próximas
+  etiquetas `python-v*` y `js-v*`; hasta entonces, pasa `version="1.5.0"` /
+  `{ version: "1.5.0" }` para leer Asia, Oceanía, los niveles intermedios
+  y las correcciones de la 1.5.0.
+
+## [1.5.0] — 2026-12-24
+
+Correcciones en 21 países: unidades archivadas bajo el padre equivocado,
+contornos de primer nivel redibujados y nombres arreglados. **224 unidades
+cambian de padre y de `id`, diez distritos de Nepal cambian de nombre y de `id`,
+y el primer nivel de ocho países pasa de dominio público a exigir atribución.**
+Los archivos de los otros 222 territorios son idénticos a los de la 1.4.0.
+
 ### Corregido — las provincias de Argentina
 
 - **El ADM1 tiene ahora Entre Ríos (`ARG:ADM1:AR-E`) y, con ella, las 24
@@ -375,6 +391,8 @@ Vietnam; todos los ids empiezan por `VNM:ADM2:`.
   propios, con los nombres locales de sus niveles («GeoJSON de Chile:
   regiones, provincias y comunas»), y una versión completa en español, notas
   incluidas.
+- Cada página de país del catálogo describe sus archivos con marcado `Dataset`
+  de schema.org, que lee Google Dataset Search.
 - Un README nuevo: un mapa dibujado con los datos, enlaces de descarga de cada
   país y nivel por continente, y el texto en español en su propio
   `README.es.md`.
@@ -399,10 +417,6 @@ Vietnam; todos los ids empiezan por `VNM:ADM2:`.
   enlaces existentes ahí siguen funcionando. El sitio de documentación pasó a
   `https://andresgmg.github.io/world-geojson/`, y con él el `$id` de los JSON
   Schemas: actualiza cualquier URL de esquema que uses.
-- Los clientes `geoworld` (Python y JavaScript) usan por defecto los datos
-  `1.4.0`, y su tipo `Terms` incluye `adm3` y `adm4`. Llega con las próximas
-  etiquetas `python-v*` y `js-v*`; hasta entonces, pasa `version="1.4.0"` /
-  `{ version: "1.4.0" }` para leer Asia, Oceanía y los niveles intermedios.
 
 ## [1.4.0] — 2026-12-02
 

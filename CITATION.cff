@@ -19,8 +19,8 @@ authors:
 repository-code: https://github.com/andresgmg/world-geojson
 url: https://andresgmg.github.io/world-geojson/
 license: MIT
-version: 1.4.0
-date-released: 2026-12-02
+version: 1.5.0
+date-released: 2026-12-24
 keywords:
   - geojson
   - administrative boundaries
