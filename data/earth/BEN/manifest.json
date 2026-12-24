@@ -20,6 +20,7 @@
     "retrieved": "2026-10-22",
     "license": "public-domain"
   },
+  "notes": "The 12 first-level outlines are drawn from the communes: upstream's own layer has them displaced.",
   "datasets": [
     {
       "level": "ADM0",
@@ -54,14 +55,14 @@
     {
       "level": "ADM1",
       "path": "data/earth/BEN/BEN_ADM1.geojson",
-      "bytes": 31807,
-      "sha256": "66d410a8ec4c845cef08b7a06686632202b2c61e2b0d5cf799bde80003544b90",
+      "bytes": 55636,
+      "sha256": "4546bcc4a1f6a2408a55e72d9d17573bdb621436464f0b28d3b8c305d4d8d0ec",
       "features": 12,
       "bbox": [
-        0.768701,
-        6.210692,
-        3.843349,
-        12.411364
+        0.774575,
+        6.225748,
+        3.851701,
+        12.40861
       ],
       "geometry_types": {
         "Polygon": 12
@@ -72,18 +73,17 @@
         "shapeGroup",
         "shapeISO",
         "shapeName",
-        "shapeType",
-        "src_shape_id"
+        "shapeType"
       ],
       "preview": "data/earth/BEN/preview/BEN_ADM1.preview.geojson",
-      "preview_bytes": 4244,
+      "preview_bytes": 5306,
       "simplification": {
         "method": "visvalingam",
         "tolerance_m": 100
       },
       "license": "public-domain",
-      "src_provider": "geoBoundaries, Wikimedia Commons",
-      "src_year": "2012"
+      "src_provider": "Map Maker Ltd., Stanford earthworks",
+      "src_year": "2007"
     },
     {
       "level": "ADM2",

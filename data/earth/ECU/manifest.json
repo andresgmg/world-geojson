@@ -24,6 +24,7 @@
       "public-domain"
     ]
   },
+  "notes": "The 24 first-level outlines are drawn from the cantons: upstream's own layer has them displaced.",
   "datasets": [
     {
       "level": "ADM0",
@@ -58,14 +59,14 @@
     {
       "level": "ADM1",
       "path": "data/earth/ECU/ECU_ADM1.geojson",
-      "bytes": 289979,
-      "sha256": "ad717a3196ff40beb72438e8858316087f1e88ec1a00bd04a1576c98e28c6e6d",
+      "bytes": 958397,
+      "sha256": "b5f6da796b3407b1f5307a2a9876e3adf8816b9061df86337d1d08c67e5211af",
       "features": 24,
       "bbox": [
-        -92.009293,
-        -5.011662,
-        -75.188588,
-        1.681731
+        -92.008462,
+        -5.015057,
+        -75.187147,
+        1.68179
       ],
       "geometry_types": {
         "MultiPolygon": 5,
@@ -77,18 +78,17 @@
         "shapeGroup",
         "shapeISO",
         "shapeName",
-        "shapeType",
-        "src_shape_id"
+        "shapeType"
       ],
       "preview": "data/earth/ECU/preview/ECU_ADM1.preview.geojson",
-      "preview_bytes": 18601,
+      "preview_bytes": 49666,
       "simplification": {
         "method": "visvalingam",
         "tolerance_m": 100
       },
-      "license": "public-domain",
-      "src_provider": "geoBoundaries, Wikimedia Commons",
-      "src_year": "2011"
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "INEC - Instituto Nacional de Estadística y Censos, OCHA ROLAC",
+      "src_year": "2019"
     },
     {
       "level": "ADM2",

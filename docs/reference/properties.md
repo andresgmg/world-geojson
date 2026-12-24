@@ -151,7 +151,7 @@ Every feature taken from geoBoundaries — ADM1 and below, 15,726 features today
 
 | Key | Type | Meaning |
 |---|---|---|
-| `src_shape_id` | string | geoBoundaries' own opaque identifier for the unit, e.g. `66186276B69138566591314`. Stable within a geoBoundaries release; not a territorial code. It is also the key under which the tables of corrections address a feature. A piece of a feature that upstream had merged adds its parent's key (`80513517B48061932483413.BO-T`, Tarija's Cercado). The ADM1 of Argentina, Bhutan, Iraq and South Korea, drawn from their municipal tier, has none |
+| `src_shape_id` | string | geoBoundaries' own opaque identifier for the unit, e.g. `66186276B69138566591314`. Stable within a geoBoundaries release; not a territorial code. It is also the key under which the tables of corrections address a feature. A piece of a feature that upstream had merged adds its parent's key (`80513517B48061932483413.BO-T`, Tarija's Cercado). The ADM1 of [16 countries](../contributing/pipeline.md#the-finalize-step), drawn from the tier below, has none |
 
 geoBoundaries' other four fields (`shapeName`, `shapeISO`, `shapeGroup`,
 `shapeType`) already match the standard vocabulary, which is why this project

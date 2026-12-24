@@ -32,6 +32,28 @@ data in [Versioning & stability](versioning.md).
   attribution**; Bhutan's goes from CC BY 3.0 to CC BY 3.0 IGO. Their features
   no longer carry `src_shape_id`.
 
+### Fixed — the first level of 12 more countries
+
+- **279 first-level outlines are now drawn from the tier below**, as Argentina's
+  are: Afghanistan, Bangladesh, Belgium, Benin, Brazil, China, Denmark, the
+  Dominican Republic, Ecuador, Peru, the Solomon Islands and Vietnam. The
+  source had them displaced, by up to several kilometres, or too coarse: none of
+  Belgium's three regions had 70 points. Measured against OCHA's
+  boundaries, every country's fit improves. The ids do not change, and most of
+  the files grow (Brazil's from 1.6 to 2.9 MB).
+- **The licence of these ADM1 files changes with their source.** Six were public
+  domain and **now require attribution**: Bangladesh, Ecuador, Peru, the Solomon
+  Islands and Vietnam (CC BY 3.0 IGO), and the Dominican Republic (CC BY 4.0).
+  Brazil's goes from CC BY 2.5 to CC BY 3.0 IGO, and Denmark's from CC BY 4.0 to
+  public domain. Their features no longer carry `src_shape_id`.
+- Vietnam's Đà Nẵng and Khánh Hòa no longer include islets of the Paracels and
+  the Spratlys, whose districts have no province. Peru's Lake Junín is in no
+  department, as it is in no province.
+- **Misspelt first-level names corrected**, with no change of id: Rio de Janeiro
+  (Jeneiro), Rio Grande do Norte (Granda), Rajshahi (Rajshani), Ghazni (Ghanzi),
+  Atlantique (Atlanique), Thimphu (Thimpu), Hermanas Mirabal (Hermanas), and
+  Hà Nội, which ended in a tab.
+
 ### Fixed — units under the wrong parent in 11 more countries
 
 - **52 units change parent**, for the same reason as Brazil's municipalities
@@ -166,10 +188,11 @@ data in [Versioning & stability](versioning.md).
 
 ### Fixed — districts of China and Vietnam under the wrong province
 
-- **48 of China's 2,391 counties and 23 of Vietnam's 708 districts change
-  province**, for the same reason as Brazil's municipalities below: 63 border
+- **49 of China's 2,391 counties and 23 of Vietnam's 708 districts change
+  province**, for the same reason as Brazil's municipalities below: 64 border
   ones were filed under a neighbour (Vu Thu, Thái Bình, was in Nam Định), and
-  eight island ones under none.
+  eight island ones under none. Linzhang, in Hebei, was in Henan and also bore
+  the name of its neighbour there, Anyangxian.
 - The provinces are those of each country's official codes, read from public
   compilations: the Ministry of Civil Affairs' for China
   ([areacodes](https://github.com/yescallop/areacodes)) and the General
@@ -209,6 +232,7 @@ China; every id starts with `CHN:ADM2:`.
 | Junlianxian | `CN-YN.junlianxian` | `CN-SC.junlianxian` |
 | Lingtaixian | `CN-SN.lingtaixian` | `CN-GS.lingtaixian` |
 | Linquanxian | `CN-HA.linquanxian` | `CN-AH.linquanxian` |
+| Linzhangxian | `CN-HA.anyangxian-2` | `CN-HE.linzhangxian` |
 | Maquxian | `CN-QH.maquxian` | `CN-GS.maquxian` |
 | Ninggangxian | `CN-HN.ninggangxian` | `CN-JX.ninggangxian` |
 | Pingluxian | `CN-HA.pingluxian` | `CN-SX.pingluxian` |

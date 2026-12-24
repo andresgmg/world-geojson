@@ -152,7 +152,8 @@ débil, y ese es justamente el punto. Es una que este proyecto sí puede cumplir
   propias sin código, que no se publican. Las Senkaku/Diaoyu y Dokdo/Takeshima
   no aparecen. La capa de distritos de Vietnam incluye Hoang Sa (las Paracel) y
   Truong Sa (las Spratly); se publican como vienen en la fuente, en
-  `unassigned`, sin provincia. Los manifiestos de `CHN` y `VNM` lo recogen.
+  `unassigned`, sin provincia, y el contorno de ninguna provincia las incluye.
+  Los manifiestos de `CHN` y `VNM` lo recogen.
 - **Baikonur.** Territorio kazajo arrendado a Rusia hasta 2050; Natural Earth
   lo dibuja aparte, y aquí `KAZ` lo incluye.
 

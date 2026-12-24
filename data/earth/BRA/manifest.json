@@ -20,11 +20,11 @@
     "license": "mixed",
     "retrieved": "2026-08-11",
     "licenses": [
-      "CC-BY-2.5",
       "CC-BY-3.0-IGO",
       "public-domain"
     ]
   },
+  "notes": "The 27 first-level outlines are drawn from the municipalities: upstream's own layer has them displaced.",
   "datasets": [
     {
       "level": "ADM0",
@@ -59,17 +59,18 @@
     {
       "level": "ADM1",
       "path": "data/earth/BRA/BRA_ADM1.geojson",
-      "bytes": 1585551,
-      "sha256": "41d6c44181c9e6502fa6348c1c500cc44fe70a89760224972277b122eaed3f11",
+      "bytes": 2862596,
+      "sha256": "ceedb661f295f992a4c8c05ca245057b5748963132dac7751b9bafcb415adb51",
       "features": 27,
       "bbox": [
-        -74.040512,
-        -33.734744,
-        -34.65613,
-        5.179929
+        -73.990479,
+        -33.750793,
+        -28.849182,
+        5.271118
       ],
       "geometry_types": {
-        "Polygon": 27
+        "MultiPolygon": 20,
+        "Polygon": 7
       },
       "properties": [
         "parentID",
@@ -77,18 +78,17 @@
         "shapeGroup",
         "shapeISO",
         "shapeName",
-        "shapeType",
-        "src_shape_id"
+        "shapeType"
       ],
       "preview": "data/earth/BRA/preview/BRA_ADM1.preview.geojson",
-      "preview_bytes": 76072,
+      "preview_bytes": 128208,
       "simplification": {
         "method": "visvalingam",
         "tolerance_m": 100
       },
-      "license": "CC-BY-2.5",
-      "src_provider": "geoBoundaries, Wikimedia Commons",
-      "src_year": "2006"
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Instituto Brasileiro de Geografia e Estatística (IBGE), OCHA ROLAC",
+      "src_year": "2020"
     },
     {
       "level": "ADM2",

@@ -24,7 +24,7 @@
       "public-domain"
     ]
   },
-  "notes": "Municipalities are a 2018 vintage (589, before the 2019 mergers that left 581).",
+  "notes": "Municipalities are a 2018 vintage (589, before the 2019 mergers that left 581). The 3 first-level outlines are drawn from the municipalities: upstream's own layer has them too coarse.",
   "datasets": [
     {
       "level": "ADM0",
@@ -59,14 +59,14 @@
     {
       "level": "ADM1",
       "path": "data/earth/BEL/BEL_ADM1.geojson",
-      "bytes": 3871,
-      "sha256": "2525e2956f0300719ba06769f963387ac66ceb20d9fdcd9cbbe55bbc4792a04b",
+      "bytes": 75084,
+      "sha256": "f0e2e2a03ccf77faee3e339a55bb40aa852f5a4b0652e8feb069e5b61c09bd82",
       "features": 3,
       "bbox": [
-        2.546011,
-        49.497238,
-        6.405029,
-        51.502464
+        2.54421,
+        49.49835,
+        6.406064,
+        51.505225
       ],
       "geometry_types": {
         "MultiPolygon": 2,
@@ -78,18 +78,17 @@
         "shapeGroup",
         "shapeISO",
         "shapeName",
-        "shapeType",
-        "src_shape_id"
+        "shapeType"
       ],
       "preview": "data/earth/BEL/preview/BEL_ADM1.preview.geojson",
-      "preview_bytes": 978,
+      "preview_bytes": 3899,
       "simplification": {
         "method": "visvalingam",
         "tolerance_m": 100
       },
       "license": "CC-BY-4.0",
-      "src_provider": "Eurostat- European Commission",
-      "src_year": "2022"
+      "src_provider": "Namur Capitale, Statistics Belgium",
+      "src_year": "2018"
     },
     {
       "level": "ADM3",

@@ -30,7 +30,7 @@ opaque upstream id; where it is non-empty it is unique within its level.
 | `adm1ISO` | string | Key of the ADM1 the feature belongs to | Every feature below ADM1 when the country publishes an ADM1, combined files included; `"unassigned"` where no parent could be determined |
 | `parentISO` | string | Key of the parent at the previous published level | Every feature that has a parent level in the catalog — ADM1 (the ISO3) and below |
 | `parentID` | string | The parent's feature `id` | The same, except `"unassigned"` features |
-| `src_shape_id` | string | geoBoundaries' opaque upstream identifier | Every geoBoundaries feature (ADM1 and below) but the ADM1 of Argentina, Bhutan, Iraq and South Korea |
+| `src_shape_id` | string | geoBoundaries' opaque upstream identifier | Every geoBoundaries feature (ADM1 and below) but the ADM1 of [16 countries](../contributing/pipeline.md#the-finalize-step) |
 | `src_*` | string or number | Other upstream attributes, namespaced | Chile: CUT codes, region and province names, official area |
 
 No other property is allowed: the schema sets `additionalProperties: false`,

@@ -24,7 +24,7 @@
       "public-domain"
     ]
   },
-  "notes": "The 64 districts (ADM2) are an intermediate level; the unions (ADM4) are below the municipal tier.",
+  "notes": "The 64 districts (ADM2) are an intermediate level; the unions (ADM4) are below the municipal tier. The 8 first-level outlines are drawn from the upazilas: upstream's own layer has them too coarse.",
   "datasets": [
     {
       "level": "ADM0",
@@ -59,18 +59,18 @@
     {
       "level": "ADM1",
       "path": "data/earth/BGD/BGD_ADM1.geojson",
-      "bytes": 51423,
-      "sha256": "18394833f1ae51f3dad7d49a88c71ea388f0d6aee9dd601b2018c36117615981",
+      "bytes": 603775,
+      "sha256": "a7193450a4c14bd41f38a8bb1d09360f71db085cb4bccfbec54bb03e3759aa89",
       "features": 8,
       "bbox": [
-        88.02078,
-        20.621472,
-        92.690857,
-        26.620988
+        88.008628,
+        20.59075,
+        92.680257,
+        26.634513
       ],
       "geometry_types": {
-        "MultiPolygon": 3,
-        "Polygon": 5
+        "MultiPolygon": 5,
+        "Polygon": 3
       },
       "properties": [
         "parentID",
@@ -78,18 +78,17 @@
         "shapeGroup",
         "shapeISO",
         "shapeName",
-        "shapeType",
-        "src_shape_id"
+        "shapeType"
       ],
       "preview": "data/earth/BGD/preview/BGD_ADM1.preview.geojson",
-      "preview_bytes": 4146,
+      "preview_bytes": 31329,
       "simplification": {
         "method": "visvalingam",
         "tolerance_m": 100
       },
-      "license": "public-domain",
-      "src_provider": "geoBoundaries, Wikimedia Commons",
-      "src_year": "2015"
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Bangladesh Bureau of Statistics (BBS), OCHA ROAP",
+      "src_year": "2020"
     },
     {
       "level": "ADM2",

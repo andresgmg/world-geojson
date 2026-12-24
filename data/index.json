@@ -7,7 +7,7 @@
     "countries": 243,
     "datasets": 499,
     "features": 99384,
-    "bytes": 402022674
+    "bytes": 409034585
   },
   "countries": [
     {
@@ -115,6 +115,7 @@
         "retrieved": "2026-12-02",
         "license": "public-domain"
       },
+      "notes": "The 34 first-level outlines are drawn from the districts: upstream's own layer has them displaced.",
       "datasets": [
         {
           "level": "ADM0",
@@ -149,14 +150,14 @@
         {
           "level": "ADM1",
           "path": "data/earth/AFG/AFG_ADM1.geojson",
-          "bytes": 98283,
-          "sha256": "a22de4f725d4aab84d5b8151842e7e7267c445bee5112cb103fd96b0b4a5c8ba",
+          "bytes": 905387,
+          "sha256": "48a02eca11dd988bd74cd6368da2be21ed2badb84057a956290d776aeee8e31f",
           "features": 34,
           "bbox": [
-            60.567605,
-            29.351278,
-            74.891782,
-            38.497534
+            60.472083,
+            29.377065,
+            74.889451,
+            38.490252
           ],
           "geometry_types": {
             "Polygon": 34
@@ -167,18 +168,17 @@
             "shapeGroup",
             "shapeISO",
             "shapeName",
-            "shapeType",
-            "src_shape_id"
+            "shapeType"
           ],
           "preview": "data/earth/AFG/preview/AFG_ADM1.preview.geojson",
-          "preview_bytes": 12765,
+          "preview_bytes": 46952,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
           },
           "license": "public-domain",
-          "src_provider": "Wikimedia, geoBoundaries",
-          "src_year": "2007"
+          "src_provider": "Afghanistan Information Management Services, Esri Disaster Response Program",
+          "src_year": "2014"
         },
         {
           "level": "ADM2",
@@ -4847,7 +4847,7 @@
           "public-domain"
         ]
       },
-      "notes": "Municipalities are a 2018 vintage (589, before the 2019 mergers that left 581).",
+      "notes": "Municipalities are a 2018 vintage (589, before the 2019 mergers that left 581). The 3 first-level outlines are drawn from the municipalities: upstream's own layer has them too coarse.",
       "datasets": [
         {
           "level": "ADM0",
@@ -4882,14 +4882,14 @@
         {
           "level": "ADM1",
           "path": "data/earth/BEL/BEL_ADM1.geojson",
-          "bytes": 3871,
-          "sha256": "2525e2956f0300719ba06769f963387ac66ceb20d9fdcd9cbbe55bbc4792a04b",
+          "bytes": 75084,
+          "sha256": "f0e2e2a03ccf77faee3e339a55bb40aa852f5a4b0652e8feb069e5b61c09bd82",
           "features": 3,
           "bbox": [
-            2.546011,
-            49.497238,
-            6.405029,
-            51.502464
+            2.54421,
+            49.49835,
+            6.406064,
+            51.505225
           ],
           "geometry_types": {
             "MultiPolygon": 2,
@@ -4901,18 +4901,17 @@
             "shapeGroup",
             "shapeISO",
             "shapeName",
-            "shapeType",
-            "src_shape_id"
+            "shapeType"
           ],
           "preview": "data/earth/BEL/preview/BEL_ADM1.preview.geojson",
-          "preview_bytes": 978,
+          "preview_bytes": 3899,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
           },
           "license": "CC-BY-4.0",
-          "src_provider": "Eurostat- European Commission",
-          "src_year": "2022"
+          "src_provider": "Namur Capitale, Statistics Belgium",
+          "src_year": "2018"
         },
         {
           "level": "ADM3",
@@ -5113,6 +5112,7 @@
         "retrieved": "2026-10-22",
         "license": "public-domain"
       },
+      "notes": "The 12 first-level outlines are drawn from the communes: upstream's own layer has them displaced.",
       "datasets": [
         {
           "level": "ADM0",
@@ -5147,14 +5147,14 @@
         {
           "level": "ADM1",
           "path": "data/earth/BEN/BEN_ADM1.geojson",
-          "bytes": 31807,
-          "sha256": "66d410a8ec4c845cef08b7a06686632202b2c61e2b0d5cf799bde80003544b90",
+          "bytes": 55636,
+          "sha256": "4546bcc4a1f6a2408a55e72d9d17573bdb621436464f0b28d3b8c305d4d8d0ec",
           "features": 12,
           "bbox": [
-            0.768701,
-            6.210692,
-            3.843349,
-            12.411364
+            0.774575,
+            6.225748,
+            3.851701,
+            12.40861
           ],
           "geometry_types": {
             "Polygon": 12
@@ -5165,18 +5165,17 @@
             "shapeGroup",
             "shapeISO",
             "shapeName",
-            "shapeType",
-            "src_shape_id"
+            "shapeType"
           ],
           "preview": "data/earth/BEN/preview/BEN_ADM1.preview.geojson",
-          "preview_bytes": 4244,
+          "preview_bytes": 5306,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
           },
           "license": "public-domain",
-          "src_provider": "geoBoundaries, Wikimedia Commons",
-          "src_year": "2012"
+          "src_provider": "Map Maker Ltd., Stanford earthworks",
+          "src_year": "2007"
         },
         {
           "level": "ADM2",
@@ -6113,7 +6112,7 @@
           "public-domain"
         ]
       },
-      "notes": "The 64 districts (ADM2) are an intermediate level; the unions (ADM4) are below the municipal tier.",
+      "notes": "The 64 districts (ADM2) are an intermediate level; the unions (ADM4) are below the municipal tier. The 8 first-level outlines are drawn from the upazilas: upstream's own layer has them too coarse.",
       "datasets": [
         {
           "level": "ADM0",
@@ -6148,18 +6147,18 @@
         {
           "level": "ADM1",
           "path": "data/earth/BGD/BGD_ADM1.geojson",
-          "bytes": 51423,
-          "sha256": "18394833f1ae51f3dad7d49a88c71ea388f0d6aee9dd601b2018c36117615981",
+          "bytes": 603775,
+          "sha256": "a7193450a4c14bd41f38a8bb1d09360f71db085cb4bccfbec54bb03e3759aa89",
           "features": 8,
           "bbox": [
-            88.02078,
-            20.621472,
-            92.690857,
-            26.620988
+            88.008628,
+            20.59075,
+            92.680257,
+            26.634513
           ],
           "geometry_types": {
-            "MultiPolygon": 3,
-            "Polygon": 5
+            "MultiPolygon": 5,
+            "Polygon": 3
           },
           "properties": [
             "parentID",
@@ -6167,18 +6166,17 @@
             "shapeGroup",
             "shapeISO",
             "shapeName",
-            "shapeType",
-            "src_shape_id"
+            "shapeType"
           ],
           "preview": "data/earth/BGD/preview/BGD_ADM1.preview.geojson",
-          "preview_bytes": 4146,
+          "preview_bytes": 31329,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
           },
-          "license": "public-domain",
-          "src_provider": "geoBoundaries, Wikimedia Commons",
-          "src_year": "2015"
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "Bangladesh Bureau of Statistics (BBS), OCHA ROAP",
+          "src_year": "2020"
         },
         {
           "level": "ADM2",
@@ -9003,7 +9001,6 @@
       "manifest": "data/earth/BRA/manifest.json",
       "license": "mixed",
       "licenses": [
-        "CC-BY-2.5",
         "CC-BY-3.0-IGO",
         "public-domain"
       ],
@@ -9034,11 +9031,11 @@
         "license": "mixed",
         "retrieved": "2026-08-11",
         "licenses": [
-          "CC-BY-2.5",
           "CC-BY-3.0-IGO",
           "public-domain"
         ]
       },
+      "notes": "The 27 first-level outlines are drawn from the municipalities: upstream's own layer has them displaced.",
       "datasets": [
         {
           "level": "ADM0",
@@ -9073,17 +9070,18 @@
         {
           "level": "ADM1",
           "path": "data/earth/BRA/BRA_ADM1.geojson",
-          "bytes": 1585551,
-          "sha256": "41d6c44181c9e6502fa6348c1c500cc44fe70a89760224972277b122eaed3f11",
+          "bytes": 2862596,
+          "sha256": "ceedb661f295f992a4c8c05ca245057b5748963132dac7751b9bafcb415adb51",
           "features": 27,
           "bbox": [
-            -74.040512,
-            -33.734744,
-            -34.65613,
-            5.179929
+            -73.990479,
+            -33.750793,
+            -28.849182,
+            5.271118
           ],
           "geometry_types": {
-            "Polygon": 27
+            "MultiPolygon": 20,
+            "Polygon": 7
           },
           "properties": [
             "parentID",
@@ -9091,18 +9089,17 @@
             "shapeGroup",
             "shapeISO",
             "shapeName",
-            "shapeType",
-            "src_shape_id"
+            "shapeType"
           ],
           "preview": "data/earth/BRA/preview/BRA_ADM1.preview.geojson",
-          "preview_bytes": 76072,
+          "preview_bytes": 128208,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
           },
-          "license": "CC-BY-2.5",
-          "src_provider": "geoBoundaries, Wikimedia Commons",
-          "src_year": "2006"
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "Instituto Brasileiro de Geografia e Estatística (IBGE), OCHA ROLAC",
+          "src_year": "2020"
         },
         {
           "level": "ADM2",
@@ -10314,8 +10311,8 @@
         {
           "level": "ADM1",
           "path": "data/earth/BTN/BTN_ADM1.geojson",
-          "bytes": 219234,
-          "sha256": "cc22f2e383fb47131409b2e3b166543fc28869ae96d086abaa22bd9b61abf520",
+          "bytes": 219235,
+          "sha256": "c21e25474d4898ef6445cee461999f757231196eb67433310940910e8cf22607",
           "features": 20,
           "bbox": [
             88.746041,
@@ -10335,7 +10332,7 @@
             "shapeType"
           ],
           "preview": "data/earth/BTN/preview/BTN_ADM1.preview.geojson",
-          "preview_bytes": 13702,
+          "preview_bytes": 13703,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
@@ -12609,7 +12606,7 @@
         "retrieved": "2026-12-02",
         "license": "public-domain"
       },
-      "notes": "geoBoundaries' ADM2 has 2,391 units, fewer than the roughly 2,850 county-level divisions; its vintage is unverified. Taiwan, Hong Kong and Macao are published as territories of their own (TWN, HKG, MAC). Natural Earth's default view draws Aksai Chin and the Paracel Islands inside China's outline. See Disputed boundaries.",
+      "notes": "geoBoundaries' ADM2 has 2,391 units, fewer than the roughly 2,850 county-level divisions; its vintage is unverified. Taiwan, Hong Kong and Macao are published as territories of their own (TWN, HKG, MAC). Natural Earth's default view draws Aksai Chin and the Paracel Islands inside China's outline. The 34 first-level outlines are drawn from the county-level divisions: upstream's own layer has them displaced. See Disputed boundaries.",
       "datasets": [
         {
           "level": "ADM0",
@@ -12644,18 +12641,18 @@
         {
           "level": "ADM1",
           "path": "data/earth/CHN/CHN_ADM1.geojson",
-          "bytes": 142387,
-          "sha256": "e27fddeb9c2485026bcc8a6489cc26e261a3b4bb2969d91d5b692d60e4ac183b",
+          "bytes": 652623,
+          "sha256": "ba169096ac5321e80e8a95f43e346beb057cdfa06315853427c2c28c878af462",
           "features": 34,
           "bbox": [
-            73.606083,
-            18.172076,
-            134.740416,
-            53.570963
+            73.451005,
+            18.163247,
+            134.976798,
+            53.531943
           ],
           "geometry_types": {
-            "MultiPolygon": 6,
-            "Polygon": 28
+            "MultiPolygon": 8,
+            "Polygon": 26
           },
           "properties": [
             "parentID",
@@ -12663,24 +12660,23 @@
             "shapeGroup",
             "shapeISO",
             "shapeName",
-            "shapeType",
-            "src_shape_id"
+            "shapeType"
           ],
           "preview": "data/earth/CHN/preview/CHN_ADM1.preview.geojson",
-          "preview_bytes": 14602,
+          "preview_bytes": 38878,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
           },
           "license": "public-domain",
-          "src_provider": "geoBoundaries, Wikimedia Commons",
-          "src_year": "2019"
+          "src_provider": "National Administration of Surveying, Mapping and Geoinformation of China, Revolutionary GIS",
+          "src_year": "2017"
         },
         {
           "level": "ADM2",
           "path": "data/earth/CHN/CHN_ADM2.geojson",
-          "bytes": 4291430,
-          "sha256": "c0cca5c4525d4c09bf2393fa710b2bd3f0f531cc0d285bd99e2461b872993a0c",
+          "bytes": 4291432,
+          "sha256": "de4005cd46a2e44cb3d8afba11bd3024173d1405dc4365638f7bfe4be785fcc2",
           "features": 2391,
           "bbox": [
             73.451005,
@@ -12703,7 +12699,7 @@
             "src_shape_id"
           ],
           "preview": "data/earth/CHN/preview/CHN_ADM2.preview.geojson",
-          "preview_bytes": 790980,
+          "preview_bytes": 790982,
           "split_by": "ADM1",
           "parts": [
             {
@@ -12916,17 +12912,17 @@
             },
             {
               "path": "data/earth/CHN/ADM2/CN-HA.geojson",
-              "bytes": 152781,
-              "sha256": "0c6455cd7adc5253181becd987305426b39bc7c4825920f50e5a6c3fc1cca8f4",
-              "features": 129,
+              "bytes": 151999,
+              "sha256": "3f3bd8fab9934c5bdb552251a0b22024cd1363a9cc075f0c874fe343162612e8",
+              "features": 128,
               "bbox": [
                 110.332061,
                 31.377428,
                 116.61924,
-                36.362183
+                36.343501
               ],
               "geometry_types": {
-                "Polygon": 129
+                "Polygon": 128
               },
               "properties": [
                 "adm1ISO",
@@ -12968,9 +12964,9 @@
             },
             {
               "path": "data/earth/CHN/ADM2/CN-HE.geojson",
-              "bytes": 174382,
-              "sha256": "7e32ea56d7ece0cd0590a82c2a1fa1b4eac15f5696debfaf48f98712b7df8e63",
-              "features": 149,
+              "bytes": 175166,
+              "sha256": "409764f4e6f333d41bdec6cf99f144af5e91226cc38f9ebde8272c300d81c290",
+              "features": 150,
               "bbox": [
                 113.440393,
                 36.038785,
@@ -12979,7 +12975,7 @@
               ],
               "geometry_types": {
                 "MultiPolygon": 1,
-                "Polygon": 148
+                "Polygon": 149
               },
               "properties": [
                 "adm1ISO",
@@ -16464,9 +16460,8 @@
       },
       "status": "ok",
       "manifest": "data/earth/DNK/manifest.json",
-      "license": "mixed",
+      "license": "public-domain",
       "licenses": [
-        "CC-BY-4.0",
         "public-domain"
       ],
       "levels": [
@@ -16494,12 +16489,9 @@
         "name": "geoBoundaries (gbOpen)",
         "url": "https://www.geoboundaries.org/",
         "retrieved": "2026-09-29",
-        "license": "mixed",
-        "licenses": [
-          "CC-BY-4.0",
-          "public-domain"
-        ]
+        "license": "public-domain"
       },
+      "notes": "The 5 first-level outlines are drawn from the municipalities: upstream's own layer has them displaced.",
       "datasets": [
         {
           "level": "ADM0",
@@ -16534,14 +16526,14 @@
         {
           "level": "ADM1",
           "path": "data/earth/DNK/DNK_ADM1.geojson",
-          "bytes": 213994,
-          "sha256": "e6a2a77306c1be0df8cda6bf23f93edac6b31a7f94b66206229113756dc37152",
+          "bytes": 92247,
+          "sha256": "8ee05c240251c386e1e7c92e313101f33374fe7c0d603b461bf36f30e2e42914",
           "features": 5,
           "bbox": [
-            8.078255,
-            54.59366,
-            15.190642,
-            57.749209
+            8.071462,
+            54.56587,
+            15.151908,
+            57.759859
           ],
           "geometry_types": {
             "MultiPolygon": 5
@@ -16552,18 +16544,17 @@
             "shapeGroup",
             "shapeISO",
             "shapeName",
-            "shapeType",
-            "src_shape_id"
+            "shapeType"
           ],
           "preview": "data/earth/DNK/preview/DNK_ADM1.preview.geojson",
-          "preview_bytes": 10719,
+          "preview_bytes": 5501,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
           },
-          "license": "CC-BY-4.0",
-          "src_provider": "geoBoundaries, Web Vectors Map",
-          "src_year": "2021"
+          "license": "public-domain",
+          "src_provider": "geoBoundaries, Wikimedia Commons",
+          "src_year": "2018"
         },
         {
           "level": "ADM2",
@@ -16788,6 +16779,7 @@
           "public-domain"
         ]
       },
+      "notes": "The 32 first-level outlines are drawn from the municipalities: upstream's own layer has them displaced.",
       "datasets": [
         {
           "level": "ADM0",
@@ -16822,18 +16814,18 @@
         {
           "level": "ADM1",
           "path": "data/earth/DOM/DOM_ADM1.geojson",
-          "bytes": 51863,
-          "sha256": "b533f27af991a007adfc827b3684f3b29c23843fb4f2cba45042ed189de6dfa1",
+          "bytes": 336811,
+          "sha256": "1411ee504295a42260d726650cf8ea2d593af34c5607b5ea2fad66102a9d5d31",
           "features": 32,
           "bbox": [
-            -72.009838,
-            17.545559,
-            -68.328603,
-            19.93769
+            -72.003883,
+            17.470417,
+            -68.323196,
+            19.932083
           ],
           "geometry_types": {
-            "MultiPolygon": 2,
-            "Polygon": 30
+            "MultiPolygon": 10,
+            "Polygon": 22
           },
           "properties": [
             "parentID",
@@ -16841,18 +16833,17 @@
             "shapeGroup",
             "shapeISO",
             "shapeName",
-            "shapeType",
-            "src_shape_id"
+            "shapeType"
           ],
           "preview": "data/earth/DOM/preview/DOM_ADM1.preview.geojson",
-          "preview_bytes": 10808,
+          "preview_bytes": 23400,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
           },
-          "license": "public-domain",
-          "src_provider": "Natural Earth",
-          "src_year": "2022"
+          "license": "CC-BY-4.0",
+          "src_provider": "Caribbean GeoPortal, N/A",
+          "src_year": "2020"
         },
         {
           "level": "ADM2",
@@ -17897,6 +17888,7 @@
           "public-domain"
         ]
       },
+      "notes": "The 24 first-level outlines are drawn from the cantons: upstream's own layer has them displaced.",
       "datasets": [
         {
           "level": "ADM0",
@@ -17931,14 +17923,14 @@
         {
           "level": "ADM1",
           "path": "data/earth/ECU/ECU_ADM1.geojson",
-          "bytes": 289979,
-          "sha256": "ad717a3196ff40beb72438e8858316087f1e88ec1a00bd04a1576c98e28c6e6d",
+          "bytes": 958397,
+          "sha256": "b5f6da796b3407b1f5307a2a9876e3adf8816b9061df86337d1d08c67e5211af",
           "features": 24,
           "bbox": [
-            -92.009293,
-            -5.011662,
-            -75.188588,
-            1.681731
+            -92.008462,
+            -5.015057,
+            -75.187147,
+            1.68179
           ],
           "geometry_types": {
             "MultiPolygon": 5,
@@ -17950,18 +17942,17 @@
             "shapeGroup",
             "shapeISO",
             "shapeName",
-            "shapeType",
-            "src_shape_id"
+            "shapeType"
           ],
           "preview": "data/earth/ECU/preview/ECU_ADM1.preview.geojson",
-          "preview_bytes": 18601,
+          "preview_bytes": 49666,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
           },
-          "license": "public-domain",
-          "src_provider": "geoBoundaries, Wikimedia Commons",
-          "src_year": "2011"
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "INEC - Instituto Nacional de Estadística y Censos, OCHA ROLAC",
+          "src_year": "2019"
         },
         {
           "level": "ADM2",
@@ -39135,7 +39126,7 @@
           "public-domain"
         ]
       },
-      "notes": "geoBoundaries publishes ADM2 (196 provinces) but no ADM3; Peru's municipal tier is the district and is unavailable.",
+      "notes": "geoBoundaries publishes ADM2 (196 provinces) but no ADM3; Peru's municipal tier is the district and is unavailable. The 26 first-level outlines are drawn from the provinces: upstream's own layer has them displaced. Lake Junín is in none of them.",
       "datasets": [
         {
           "level": "ADM0",
@@ -39170,18 +39161,18 @@
         {
           "level": "ADM1",
           "path": "data/earth/PER/PER_ADM1.geojson",
-          "bytes": 191246,
-          "sha256": "0588fa4a947eef03b9bf4733f3e064a3d9c8009d28000ddfc1ad5bbb80a4dded",
+          "bytes": 1669752,
+          "sha256": "11d591642018b9723fa7999e5b7687ceab8f257f09445ac31d37047f15ae0a03",
           "features": 26,
           "bbox": [
-            -81.327698,
-            -18.35944,
-            -68.642818,
-            -0.01409
+            -81.328103,
+            -18.350928,
+            -68.652279,
+            -0.038606
           ],
           "geometry_types": {
-            "MultiPolygon": 2,
-            "Polygon": 24
+            "MultiPolygon": 1,
+            "Polygon": 25
           },
           "properties": [
             "parentID",
@@ -39189,18 +39180,17 @@
             "shapeGroup",
             "shapeISO",
             "shapeName",
-            "shapeType",
-            "src_shape_id"
+            "shapeType"
           ],
           "preview": "data/earth/PER/preview/PER_ADM1.preview.geojson",
-          "preview_bytes": 14757,
+          "preview_bytes": 78021,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
           },
-          "license": "public-domain",
-          "src_provider": "Wikimedia Commons",
-          "src_year": "2008"
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "Instituto Geográfico Nacional - IGN, OCHA ROLAC",
+          "src_year": "2020"
         },
         {
           "level": "ADM2",
@@ -45726,7 +45716,7 @@
           "public-domain"
         ]
       },
-      "notes": "The wards (ADM3) are redistributed by direct permission, which is not a licence on the allow-list; the constituencies are published as the municipal tier.",
+      "notes": "The wards (ADM3) are redistributed by direct permission, which is not a licence on the allow-list; the constituencies are published as the municipal tier. The 10 first-level outlines are drawn from the constituencies: upstream's own layer has them displaced.",
       "datasets": [
         {
           "level": "ADM0",
@@ -45761,18 +45751,18 @@
         {
           "level": "ADM1",
           "path": "data/earth/SLB/SLB_ADM1.geojson",
-          "bytes": 53341,
-          "sha256": "6141ce0d4b08b10cf1a10794fba5a60da9354eab5b746acba8329527b5d668e4",
+          "bytes": 488152,
+          "sha256": "878a1a26bda5cbfde80fd36492896226edb7471e1dfb993bef85a63010879ede",
           "features": 10,
           "bbox": [
-            155.507986,
-            -12.290623,
-            168.825857,
-            -6.599867
+            155.512275,
+            -12.307936,
+            169.852553,
+            -5.092126
           ],
           "geometry_types": {
-            "MultiPolygon": 8,
-            "Polygon": 2
+            "MultiPolygon": 9,
+            "Polygon": 1
           },
           "properties": [
             "parentID",
@@ -45780,18 +45770,17 @@
             "shapeGroup",
             "shapeISO",
             "shapeName",
-            "shapeType",
-            "src_shape_id"
+            "shapeType"
           ],
           "preview": "data/earth/SLB/preview/SLB_ADM1.preview.geojson",
-          "preview_bytes": 4419,
+          "preview_bytes": 23050,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
           },
-          "license": "public-domain",
-          "src_provider": "Natural Earth",
-          "src_year": "2021"
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "Solomon Islands National Statistics Office (SINSO), OCHA ROAP",
+          "src_year": "2018"
         },
         {
           "level": "ADM2",
@@ -52938,7 +52927,7 @@
           "public-domain"
         ]
       },
-      "notes": "Provinces and districts predate the 2025 reform, which merged the 63 provinces into 34 and abolished the district level. Côn Đảo, a district of Bà Rịa–Vũng Tàu, comes upstream as a 64th first-level unit sharing that province's code (VN-43); its code is cleared and it is keyed by name. Hoang Sa (the Paracel Islands) and Truong Sa (the Spratly Islands) are claimed by several countries and are published without a province. See Disputed boundaries.",
+      "notes": "Provinces and districts predate the 2025 reform, which merged the 63 provinces into 34 and abolished the district level. Côn Đảo, a district of Bà Rịa–Vũng Tàu, comes upstream as a 64th first-level unit sharing that province's code (VN-43); its code is cleared and it is keyed by name. Hoang Sa (the Paracel Islands) and Truong Sa (the Spratly Islands) are claimed by several countries and are published without a province. The 64 first-level outlines are drawn from the districts: upstream's own layer has them displaced, and puts islets of both groups in Đà Nẵng and Khánh Hòa. See Disputed boundaries.",
       "datasets": [
         {
           "level": "ADM0",
@@ -52973,18 +52962,18 @@
         {
           "level": "ADM1",
           "path": "data/earth/VNM/VNM_ADM1.geojson",
-          "bytes": 359722,
-          "sha256": "3d112348e88cfc29527954bfaabcb4eb5c8f903f695f498699e230577097c0c0",
+          "bytes": 1384915,
+          "sha256": "9acf75481f999a50ef34870787adc3c73522b7def2f123a543b4ea1260c57ea3",
           "features": 64,
           "bbox": [
-            102.145883,
-            8.439958,
-            114.996965,
-            23.390974
+            102.144078,
+            8.408631,
+            109.469058,
+            23.391995
           ],
           "geometry_types": {
-            "MultiPolygon": 11,
-            "Polygon": 53
+            "MultiPolygon": 17,
+            "Polygon": 47
           },
           "properties": [
             "parentID",
@@ -52992,18 +52981,17 @@
             "shapeGroup",
             "shapeISO",
             "shapeName",
-            "shapeType",
-            "src_shape_id"
+            "shapeType"
           ],
           "preview": "data/earth/VNM/preview/VNM_ADM1.preview.geojson",
-          "preview_bytes": 31894,
+          "preview_bytes": 75589,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
           },
-          "license": "public-domain",
-          "src_provider": "geoBoundaries, Wikipedia",
-          "src_year": "2008"
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "OCHA ROAP, Government of Viet Nam",
+          "src_year": "2020"
         },
         {
           "level": "ADM2",

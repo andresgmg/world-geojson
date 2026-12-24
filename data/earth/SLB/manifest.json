@@ -24,7 +24,7 @@
       "public-domain"
     ]
   },
-  "notes": "The wards (ADM3) are redistributed by direct permission, which is not a licence on the allow-list; the constituencies are published as the municipal tier.",
+  "notes": "The wards (ADM3) are redistributed by direct permission, which is not a licence on the allow-list; the constituencies are published as the municipal tier. The 10 first-level outlines are drawn from the constituencies: upstream's own layer has them displaced.",
   "datasets": [
     {
       "level": "ADM0",
@@ -59,18 +59,18 @@
     {
       "level": "ADM1",
       "path": "data/earth/SLB/SLB_ADM1.geojson",
-      "bytes": 53341,
-      "sha256": "6141ce0d4b08b10cf1a10794fba5a60da9354eab5b746acba8329527b5d668e4",
+      "bytes": 488152,
+      "sha256": "878a1a26bda5cbfde80fd36492896226edb7471e1dfb993bef85a63010879ede",
       "features": 10,
       "bbox": [
-        155.507986,
-        -12.290623,
-        168.825857,
-        -6.599867
+        155.512275,
+        -12.307936,
+        169.852553,
+        -5.092126
       ],
       "geometry_types": {
-        "MultiPolygon": 8,
-        "Polygon": 2
+        "MultiPolygon": 9,
+        "Polygon": 1
       },
       "properties": [
         "parentID",
@@ -78,18 +78,17 @@
         "shapeGroup",
         "shapeISO",
         "shapeName",
-        "shapeType",
-        "src_shape_id"
+        "shapeType"
       ],
       "preview": "data/earth/SLB/preview/SLB_ADM1.preview.geojson",
-      "preview_bytes": 4419,
+      "preview_bytes": 23050,
       "simplification": {
         "method": "visvalingam",
         "tolerance_m": 100
       },
-      "license": "public-domain",
-      "src_provider": "Natural Earth",
-      "src_year": "2021"
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Solomon Islands National Statistics Office (SINSO), OCHA ROAP",
+      "src_year": "2018"
     },
     {
       "level": "ADM2",

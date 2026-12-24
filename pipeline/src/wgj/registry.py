@@ -102,7 +102,7 @@ def merge_units() -> dict[str, dict[str, dict[str, list[str]]]]:
 
 @cache
 def adm1_from_units() -> dict[str, dict[str, str]]:
-    """ISO3 -> ADM1 key -> shapeName, for an ADM1 drawn from the municipal tier."""
+    """ISO3 -> ADM1 key -> shapeName, for an ADM1 drawn from the finest tier."""
     return _load("adm1_from_units.json")
 
 

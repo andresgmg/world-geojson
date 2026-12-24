@@ -18,12 +18,9 @@
     "name": "geoBoundaries (gbOpen)",
     "url": "https://www.geoboundaries.org/",
     "retrieved": "2026-09-29",
-    "license": "mixed",
-    "licenses": [
-      "CC-BY-4.0",
-      "public-domain"
-    ]
+    "license": "public-domain"
   },
+  "notes": "The 5 first-level outlines are drawn from the municipalities: upstream's own layer has them displaced.",
   "datasets": [
     {
       "level": "ADM0",
@@ -58,14 +55,14 @@
     {
       "level": "ADM1",
       "path": "data/earth/DNK/DNK_ADM1.geojson",
-      "bytes": 213994,
-      "sha256": "e6a2a77306c1be0df8cda6bf23f93edac6b31a7f94b66206229113756dc37152",
+      "bytes": 92247,
+      "sha256": "8ee05c240251c386e1e7c92e313101f33374fe7c0d603b461bf36f30e2e42914",
       "features": 5,
       "bbox": [
-        8.078255,
-        54.59366,
-        15.190642,
-        57.749209
+        8.071462,
+        54.56587,
+        15.151908,
+        57.759859
       ],
       "geometry_types": {
         "MultiPolygon": 5
@@ -76,18 +73,17 @@
         "shapeGroup",
         "shapeISO",
         "shapeName",
-        "shapeType",
-        "src_shape_id"
+        "shapeType"
       ],
       "preview": "data/earth/DNK/preview/DNK_ADM1.preview.geojson",
-      "preview_bytes": 10719,
+      "preview_bytes": 5501,
       "simplification": {
         "method": "visvalingam",
         "tolerance_m": 100
       },
-      "license": "CC-BY-4.0",
-      "src_provider": "geoBoundaries, Web Vectors Map",
-      "src_year": "2021"
+      "license": "public-domain",
+      "src_provider": "geoBoundaries, Wikimedia Commons",
+      "src_year": "2018"
     },
     {
       "level": "ADM2",

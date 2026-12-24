@@ -54,7 +54,7 @@ def test_corrections_are_keyed_by_upstream_id() -> None:
         ("BGD", "ADM3"): 1,
         ("BRA", "ADM2"): 61,
         ("BTN", "ADM2"): 16,
-        ("CHN", "ADM2"): 48,
+        ("CHN", "ADM2"): 49,
         ("CMR", "ADM2"): 1,
         ("DOM", "ADM2"): 1,
         ("FJI", "ADM2"): 1,
@@ -77,11 +77,25 @@ def test_corrections_are_keyed_by_upstream_id() -> None:
     assert set(registry.merge_units()) == {"BOL"}
     drawn = registry.adm1_from_units()
     assert {c: len(names) for c, names in drawn.items()} == {
+        "AFG": 34,
         "ARG": 24,
+        "BEL": 3,
+        "BEN": 12,
+        "BGD": 8,
+        "BRA": 27,
         "BTN": 20,
+        "CHN": 34,
+        "DNK": 5,
+        "DOM": 32,
+        "ECU": 24,
         "IRQ": 18,
         "KOR": 17,
+        "PER": 26,
+        "SLB": 10,
+        "VNM": 64,
     }
+    assert all(name == name.strip() for units in drawn.values() for name in units.values())
+    assert drawn["BRA"]["BR-RJ"] == "Rio de Janeiro" and drawn["VNM"]["con-ao"] == "Côn Đảo"
     assert drawn["KOR"]["KR-29"] == "Gwangju" and drawn["IRQ"]["IQ-BG"] == "Baghdad"
     provinces = drawn["ARG"]
     assert provinces["AR-E"] == "Entre Ríos" and provinces["AR-F"] == "La Rioja"

@@ -66,7 +66,6 @@ def test_repair_draws_adm1_from_the_municipal_tier(
     entry = {"municipal_level": "ADM2"}
     names = {"XX-A": "Alpha", "XX-B": "Beta"}
     monkeypatch.setattr(gb, "adm1_from_units", lambda: {"XXX": names})
-    monkeypatch.setattr(gb, "countries", lambda: {"XXX": entry})
     # S2 is still in Alpha's part; the table already says it is Beta's.
     monkeypatch.setattr(gb, "parent_fixes", lambda: {"XXX": {"ADM2": {"S2": "XX-B"}}})
     d = tmp_path / "earth" / "XXX"
@@ -103,3 +102,22 @@ def test_repair_draws_adm1_from_the_municipal_tier(
     names["XX-C"] = "Gamma"
     with pytest.raises(SystemExit, match="disagree about XX-C"):
         gb.redraw_adm1("XXX", entry)
+
+
+def test_adm1_from_an_intermediate_level(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
+    """Peru has no municipal tier; a unit without a parent is in no ADM1."""
+    monkeypatch.setenv("WGJ_DATA", str(tmp_path))
+    names = {"XX-A": "Alpha", "isla": "Isla"}
+    monkeypatch.setattr(gb, "adm1_from_units", lambda: {"XXX": names})
+    monkeypatch.setattr(gb, "parent_fixes", lambda: {"XXX": {"ADM2": {"S2": "XX-A"}}})
+    d = tmp_path / "earth" / "XXX"
+    units = [_unit("One", "S1", 0), _unit("Two", "S2", 1), _unit("Three", "S3", 5)]
+    units.append(_unit("Disputed", "S4", 9))
+    for f, adm1 in zip(units, ("XX-A", "XX-B", "isla", "unassigned"), strict=True):
+        f["properties"]["adm1ISO"] = adm1
+    _write(d / "XXX_ADM2.geojson", units)
+    entry = {"municipal_level": "ADM3", "intermediate_levels": {"ADM2": {"en": "Province"}}}
+    assert gb.redraw_adm1("XXX", entry) == 2
+    alpha, isla = _read(d / "XXX_ADM1.geojson")
+    assert (_span(alpha), _span(isla)) == ((0, 2), (5, 6))
+    assert (alpha["properties"]["shapeISO"], isla["properties"]["shapeISO"]) == ("XX-A", "")

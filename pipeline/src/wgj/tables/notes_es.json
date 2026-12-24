@@ -4,6 +4,10 @@
     "`en` repeats the note it translates: when the manifest's note changes, the",
     "page falls back to English and a test fails until `es` is updated too."
   ],
+  "AFG": {
+    "en": "The 34 first-level outlines are drawn from the districts: upstream's own layer has them displaced.",
+    "es": "Los 34 contornos de primer nivel se dibujan a partir de los distritos: la capa de origen los tiene desplazados."
+  },
   "AGO": {
     "en": "Provinces (18) and municipalities predate the 2024 reform, which created 21 provinces and 326 municipalities.",
     "es": "Las provincias (18) y los municipios son anteriores a la reforma de 2024, que creó 21 provincias y 326 municipios."
@@ -53,16 +57,20 @@
     "es": "Las provincias (18) y las comunas (119) son anteriores a la reforma de 2025, que dejó 5 provincias y 42 comunas."
   },
   "BEL": {
-    "en": "Municipalities are a 2018 vintage (589, before the 2019 mergers that left 581).",
-    "es": "Los municipios son de 2018 (589, antes de las fusiones de 2019 que dejaron 581)."
+    "en": "Municipalities are a 2018 vintage (589, before the 2019 mergers that left 581). The 3 first-level outlines are drawn from the municipalities: upstream's own layer has them too coarse.",
+    "es": "Los municipios son de 2018 (589, antes de las fusiones de 2019 que dejaron 581). Los 3 contornos de primer nivel se dibujan a partir de los municipios: la capa de origen los tiene demasiado simplificados."
+  },
+  "BEN": {
+    "en": "The 12 first-level outlines are drawn from the communes: upstream's own layer has them displaced.",
+    "es": "Los 12 contornos de primer nivel se dibujan a partir de las comunas: la capa de origen los tiene desplazados."
   },
   "BFA": {
     "en": "Regions (13) predate the 2025 reform, which created 17.",
     "es": "Las regiones (13) son anteriores a la reforma de 2025, que creó 17."
   },
   "BGD": {
-    "en": "The 64 districts (ADM2) are an intermediate level; the unions (ADM4) are below the municipal tier.",
-    "es": "Los 64 distritos (ADM2) son un nivel intermedio; las uniones (ADM4) están por debajo del nivel municipal."
+    "en": "The 64 districts (ADM2) are an intermediate level; the unions (ADM4) are below the municipal tier. The 8 first-level outlines are drawn from the upazilas: upstream's own layer has them too coarse.",
+    "es": "Los 64 distritos (ADM2) son un nivel intermedio; las uniones (ADM4) están por debajo del nivel municipal. Los 8 contornos de primer nivel se dibujan a partir de las upazilas: la capa de origen los tiene demasiado simplificados."
   },
   "BHR": {
     "en": "geoBoundaries' governorates are copyleft (ODbL); only the Natural Earth outline is published.",
@@ -71,6 +79,10 @@
   "BHS": {
     "en": "geoBoundaries ADM1 (32) and ADM2 (34) are near-identical; likely a duplicated tier.",
     "es": "El ADM1 (32) y el ADM2 (34) de geoBoundaries son casi idénticos; probablemente un nivel duplicado."
+  },
+  "BRA": {
+    "en": "The 27 first-level outlines are drawn from the municipalities: upstream's own layer has them displaced.",
+    "es": "Los 27 contornos de primer nivel se dibujan a partir de los municipios: la capa de origen los tiene desplazados."
   },
   "BTN": {
     "en": "The 20 first-level outlines are drawn from the gewogs: upstream's own layer has them displaced.",
@@ -89,8 +101,8 @@
     "es": "Las subdivisiones suizas de geoBoundaries vienen de swisstopo con su propia licencia, que no está en la lista de licencias aceptadas; solo se publica el contorno de Natural Earth."
   },
   "CHN": {
-    "en": "geoBoundaries' ADM2 has 2,391 units, fewer than the roughly 2,850 county-level divisions; its vintage is unverified. Taiwan, Hong Kong and Macao are published as territories of their own (TWN, HKG, MAC). Natural Earth's default view draws Aksai Chin and the Paracel Islands inside China's outline. See Disputed boundaries.",
-    "es": "El ADM2 de geoBoundaries tiene 2.391 unidades, menos que las cerca de 2.850 divisiones de nivel de condado; su año no está verificado. Taiwán, Hong Kong y Macao se publican como territorios aparte (TWN, HKG, MAC). La vista por defecto de Natural Earth dibuja Aksai Chin y las Islas Paracel dentro del contorno de China. Ver Fronteras disputadas."
+    "en": "geoBoundaries' ADM2 has 2,391 units, fewer than the roughly 2,850 county-level divisions; its vintage is unverified. Taiwan, Hong Kong and Macao are published as territories of their own (TWN, HKG, MAC). Natural Earth's default view draws Aksai Chin and the Paracel Islands inside China's outline. The 34 first-level outlines are drawn from the county-level divisions: upstream's own layer has them displaced. See Disputed boundaries.",
+    "es": "El ADM2 de geoBoundaries tiene 2.391 unidades, menos que las cerca de 2.850 divisiones de nivel de condado; su año no está verificado. Taiwán, Hong Kong y Macao se publican como territorios aparte (TWN, HKG, MAC). La vista por defecto de Natural Earth dibuja Aksai Chin y las Islas Paracel dentro del contorno de China. Los 34 contornos de primer nivel se dibujan a partir de las divisiones de nivel de condado: la capa de origen los tiene desplazados. Ver Fronteras disputadas."
   },
   "CMR": {
     "en": "Communes are copyleft (ODbL) and not published; the regions are.",
@@ -128,9 +140,21 @@
     "en": "Municipalities (Gemeinden) are not in geoBoundaries; the published tier is the districts (Kreise and kreisfreie Städte). Coastal and lakeside districts come upstream as a land and a water polygon; they are merged into one feature.",
     "es": "Los municipios (Gemeinden) no están en geoBoundaries; el nivel publicado son los distritos (Kreise y kreisfreie Städte). En la fuente, los distritos costeros y lacustres vienen como un polígono de tierra y otro de agua; aquí se unen en una sola feature."
   },
+  "DNK": {
+    "en": "The 5 first-level outlines are drawn from the municipalities: upstream's own layer has them displaced.",
+    "es": "Los 5 contornos de primer nivel se dibujan a partir de los municipios: la capa de origen los tiene desplazados."
+  },
+  "DOM": {
+    "en": "The 32 first-level outlines are drawn from the municipalities: upstream's own layer has them displaced.",
+    "es": "Los 32 contornos de primer nivel se dibujan a partir de los municipios: la capa de origen los tiene desplazados."
+  },
   "DZA": {
     "en": "geoBoundaries' subdivisions for Algeria are copyleft (CC-BY-SA and ODbL); only the Natural Earth outline is published.",
     "es": "Las subdivisiones de geoBoundaries para Argelia son copyleft (CC-BY-SA y ODbL); solo se publica el contorno de Natural Earth."
+  },
+  "ECU": {
+    "en": "The 24 first-level outlines are drawn from the cantons: upstream's own layer has them displaced.",
+    "es": "Los 24 contornos de primer nivel se dibujan a partir de los cantones: la capa de origen los tiene desplazados."
   },
   "EGY": {
     "en": "Governorates (ADM1) are copyleft (ODbL) and not published, so the districts have no ADM1 above them. Natural Earth draws the Halaib Triangle, claimed by Sudan, inside Egypt's outline.",
@@ -481,8 +505,8 @@
     "es": "Territorio británico de ultramar; geoBoundaries solo publica el ADM0."
   },
   "PER": {
-    "en": "geoBoundaries publishes ADM2 (196 provinces) but no ADM3; Peru's municipal tier is the district and is unavailable.",
-    "es": "geoBoundaries publica el ADM2 (196 provincias) pero no el ADM3; el nivel municipal de Perú es el distrito y no está disponible."
+    "en": "geoBoundaries publishes ADM2 (196 provinces) but no ADM3; Peru's municipal tier is the district and is unavailable. The 26 first-level outlines are drawn from the provinces: upstream's own layer has them displaced. Lake Junín is in none of them.",
+    "es": "geoBoundaries publica el ADM2 (196 provincias) pero no el ADM3; el nivel municipal de Perú es el distrito y no está disponible. Los 26 contornos de primer nivel se dibujan a partir de las provincias: la capa de origen los tiene desplazados. El lago Junín no está en ninguna."
   },
   "PHL": {
     "en": "The first level is the 17 regions; the provinces (ADM2) are an intermediate level.",
@@ -557,8 +581,8 @@
     "es": "Territorio británico de ultramar; geoBoundaries solo publica el ADM0."
   },
   "SLB": {
-    "en": "The wards (ADM3) are redistributed by direct permission, which is not a licence on the allow-list; the constituencies are published as the municipal tier.",
-    "es": "Los wards (ADM3) se redistribuyen con permiso directo, que no es una licencia de la lista de licencias aceptadas; las circunscripciones se publican como nivel municipal."
+    "en": "The wards (ADM3) are redistributed by direct permission, which is not a licence on the allow-list; the constituencies are published as the municipal tier. The 10 first-level outlines are drawn from the constituencies: upstream's own layer has them displaced.",
+    "es": "Los wards (ADM3) se redistribuyen con permiso directo, que no es una licencia de la lista de licencias aceptadas; las circunscripciones se publican como nivel municipal. Los 10 contornos de primer nivel se dibujan a partir de las circunscripciones: la capa de origen los tiene desplazados."
   },
   "SLE": {
     "en": "Provinces (4) and districts (14) predate the 2017 reform that created a fifth province and 16 districts.",
@@ -677,8 +701,8 @@
     "es": "geoBoundaries solo publica el ADM3. Hay un salto de niveles."
   },
   "VNM": {
-    "en": "Provinces and districts predate the 2025 reform, which merged the 63 provinces into 34 and abolished the district level. Côn Đảo, a district of Bà Rịa–Vũng Tàu, comes upstream as a 64th first-level unit sharing that province's code (VN-43); its code is cleared and it is keyed by name. Hoang Sa (the Paracel Islands) and Truong Sa (the Spratly Islands) are claimed by several countries and are published without a province. See Disputed boundaries.",
-    "es": "Las provincias y los distritos son anteriores a la reforma de 2025, que fusionó las 63 provincias en 34 y suprimió el nivel de distrito. Côn Đảo, un distrito de Bà Rịa–Vũng Tàu, viene en la fuente como una 64.ª unidad de primer nivel con el código de esa provincia (VN-43); aquí se le quita el código y se identifica por su nombre. Hoang Sa (las islas Paracel) y Truong Sa (las islas Spratly) las reclaman varios países y se publican sin provincia. Ver Fronteras disputadas."
+    "en": "Provinces and districts predate the 2025 reform, which merged the 63 provinces into 34 and abolished the district level. Côn Đảo, a district of Bà Rịa–Vũng Tàu, comes upstream as a 64th first-level unit sharing that province's code (VN-43); its code is cleared and it is keyed by name. Hoang Sa (the Paracel Islands) and Truong Sa (the Spratly Islands) are claimed by several countries and are published without a province. The 64 first-level outlines are drawn from the districts: upstream's own layer has them displaced, and puts islets of both groups in Đà Nẵng and Khánh Hòa. See Disputed boundaries.",
+    "es": "Las provincias y los distritos son anteriores a la reforma de 2025, que fusionó las 63 provincias en 34 y suprimió el nivel de distrito. Côn Đảo, un distrito de Bà Rịa–Vũng Tàu, viene en la fuente como una 64.ª unidad de primer nivel con el código de esa provincia (VN-43); aquí se le quita el código y se identifica por su nombre. Hoang Sa (las islas Paracel) y Truong Sa (las islas Spratly) las reclaman varios países y se publican sin provincia. Los 64 contornos de primer nivel se dibujan a partir de los distritos: la capa de origen los tiene desplazados y pone islotes de ambos grupos en Đà Nẵng y Khánh Hòa. Ver Fronteras disputadas."
   },
   "VUT": {
     "en": "Provinces (ADM1) are copyleft (ODbL) and not published, so the area councils have no ADM1 above them.",
