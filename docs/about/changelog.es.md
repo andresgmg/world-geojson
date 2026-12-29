@@ -12,14 +12,24 @@ datos según [Versionado y estabilidad](versioning.md).
   el de los paquetes de npm. Para los repositorios de GitHub son 50 MB.
 - Publicar varias releases de datos a la vez ya no deja que una más antigua se
   quede con la marca «Latest» de GitHub.
+- `geoworld` (npm): los proyectos TypeScript con la resolución de módulos
+  antigua `node10` no encontraban los tipos de `geoworld/node`.
 
 ### Cambiado
 
-- Los clientes `geoworld` (Python y JavaScript) usan por defecto los datos
-  `1.5.0`, y su tipo `Terms` incluye `adm3` y `adm4`. Llega con las próximas
-  etiquetas `python-v*` y `js-v*`; hasta entonces, pasa `version="1.5.0"` /
-  `{ version: "1.5.0" }` para leer Asia, Oceanía, los niveles intermedios
-  y las correcciones de la 1.5.0.
+- **`geoworld` 0.2.0 para Python** (etiqueta `python-v0.2.0`) usa por defecto
+  los datos `1.5.0`, y su tipo `Terms` incluye `adm3` y `adm4`. `geoworld`
+  0.1.0 usa por defecto los datos `1.3.0`: pásale `version="1.5.0"` para leer
+  los niveles intermedios y las correcciones de la 1.5.0.
+- **Los paquetes JavaScript**, `geoworld` y sus adaptadores para Leaflet,
+  MapLibre y React, usan por defecto los datos `1.5.0` en su primera versión
+  para npm, la `0.2.0`.
+- `publish-js.yml` publica en npm mediante trusted publishing, con Node 24 y
+  sin ningún token guardado. La primera versión de cada paquete se publica a
+  mano, porque npm necesita que el paquete exista antes de confiar en un
+  workflow. El CI prueba los paquetes JavaScript también con Node 24.
+- Más palabras clave en los paquetes de npm y PyPI, para que los encuentre
+  quien busque estados, provincias o municipios.
 
 ## [1.5.0] — 2026-12-24
 
