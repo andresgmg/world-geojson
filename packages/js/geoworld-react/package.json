@@ -14,8 +14,16 @@
   "keywords": [
     "geojson",
     "administrative-boundaries",
+    "boundaries",
+    "countries",
+    "states",
+    "provinces",
+    "municipalities",
     "react",
     "react-hooks",
+    "hooks",
+    "maps",
+    "gis",
     "geoworld"
   ],
   "type": "module",

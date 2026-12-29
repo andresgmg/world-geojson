@@ -121,7 +121,7 @@ release de datos por defecto:
 
 | | Biblioteca | Datos por defecto | Soporta esquema |
 |---|---|---|---|
-| Python | `geoworld` 0.1.0 | `1.5.0` | 1 |
+| Python | `geoworld` 0.2.0 | `1.5.0` | 1 |
 | JavaScript | `geoworld` 0.2.0, y los tres adaptadores en la misma versión | `1.5.0` | 1 |
 
 Los paquetes JavaScript avanzan en bloque: un número de versión, una etiqueta,
@@ -134,8 +134,9 @@ experimentar pero avisa: la rama se mueve y nada se cachea en disco.
 
 Los mantenedores publican desde etiquetas: `python-vX.Y.Z` ejecuta
 `publish-python.yml` (PyPI, trusted publishing) y `js-vX.Y.Z` ejecuta
-`publish-js.yml`, que publica `geoworld` y luego los tres adaptadores con
-procedencia, saltando los que ya estén en el registro con esa versión. Ambos
+`publish-js.yml`, que publica `geoworld` y luego los tres adaptadores mediante
+trusted publishing de npm, con procedencia, saltando los que ya estén en el
+registro con esa versión. Ambos
 workflows rechazan una etiqueta que no coincida con las versiones de los
 paquetes.
 

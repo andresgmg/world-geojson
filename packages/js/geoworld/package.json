@@ -14,11 +14,19 @@
   "keywords": [
     "geojson",
     "administrative-boundaries",
-    "gis",
-    "world",
+    "boundaries",
     "countries",
-    "maplibre",
-    "leaflet"
+    "states",
+    "provinces",
+    "municipalities",
+    "world",
+    "gis",
+    "maps",
+    "geodata",
+    "open-data",
+    "typescript",
+    "leaflet",
+    "maplibre"
   ],
   "type": "module",
   "sideEffects": false,
@@ -47,6 +55,13 @@
       }
     },
     "./package.json": "./package.json"
+  },
+  "typesVersions": {
+    "*": {
+      "node": [
+        "./dist/cjs/node.d.ts"
+      ]
+    }
   },
   "files": [
     "dist",

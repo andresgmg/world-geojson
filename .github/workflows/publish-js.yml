@@ -7,11 +7,17 @@ name: Publish geoworld (npm)
 # already on the registry at that version are skipped, so a tag whose run
 # stopped halfway can be re-run.
 #
-# Authentication: an `NPM_TOKEN` repository secret (a granular automation
-# token allowed to publish these packages). Trusted publishing (OIDC) is
-# configured per package on npmjs.com and needs the package to exist, so the
-# first release of a new name goes through the token; afterwards the token
-# can be dropped and npm authenticates with the id-token below.
+# Authentication: npm trusted publishing (OIDC), so there is no token to
+# store. One-time setup for each of the four packages, on npmjs.com (package →
+# Settings → Trusted publisher → GitHub Actions) or with npm 11.15 or later:
+#
+#   npm trust github <package> --repo andresgmg/world-geojson \
+#     --file publish-js.yml --env npm --allow-publish
+#
+# A package has to exist before it can have a trusted publisher, so the first
+# version of a new name is published by hand, from a maintainer's computer
+# (`npm publish -w packages/js/<package> --access public`, `geoworld` first).
+# A manual run (workflow_dispatch) builds, tests and does a dry run.
 
 on:
   push:
@@ -46,7 +52,9 @@ jobs:
       - name: Set up Node
         uses: actions/setup-node@v7
         with:
-          node-version-file: .nvmrc
+          # Trusted publishing needs npm 11.5.1 and Node 22.14 or later; .nvmrc
+          # is still Node 20, whose npm is 10.
+          node-version: 24
           registry-url: https://registry.npmjs.org
           cache: npm
 
@@ -78,8 +86,6 @@ jobs:
 
       - name: Publish (skipping versions already on the registry)
         if: startsWith(github.ref, 'refs/tags/js-v')
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: |
           version="${GITHUB_REF_NAME#js-v}"
           for pkg in $PACKAGES; do

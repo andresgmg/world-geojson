@@ -10,7 +10,19 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
 authors = [{ name = "Andres Marquez" }]
-keywords = ["geojson", "administrative-boundaries", "gis", "world", "countries"]
+keywords = [
+  "geojson",
+  "administrative-boundaries",
+  "boundaries",
+  "countries",
+  "states",
+  "provinces",
+  "municipalities",
+  "world",
+  "gis",
+  "geodata",
+  "open-data",
+]
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Intended Audience :: Developers",

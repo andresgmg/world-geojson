@@ -118,7 +118,7 @@ declares the data `schema_version` it understands and a default data release:
 
 | | Library | Default data | Supports schema |
 |---|---|---|---|
-| Python | `geoworld` 0.1.0 | `1.5.0` | 1 |
+| Python | `geoworld` 0.2.0 | `1.5.0` | 1 |
 | JavaScript | `geoworld` 0.2.0, and the three adapters at the same version | `1.5.0` | 1 |
 
 The JavaScript packages move in lockstep: one version number, one tag, and
@@ -131,8 +131,9 @@ experiments but warns: the branch moves, and nothing is cached on disk.
 
 Maintainers publish from tags: `python-vX.Y.Z` runs `publish-python.yml`
 (PyPI, trusted publishing) and `js-vX.Y.Z` runs `publish-js.yml`, which
-publishes `geoworld` and then the three adapters with provenance, skipping
-any of them already on the registry at that version. Both workflows refuse a
+publishes `geoworld` and then the three adapters through npm trusted
+publishing, with provenance, skipping any of them already on the registry at
+that version. Both workflows refuse a
 tag that does not match the versions in the packages.
 
 --8<-- "abbreviations.md"

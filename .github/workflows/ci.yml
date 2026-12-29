@@ -138,7 +138,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        node: ["20", "22"]
+        # 24 is the version publish-js.yml releases with.
+        node: ["20", "22", "24"]
     steps:
       - name: Checkout (no data)
         uses: actions/checkout@v7
