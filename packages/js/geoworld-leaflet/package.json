@@ -14,8 +14,15 @@
   "keywords": [
     "geojson",
     "administrative-boundaries",
+    "boundaries",
+    "countries",
+    "states",
+    "provinces",
+    "municipalities",
     "leaflet",
     "leaflet-plugin",
+    "maps",
+    "gis",
     "geoworld"
   ],
   "type": "module",
